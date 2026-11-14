@@ -3,6 +3,25 @@
 Tunable-white ceiling-light hardware project with a main control board and a
 separate circular LED MCPCB.
 
+## Rev B Renders
+
+Rev B is in [`hardware-revB/`](hardware-revB/) ([design notes](hardware-revB/README.md)).
+It is not built or ordered yet.
+
+| Main board (100 x 100 mm, 4-layer) | LED MCPCB (dia 130 mm, aluminium) |
+|---|---|
+| ![Rev B main board, 3D render](hardware-revB/previews/main_3d_angle.png) | ![Rev B LED MCPCB, top render](hardware-revB/previews/led_3d_top.png) |
+| 230 VAC input, isolated 24 V flyback, 2 x TPS922053 LED drivers, ESP32-C6-MINI-1U | 84 LUXEON 2835 LEDs (42 warm 3000 K + 42 cool 5000 K) in interleaved spiral arms |
+
+<details>
+<summary>Main board top and bottom</summary>
+
+| Top | Bottom |
+|---|---|
+| ![Rev B main board, top](hardware-revB/previews/main_3d_top.png) | ![Rev B main board, bottom](hardware-revB/previews/main_3d_bottom.png) |
+
+</details>
+
 ## Current Hardware
 
 ### LED MCPCB
