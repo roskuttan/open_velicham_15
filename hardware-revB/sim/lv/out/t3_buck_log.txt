@@ -1,0 +1,18 @@
+nominal                     19.8s Iled 417.5 mA (pp 13.1) IL pk 482 pp 130 rms 419 f 385 kHz D 0.712 Pd 46 mW Pfet 19 mW UVPmin 4.08 Vcs 196.2 mV 
+cold_maxVf_VINmin           20.1s Iled 417.6 mA (pp 10.0) IL pk 466 pp 97 rms 419 f 380 kHz D 0.802 Pd 33 mW Pfet 21 mW UVPmin 2.75 Vcs 196.4 mV 
+hot_minVf_VINmax_L80        16.6s Iled 417.3 mA (pp 19.0) IL pk 510 pp 187 rms 421 f 390 kHz D 0.650 Pd 55 mW Pfet 17 mW UVPmin 5.07 Vcs 196.1 mV 
+dcr_max                     19.3s Iled 417.5 mA (pp 13.2) IL pk 483 pp 130 rms 419 f 380 kHz D 0.715 Pd 46 mW Pfet 19 mW UVPmin 4.08 Vcs 196.3 mV 
+vin_ripple_400mVpp_5kHz     29.5s Iled 417.5 mA (pp 14.4) IL pk 483 pp 134 rms 419 f 383 kHz D 0.713 Pd 46 mW Pfet 19 mW UVPmin 3.97 Vcs 196.3 mV LF pp 1.80 mA
+vin_ripple_400mVpp_1kHz     39.5s Iled 417.5 mA (pp 13.9) IL pk 484 pp 133 rms 419 f 384 kHz D 0.712 Pd 46 mW Pfet 19 mW UVPmin 3.97 Vcs 196.3 mV LF pp 1.22 mA
+analog_12p5                 20.7s Iled 48.1 mA (pp 5.2) IL pk 116 pp 136 rms 63 f 405 kHz D 0.629 Pd 6 mW Pfet 0 mW UVPmin 4.86 Vcs 22.7 mV 
+cout_nominal_2u2            23.9s Iled 417.5 mA (pp 6.6) IL pk 482 pp 130 rms 419 f 385 kHz D 0.711 Pd 46 mW Pfet 19 mW UVPmin 4.08 Vcs 196.2 mV 
+startup {'iled_peak': 0.425438829, 'il_peak': 0.489887521, 'uvp_min': 4.08064856, 't_settle': 6.10736965e-05}
+open_load {'uvp_min': 0.839138565, 'ledk_min': 1.52288128, 'fault_seen': True, 't_fault_us': 14.45535100000003, 'vcap_max': 22.57881867, 'il_peak': 0.482218009}
+open_load_cout2x {'uvp_min': 0.910989286, 'fault_seen': True}
+PWM d_int 0.003: Iled 0.110 mA ideal 0.160 mA (ratio 0.69) IL avg 0.052 mA
+PWM d_int 0.010: Iled 0.112 mA ideal 0.532 mA (ratio 0.21) IL avg 0.057 mA
+PWM d_int 0.020: Iled 0.112 mA ideal 1.064 mA (ratio 0.11) IL avg 0.058 mA
+PWM d_int 0.050: Iled 0.170 mA ideal 2.660 mA (ratio 0.06) IL avg 0.157 mA
+PWM d_int 0.100: Iled 0.908 mA ideal 5.319 mA (ratio 0.17) IL avg 1.025 mA
+PWM d_int 0.300: Iled 11.037 mA ideal 15.957 mA (ratio 0.69) IL avg 11.166 mA
+PWM d_int 1.000: Iled 48.106 mA ideal 53.191 mA (ratio 0.90) IL avg 48.251 mA

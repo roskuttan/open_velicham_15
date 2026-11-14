@@ -1,0 +1,112 @@
+{
+ "3 Buck (SPICE)": [
+  {
+   "key": "LED channel current, nominal",
+   "value": 417.47488879160863,
+   "limit": 425.5,
+   "status": "PASS",
+   "unit": "mA",
+   "note": "Vcs 196.2 mV, f 385 kHz, D 0.712"
+  },
+  {
+   "key": "LED current at cold/max-Vf/VIN-min corner",
+   "value": 417.6083371345213,
+   "limit": 425.5,
+   "status": "PASS",
+   "unit": "mA",
+   "note": "D 0.802, V(UVP) min 2.75 V"
+  },
+  {
+   "key": "Inductor peak current (worst steady state: hot, VIN max, L -20 %)",
+   "value": 510.177968,
+   "limit": 950,
+   "status": "PASS",
+   "unit": "mA",
+   "note": "ripple 187 mA p-p; Isat 0.95 A (-30 % L). Nominal ripple 130 mA p-p"
+  },
+  {
+   "key": "Inductor RMS current",
+   "value": 420.7434102792447,
+   "limit": 800,
+   "status": "PASS",
+   "unit": "mA",
+   "note": "Irms rating 0.80 A (40 K)"
+  },
+  {
+   "key": "Inductor Isat vs IC cycle-by-cycle limit",
+   "value": 950,
+   "limit": 2600,
+   "status": "WARN",
+   "unit": "mA",
+   "note": "ILIM 2.6-3.6 A >> Isat 0.95 A: in a fault/transient the 100 uH saturates before the IC limits"
+  },
+  {
+   "key": "LED ripple current (fsw), Cout 1.1 uF effective",
+   "value": 13.118038999999971,
+   "limit": 42.550000000000004,
+   "status": "PASS",
+   "unit": "mA p-p",
+   "note": "3.1 % of DC; with 2.2 uF (no derating) 6.6 mA p-p"
+  },
+  {
+   "key": "LED current modulation from 24 V ripple (400mVpp_5kHz)",
+   "value": 1.803838560369031,
+   "limit": 21.275000000000002,
+   "status": "PASS",
+   "unit": "mA p-p",
+   "note": "cycle-averaged LED current; Cout sits across the LEDs so VIN ripple moves LEDK, not the LEDs"
+  },
+  {
+   "key": "LED current modulation from 24 V ripple (400mVpp_1kHz)",
+   "value": 1.2184951426196244,
+   "limit": 21.275000000000002,
+   "status": "PASS",
+   "unit": "mA p-p",
+   "note": "cycle-averaged LED current; Cout sits across the LEDs so VIN ripple moves LEDK, not the LEDs"
+  },
+  {
+   "key": "SS34 dissipation (conduction, sim)",
+   "value": 54.88050264579998,
+   "limit": 1000,
+   "status": "PASS",
+   "unit": "mW",
+   "note": "avg diode current 119 mA; + reverse leakage at 24 V hot (generic SS34 up to 20 mA at 100 C/40 V) could add tens of mW"
+  },
+  {
+   "key": "IC FET conduction loss (sim, Rdson 150 mOhm typ)",
+   "value": 21.102258183741778,
+   "limit": null,
+   "status": "info",
+   "unit": "mW",
+   "note": "total IC loss incl. Iq/switching in topic 8 (~0.21 W, Tj = Ta + 10 K)"
+  }
+ ],
+ "4 Dimming/off": [
+  {
+   "key": "12.5 % analog level: LED current (SPICE)",
+   "value": 48.09752826127938,
+   "limit": 53.2,
+   "status": "WARN",
+   "unit": "mA",
+   "note": "DCM, IL pk 116 mA, LED ripple 5.2 mA p-p, f 405 kHz (RDAMP error included with assumed COMP offset)"
+  }
+ ],
+ "5 UVP/fault": [
+  {
+   "key": "Start-up from off: LED current overshoot / min V(UVP)",
+   "value": "425 mA / 4.08 V",
+   "limit": "480 mA*7 / 1.4 V",
+   "status": "PASS",
+   "unit": "",
+   "note": "settles to 95 % in 61 us (no soft-start modelled)"
+  },
+  {
+   "key": "Open channel (LED board disconnected): fault detected?",
+   "value": "yes",
+   "limit": "yes",
+   "status": "PASS",
+   "unit": "",
+   "note": "V(UVP) min 0.84 V, after 14 us; Cout peak 22.6 V; IL peak 482 mA"
+  }
+ ]
+}

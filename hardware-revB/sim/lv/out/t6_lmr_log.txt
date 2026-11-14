@@ -1,0 +1,13 @@
+TI ref 8.2uH/7uF eff                 10 mA fc 73.0 kHz PM 61.2 deg GM 16.3 dB
+TI ref 8.2uH/7uF eff                350 mA fc 73.0 kHz PM 63.0 deg GM 16.4 dB
+design 10uH/17uF eff                 10 mA fc 32.0 kHz PM 60.9 deg GM 25.2 dB
+design 10uH/17uF eff                350 mA fc 32.0 kHz PM 62.6 deg GM 25.2 dB
+design 10uH/32uF (no derating)       10 mA fc 19.0 kHz PM 52.6 deg GM 32.3 dB
+design 10uH/32uF (no derating)      350 mA fc 19.0 kHz PM 54.1 deg GM 32.3 dB
+design, C70 far/only C63 6uF         10 mA fc 84.6 kHz PM 59.3 deg GM 14.9 dB
+design, C70 far/only C63 6uF        350 mA fc 84.6 kHz PM 61.1 deg GM 15.0 dB
+design {'v_pre': 3.32, 'ripple_light': 0.017, 'v_min': 3.2302, 'undershoot': 0.0899, 'ripple_350': 0.003, 'v_max_back': 3.4258, 'overshoot': 0.0995, 'il_pk': 0.577, 't_rec_us': 10.9105, 'dt': 58.2132}
+design_deepPFM {'v_pre': 3.355, 'ripple_light': 0.0107, 'v_min': 3.2119, 'undershoot': 0.1431, 'ripple_350': 0.0029, 'v_max_back': 3.4226, 'overshoot': 0.0963, 'il_pk': 0.5932, 't_rec_us': 10.9105, 'dt': 52.0135}
+design_nom32u {'v_pre': 3.3386, 'ripple_light': 0.0127, 'v_min': 3.2297, 'undershoot': 0.1089, 'ripple_350': 0.002, 'v_max_back': 3.4065, 'overshoot': 0.08, 'il_pk': 0.6294, 't_rec_us': 16.365, 'dt': 44.6488}
+ti_ref {'v_pre': 3.3264, 'ripple_light': 0.015, 'v_min': 3.205, 'undershoot': 0.1214, 'ripple_350': 0.0061, 'v_max_back': 3.446, 'overshoot': 0.1202, 'il_pk': 0.5397, 't_rec_us': 5.488, 'dt': 40.0858}
+powerup {'t_uvlo': 0.001586, 't_3v0': 0.0036609999999999998, 't_en': 0.016382999999999998, 'delay': 0.012721999999999999}

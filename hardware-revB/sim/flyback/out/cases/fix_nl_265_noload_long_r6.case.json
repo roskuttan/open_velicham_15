@@ -1,0 +1,1 @@
+{"lp": 0.00081, "llk": 1e-05, "ilim_mode": "fig22typ", "fosc": 132000.0, "rds": 3.9, "tvs_vbr": 199.0, "tvs_rd": 20.0, "bias_share": 0.3, "name": "fix_nl_265_noload_long_r6", "vbus": 373.5, "iload": 0.0, "r6": 100.0, "r7": 3900.0, "light": true, "tstop": 0.2, "tsave": 0.15}

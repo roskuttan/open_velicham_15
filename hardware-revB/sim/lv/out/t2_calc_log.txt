@@ -1,0 +1,77 @@
+== 2 Headroom
+  LEDK (=VIN - string) | nominal: typ Vf, 25 C, 24.10 V                            7.228 V [PASS] string 16.82 V @ 60.8 mA/LED; margin to CV-mode 4.56 V; D=0.723 (Dmax 0.957), ton 1808 ns, toff 647 ns
+  LEDK (=VIN - string) | cold 0 C, Vf max bin, VIN min                             5.655 V [PASS] string 17.42 V @ 60.8 mA/LED; margin to CV-mode 2.99 V; D=0.779 (Dmax 0.957), ton 1948 ns, toff 516 ns
+  LEDK (=VIN - string) | cold -20 C, Vf max bin, VIN min                           5.415 V [PASS] string 17.66 V @ 60.8 mA/LED; margin to CV-mode 2.75 V; D=0.789 (Dmax 0.957), ton 1973 ns, toff 492 ns
+  LEDK (=VIN - string) | cold -20 C, Vf max bin +0.1 V tester tol, VIN min         4.815 V [PASS] string 18.26 V @ 60.8 mA/LED; margin to CV-mode 2.15 V; D=0.815 (Dmax 0.957), ton 2037 ns, toff 432 ns
+  LEDK (=VIN - string) | hot Tj 100 C, Vf min bin, VIN max                         9.248 V [PASS] string 15.62 V @ 60.8 mA/LED; margin to CV-mode 6.58 V; D=0.652 (Dmax 0.957), ton 1630 ns, toff 813 ns
+  Max string+ballast voltage before UVP CV-mode limits current (VIN inst. min 23.1 20.41 V [info] = 3.301 V per LED at 61 mA incl. ballast
+  24 V rail DC limits (TL431B + 1 % divider)                                       23.50..24.72 V [info] instantaneous incl. 400 mV p-p ripple, 0.5 % load reg, 50 mV drop: 23.13..24.92 V
+  Channel current set point (Vref 194-206 mV, Rs 1 %)                              409 / 426 / 443 mA [info] README 426 mA OK; 12.5 % floor 48.5..58.1 mA
+  Inductor ripple at 100 % / at 12.5 % analog                                      125 / 139 mA p-p [info] CCM/DCM boundary at ~69 mA avg (~16 % level): analog dimming below ~15 % runs in DCM
+  On-time at 12.5 % analog (DCM, fixed 400 kHz)                                    1410 ns [PASS] Ipk 122 mA
+  Shortest PWM pulse in hybrid PWM region                                          150 ns [info] at 20 kHz: 0.3 % of the 12.5 % level -> 1/2700 of full scale (ideal)
+== 4 Dimming/off
+  Off-state per-string LED current, bleed 100k, leak 15 uA                         5.93e-08 nA [PASS] string 5.44 V = 0.91 V/LED (low-current LED model 119 mV/dec, 2.48 V @ 1 mA)
+  Off-state per-string LED current, bleed 100k, leak 15 uA + SW 10 uA              8.635e-07 nA [PASS] string 6.27 V = 1.04 V/LED (low-current LED model 119 mV/dec, 2.48 V @ 1 mA)
+  Off-state per-string LED current, no bleed, leak 15 uA                           5483 nA [info] string 13.27 V = 2.21 V/LED (low-current LED model 119 mV/dec, 2.48 V @ 1 mA)
+  Off-state per-string LED current, no bleed, leak 0 (UVP divider only)            3384 nA [info] string 13.12 V = 2.19 V/LED (low-current LED model 119 mV/dec, 2.48 V @ 1 mA)
+  Largest bleed keeping off-state < 10 nA/string (25 uA leakage)                   216 kOhm [PASS] string 11.31 V at 10 nA; margin 2.2x on the 100k bleed
+  LED current lost to bleed - UVP divider at 100 % / 12.5 %                        0.036 / 0.26 % [PASS] 168 uA bleed, 15 uA UVP divider
+  Deep-PWM floor: charge per 150 ns pulse vs bleed loss (20 kHz)                   160 uA vs 109 uA  [WARN] at the 150 ns minimum pulse the bleed eats ~68 % of the average current: bottom ~0.05 % of the range is non-linear/dark
+== 5 UVP/fault
+  LEDK at CV mode starts (VUVP<1.4 V)                                              2.541 V [info] string voltage (+24V->LEDK) at 24.10 V: 21.56 V; with +-1 % R and +-5 % threshold: 2.39..2.69 V LEDK
+  LEDK at Fault/stop (VUVP<1.0 V)                                                  1.815 V [info] string voltage (+24V->LEDK) at 24.10 V: 22.29 V; with +-1 % R and +-5 % threshold: 1.71..1.92 V LEDK
+  LEDK at Recover (VUVP>1.05 V)                                                    1.906 V [info] string voltage (+24V->LEDK) at 24.10 V: 22.20 V; with +-1 % R and +-5 % threshold: 1.79..2.02 V LEDK
+  UVP Thevenin resistance / shift per 1 uA pin current                             121 k / 121 mV  [WARN] UVP pin current not in the datasheet; 1 uA would move the 1.0 V threshold by 12 %
+  V(UVP) | normal, 25 C                                                            3.983 V [info] string 16.82 V, LEDK 7.23 V; 
+  V(UVP) | 1 string open (6 left)                                                  3.869 V [info] string 17.03 V, LEDK 7.02 V; no fault expected
+  V(UVP) | 1 LED shorted                                                           4.239 V [info] string 16.36 V, LEDK 7.69 V; no fault expected
+  V(UVP) | 1 whole string shorted                                                  10.91 V [info] string 4.26 V, LEDK 19.80 V; VIN-VCSN = 4.46 V > 0.75 V -> not detected
+  V(UVP) | all 7 strings open / W2 wire off                                        0.9101 V [info] string 22.40 V, LEDK 1.65 V; CV->fault, see t5 SPICE
+  V(UVP) | channel shorted (W1-W2)                                                 13.25 V [info] string 0.00 V, LEDK 24.05 V; VIN-VCSN < 0.75 V -> detected (keeps min-on switching)
+  Min V(UVP) normal op: cold -20 C, Vf max+tol, VIN inst. min                      2.653 V [PASS] margin 1.18 V to CV start
+  Min V(UVP) at 12.5 % / PWM off-phase (cold)                                      3.421 V [PASS] PWM off: Cout discharges -> LEDK rises -> moves away from the trip
+  W2/W3 (LED-) shorted to GND: string current (not limited by driver)              466.8 mA [WARN] detected (VUVP=0) but the driver cannot stop it: 7 x 467 mA = 3.3 A from the 0.8 A flyback, ballast 2.2 W each -> flyback overload/hiccup
+== 7 ADC
+  NTC R73=10.0k: V, slope, worst error at 25 C                                     1.663 V, -31.1 mV/K, +-2.8 K  [PASS] 0.03 K/LSB (12 bit, 0.81 mV)
+  NTC R73=10.0k: V, slope, worst error at 70 C                                     0.606 V, -14.6 mV/K, +-3.5 K  [WARN] 0.06 K/LSB (12 bit, 0.81 mV)
+  NTC R73=10.0k: V, slope, worst error at 90 C                                     0.374 V, -8.9 mV/K, +-4.6 K  [WARN] 0.09 K/LSB (12 bit, 0.81 mV)
+  NTC R73=10.0k: V, slope, worst error at 110 C                                    0.234 V, -5.3 mV/K, +-6.5 K  [WARN] 0.15 K/LSB (12 bit, 0.81 mV)
+  NTC R73=10.0k: V, slope, worst error at 120 C                                    0.187 V, -4.3 mV/K, +-7.4 K  [WARN] 0.19 K/LSB (12 bit, 0.81 mV)
+  NTC R73=10.0k: V range -10..120 C                                                0.187..2.693 V [PASS] 
+  NTC R73=4.7k: V, slope, worst error at 25 C                                      2.263 V, -27.0 mV/K, +-3.8 K  [info] 0.03 K/LSB (12 bit, 0.81 mV)
+  NTC R73=4.7k: V, slope, worst error at 70 C                                      1.070 V, -21.4 mV/K, +-3.4 K  [info] 0.04 K/LSB (12 bit, 0.81 mV)
+  NTC R73=4.7k: V, slope, worst error at 90 C                                      0.707 V, -15.0 mV/K, +-3.9 K  [info] 0.05 K/LSB (12 bit, 0.81 mV)
+  NTC R73=4.7k: V, slope, worst error at 110 C                                     0.462 V, -9.7 mV/K, +-4.9 K  [info] 0.08 K/LSB (12 bit, 0.81 mV)
+  NTC R73=4.7k: V, slope, worst error at 120 C                                     0.374 V, -8.0 mV/K, +-5.3 K  [info] 0.10 K/LSB (12 bit, 0.81 mV)
+  NTC R73=4.7k: V range -10..120 C                                                 0.374..2.995 V [WARN] 
+  NTC R73=3.3k: V, slope, worst error at 25 C                                      2.501 V, -23.2 mV/K, +-4.6 K  [info] 0.03 K/LSB (12 bit, 0.81 mV)
+  NTC R73=3.3k: V, slope, worst error at 70 C                                      1.341 V, -23.6 mV/K, +-3.5 K  [info] 0.03 K/LSB (12 bit, 0.81 mV)
+  NTC R73=3.3k: V, slope, worst error at 90 C                                      0.923 V, -17.9 mV/K, +-3.8 K  [info] 0.04 K/LSB (12 bit, 0.81 mV)
+  NTC R73=3.3k: V, slope, worst error at 110 C                                     0.621 V, -12.4 mV/K, +-4.5 K  [info] 0.07 K/LSB (12 bit, 0.81 mV)
+  NTC R73=3.3k: V, slope, worst error at 120 C                                     0.509 V, -10.4 mV/K, +-4.8 K  [info] 0.08 K/LSB (12 bit, 0.81 mV)
+  NTC R73=3.3k: V range -10..120 C                                                 0.509..3.087 V [WARN] 
+  NTC filter time constant at 25 C                                                 0.6 ms [PASS] charge-sharing error with ~10 pF S/H: 160 uV
+  NTC filter time constant at 100 C                                                0.1888 ms [PASS] charge-sharing error with ~10 pF S/H: 160 uV
+  VSENSE at nominal 24.10 V                                                        2.582 V [PASS] code 3204
+  VSENSE at TL431 DC min                                                           2.517 V [PASS] code 3124
+  VSENSE at TL431 DC max                                                           2.649 V [PASS] code 3287
+  VSENSE at OVP trip 33 V                                                          3.536 V [WARN] ADC saturates above 27.07 V input; pin is 0.31 V above a 3.23 V rail (abs max VDD+0.3 V class)
+  VSENSE filter tau (10.7k x 100 nF)                                               1.071 ms [PASS] averages skip-cycle ripple
+  FIX check R76=9.1k: 24.1 V / 33 V                                                2.010 / 2.753 V [info] 
+== 8 Thermal
+  LED electrical power per channel (Tj 25 / 75 C)                                  6.90 / 6.71 W [info] + ballast 0.26 W/ch; both channels LED+ballast 14.32 W (README ~13.8 W = LEDs only at 25 C)
+  Heat into LED MCPCB (both channels full)                                         9.9 W (70% (brief)) / 6.0 W (DS-derived 41%)  [info] WPE at 65 mA/25 C = efficacy/LER(295-300 lm/W, ASSUMPTION) = 0.64/0.66
+  LED Tj, housing R_sa=2 K/W, T_amb 40 C, 70 % heat                                64.5 C [PASS] board 63 C (Tcase max 105 C)
+  LED Tj, housing R_sa=3 K/W, T_amb 40 C, 70 % heat                                75.91 C [PASS] board 74 C (Tcase max 105 C)
+  LED Tj, housing R_sa=4 K/W, T_amb 40 C, 70 % heat                                87.32 C [PASS] board 86 C (Tcase max 105 C)
+  LED Tj, housing R_sa=6 K/W, T_amb 40 C, 70 % heat                                110.1 C [WARN] board 108 C (Tcase max 105 C)
+  LED die rise above board per LED (70 % heat)                                     1.677 K [info] Rth j-sp 10 K/W + 5 K/W through MCPCB (ASSUMPTION)
+  Ballast 10R dissipation (nominal / worst MC string 75 mA)                        37 / 56 mW [PASS] 1206 0.25 W
+  Sense 0.47R dissipation (typ / max set point)                                    85.7 / 91.8 mW [PASS] limit = 0.25 W derated to 85 C board (thick film, 70 C knee)
+  Inductor copper loss (DCR max 0.563R)                                            102.7 mW [PASS] rise ~15 K (Irms 0.80 A = 40 K at DCR typ)
+  TPS922053 Tj at board ambient 60 C                                               70.03 C [PASS] P=212 mW (Iq 111, cond 31, sw 41, cap 29) x 47.4 K/W; foldback starts 110 C (40.2k)
+  TPS922053 Tj at board ambient 85 C                                               95.03 C [PASS] P=212 mW (Iq 111, cond 31, sw 41, cap 29) x 47.4 K/W; foldback starts 110 C (40.2k)
+  24 V rail load: both channels full + MCU avg / + Wi-Fi TX peak                   15.4 / 16.7 W [PASS] flyback rating 24 V x 0.8 A
+== 9 Other
+  Flux per channel at 61 mA: WW / CW (typ, Tj 25 C) / WW at Tj 75 C                1313 / 1376 / 1231 lm [WARN] README claims ~1,400 lm per channel at 25 C; min-flux parts: 1235 lm WW

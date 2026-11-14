@@ -1,0 +1,100 @@
+{
+ "6 LMR51610": [
+  {
+   "key": "3V3 set point nominal / min / max (Vref 0.788-0.812, 1 % R)",
+   "value": "3.388 / 3.287 / 3.492",
+   "limit": "3.0..3.6",
+   "status": "PASS",
+   "unit": "V",
+   "note": "PFM adds up to +2.5 % at no load (DS 6.6): max 3.579 V"
+  },
+  {
+   "key": "Load step 5 -> 350 mA / 1 us: undershoot (SPICE, assumed comp)",
+   "value": 90.6842206795413,
+   "limit": null,
+   "status": "info",
+   "unit": "mV",
+   "note": "Cout 17 uF eff; from 0.5 mA deep PFM 141 mV; 32 uF (no derating) 107 mV; TI-ref filter 121 mV; IL peak 0.58 A"
+  },
+  {
+   "key": "Worst-case minimum 3V3 during TX step (low set point - undershoot - ripple/2)",
+   "value": 3.1445519135581357,
+   "limit": 3.0,
+   "status": "PASS",
+   "unit": "V",
+   "note": "worst case design_deepPFM; margin 145 mV to the ESP32-C6 3.0 V minimum"
+  },
+  {
+   "key": "Load release 350 -> 5 mA overshoot",
+   "value": 98.91179041634679,
+   "limit": null,
+   "status": "PASS",
+   "unit": "mV",
+   "note": "peak 3.487 V (< 3.6 V)"
+  },
+  {
+   "key": "Output ripple at 350 mA / at 5 mA (PFM-like bursts)",
+   "value": "2.9 / 16.7",
+   "limit": 30,
+   "status": "PASS",
+   "unit": "mV p-p",
+   "note": "ESR 5 mOhm, no ESL; PFM peak current assumed 0.25 A"
+  },
+  {
+   "key": "Loop: design 10uH/17uF eff @350mA",
+   "value": "fc 32 kHz, PM 63 deg",
+   "limit": "PM > 45",
+   "status": "PASS",
+   "unit": "",
+   "note": "averaged PCM model, compensation calibrated to TI Table 8-1"
+  },
+  {
+   "key": "Loop: design 10uH/32uF (no derating) @10mA",
+   "value": "fc 19 kHz, PM 53 deg",
+   "limit": "PM > 45",
+   "status": "PASS",
+   "unit": "",
+   "note": "averaged PCM model, compensation calibrated to TI Table 8-1"
+  },
+  {
+   "key": "Loop: TI ref 8.2uH/7uF eff @350mA",
+   "value": "fc 73 kHz, PM 63 deg",
+   "limit": "PM > 45",
+   "status": "PASS",
+   "unit": "",
+   "note": "averaged PCM model, compensation calibrated to TI Table 8-1"
+  },
+  {
+   "key": "On-time at 24 V (min-on 80 ns typ)",
+   "value": 127.80069056304393,
+   "limit": 80,
+   "status": "PASS",
+   "unit": "ns",
+   "note": "at fsw max 1.265 MHz: 111 ns; at the 33 V OVP: 93 ns -> frequency foldback (ok)"
+  },
+  {
+   "key": "Inductor ripple / peak at 350 mA",
+   "value": "265 / 482",
+   "limit": 1500,
+   "status": "PASS",
+   "unit": "mA",
+   "note": "SWPA4030S100MT Isat ~1.5 A (distributor data); HS current limit 1.25-1.95 A can exceed Isat in a short (minor)"
+  },
+  {
+   "key": "ESP32 EN rises after 3V3 is valid (10k/1uF)",
+   "value": 12.245999999999999,
+   "limit": 0.05,
+   "status": "PASS",
+   "unit": "ms",
+   "note": "3V3 > 3.0 V at 3.62 ms, EN > 0.75*VDD at 15.87 ms (24 V ramp 10 ms assumed)"
+  },
+  {
+   "key": "Input cap 4.7 uF 50 V 1206 at 24 V (TI: >= 2.2 uF effective)",
+   "value": 1.8,
+   "limit": 2.2,
+   "status": "WARN",
+   "unit": "uF eff",
+   "note": "X7R 1206 50 V loses ~60 % at 24 V; OK only because C12/C13/C20/C40 (10 uF) share the +24V plane nearby"
+  }
+ ]
+}

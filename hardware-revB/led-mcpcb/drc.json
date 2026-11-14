@@ -1,0 +1,308 @@
+{
+    "$schema": "https://schemas.kicad.org/drc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-11-07T22:36:45",
+    "ignored_checks": [
+        {
+            "description": "Footprint has no courtyard defined",
+            "key": "missing_courtyard"
+        },
+        {
+            "description": "Track endpoint not centered on via",
+            "key": "track_not_centered_on_via"
+        },
+        {
+            "description": "Tuning profile track geometries",
+            "key": "tuning_profile_track_geometries"
+        },
+        {
+            "description": "Footprint doesn't match symbol's footprint filters",
+            "key": "footprint_filters_mismatch"
+        },
+        {
+            "description": "Footprint component type doesn't match footprint pads",
+            "key": "footprint_type_mismatch"
+        }
+    ],
+    "included_severities": [
+        "error",
+        "warning",
+        "exclusion"
+    ],
+    "kicad_version": "10.0.6",
+    "schematic_parity": [],
+    "source": "led_mcpcb_revB.kicad_pcb",
+    "unconnected_items": [],
+    "violations": [
+        {
+            "description": "Footprint 'R_1206_3216Metric' does not match copy in library 'Resistor_SMD'",
+            "items": [
+                {
+                    "description": "Footprint R10",
+                    "pos": {
+                        "x": 115.609078,
+                        "y": 152.216919
+                    },
+                    "uuid": "077a72a5-3d93-4c25-964c-2e4c42d00e7c"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'LED_LUXEON_2835' does not match copy in library 'OpenVettamB'",
+            "items": [
+                {
+                    "description": "Footprint D5",
+                    "pos": {
+                        "x": 136.702722,
+                        "y": 73.403756
+                    },
+                    "uuid": "12bb3161-01c8-4c87-8317-67750f82fe06"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'WirePad_SMD_2.2x3.2mm' does not match copy in library 'OpenVettamB'",
+            "items": [
+                {
+                    "description": "Footprint W5",
+                    "pos": {
+                        "x": 104.417184,
+                        "y": 91.815961
+                    },
+                    "uuid": "1ad8243c-79ed-4b34-910d-27cad5870e2a"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'LED_LUXEON_2835' does not match copy in library 'OpenVettamB'",
+            "items": [
+                {
+                    "description": "Footprint D84",
+                    "pos": {
+                        "x": 146.000851,
+                        "y": 80.40608
+                    },
+                    "uuid": "38f969d6-5526-4ba5-8136-8bc6d1dd8bc1"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'R_0603_1608Metric' does not match copy in library 'Resistor_SMD'",
+            "items": [
+                {
+                    "description": "Footprint TH1",
+                    "pos": {
+                        "x": 101.112328,
+                        "y": 89.156904
+                    },
+                    "uuid": "5ad871a2-28a9-4738-ae64-3391cbb0fd42"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'LED_LUXEON_2835' does not match copy in library 'OpenVettamB'",
+            "items": [
+                {
+                    "description": "Footprint D4",
+                    "pos": {
+                        "x": 136.902891,
+                        "y": 84.281328
+                    },
+                    "uuid": "6260cff1-a02f-4b3a-9bd6-3c7507aadb86"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'LED_LUXEON_2835' does not match copy in library 'OpenVettamB'",
+            "items": [
+                {
+                    "description": "Footprint D25",
+                    "pos": {
+                        "x": 100.760818,
+                        "y": 83.51755
+                    },
+                    "uuid": "6697dff3-6e03-4176-815e-d8d989699c12"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'LED_LUXEON_2835' does not match copy in library 'OpenVettamB'",
+            "items": [
+                {
+                    "description": "Footprint D21",
+                    "pos": {
+                        "x": 101.572722,
+                        "y": 65.928361
+                    },
+                    "uuid": "6cf48be2-1d7b-4856-860f-d84269deec8a"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'LED_LUXEON_2835' does not match copy in library 'OpenVettamB'",
+            "items": [
+                {
+                    "description": "Footprint D14",
+                    "pos": {
+                        "x": 117.652495,
+                        "y": 79.845858
+                    },
+                    "uuid": "aca62238-9188-4645-817a-29d719cefa54"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'LED_LUXEON_2835' does not match copy in library 'OpenVettamB'",
+            "items": [
+                {
+                    "description": "Footprint D16",
+                    "pos": {
+                        "x": 110.719224,
+                        "y": 61.347726
+                    },
+                    "uuid": "bdcf6bc1-210f-4c69-92e9-1ad4d7888173"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'LED_LUXEON_2835' does not match copy in library 'OpenVettamB'",
+            "items": [
+                {
+                    "description": "Footprint D19",
+                    "pos": {
+                        "x": 107.83694,
+                        "y": 85.479932
+                    },
+                    "uuid": "c784832e-ad9a-4a4f-aa4e-c97f81613ba9"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'LED_LUXEON_2835' does not match copy in library 'OpenVettamB'",
+            "items": [
+                {
+                    "description": "Footprint D10",
+                    "pos": {
+                        "x": 126.42828,
+                        "y": 69.826402
+                    },
+                    "uuid": "d5e672a8-6db0-40b9-aa23-721970974d95"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'LED_LUXEON_2835' does not match copy in library 'OpenVettamB'",
+            "items": [
+                {
+                    "description": "Footprint D26",
+                    "pos": {
+                        "x": 95.249008,
+                        "y": 73.632821
+                    },
+                    "uuid": "d636be29-f57a-4de8-bff9-22797a2cead7"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'R_1206_3216Metric' does not match copy in library 'Resistor_SMD'",
+            "items": [
+                {
+                    "description": "Footprint R9",
+                    "pos": {
+                        "x": 91.407221,
+                        "y": 153.818344
+                    },
+                    "uuid": "d930f8e8-d52a-40c2-909c-76294f22fcee"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'LED_LUXEON_2835' does not match copy in library 'OpenVettamB'",
+            "items": [
+                {
+                    "description": "Footprint D20",
+                    "pos": {
+                        "x": 107.159794,
+                        "y": 74.182615
+                    },
+                    "uuid": "dd3ef996-080d-4e41-81a6-560ac6fa706d"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'WirePad_SMD_2.2x3.2mm' does not match copy in library 'OpenVettamB'",
+            "items": [
+                {
+                    "description": "Footprint W2",
+                    "pos": {
+                        "x": 109.296177,
+                        "y": 99.733375
+                    },
+                    "uuid": "e04b3aa4-c54c-463b-b2ea-fc5965c6b665"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'LED_LUXEON_2835' does not match copy in library 'OpenVettamB'",
+            "items": [
+                {
+                    "description": "Footprint D15",
+                    "pos": {
+                        "x": 116.200104,
+                        "y": 69.984893
+                    },
+                    "uuid": "f17d6f3e-995c-40a8-a5de-621fca407128"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'LED_LUXEON_2835' does not match copy in library 'OpenVettamB'",
+            "items": [
+                {
+                    "description": "Footprint D27",
+                    "pos": {
+                        "x": 86.633844,
+                        "y": 68.620135
+                    },
+                    "uuid": "f499a202-42ae-46ab-b7bb-b32ce0ee322a"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        }
+    ]
+}

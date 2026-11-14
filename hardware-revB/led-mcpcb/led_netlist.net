@@ -1,0 +1,8451 @@
+(export
+	(version "E")
+	(design
+		(source "D:\\MY FILES\\PROJECTS\\Smart Home\\Home Assistant\\open_vettam_15CCT - claude\\hardware-revB\\led-mcpcb\\led_mcpcb_revB.kicad_sch")
+		(date "2026-11-07T22:36:37")
+		(tool "Eeschema 10.0.6")
+		(sheet
+			(number "1")
+			(name "/")
+			(tstamps "/")
+			(title_block
+				(title "Open Vettam 15CCT LED MCPCB")
+				(company "Open Vettam - Matter over Thread CCT surface light")
+				(rev "B")
+				(date "2026-11-06")
+				(source "led_mcpcb_revB.kicad_sch")
+				(comment
+					(number "1")
+					(value "130 mm aluminium MCPCB, single layer, 84 x LUXEON 2835 HE")
+				)
+				(comment
+					(number "2")
+					(value "Rev B: common anode, interleaved spiral arms for colour blending")
+				)
+				(comment
+					(number "3")
+					(value "")
+				)
+				(comment
+					(number "4")
+					(value "")
+				)
+				(comment
+					(number "5")
+					(value "")
+				)
+				(comment
+					(number "6")
+					(value "")
+				)
+				(comment
+					(number "7")
+					(value "")
+				)
+				(comment
+					(number "8")
+					(value "")
+				)
+				(comment
+					(number "9")
+					(value "")
+				)
+			)
+		)
+	)
+	(components
+		(comp
+			(ref "D1")
+			(value "WW 3000K")
+			(footprint "OpenVettamB:LED_LUXEON_2835")
+			(description "LUXEON 2835 HE 90CRI, 65 mA, Vf 2.71 V typ")
+			(fields
+				(field
+					(name "MPN") "Lumileds L128-3090HA35000K1")
+				(field
+					(name "Footprint") "OpenVettamB:LED_LUXEON_2835")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "LUXEON 2835 HE 90CRI, 65 mA, Vf 2.71 V typ")
+			)
+			(libsource
+				(lib "Device")
+				(part "LED")
+				(description "Light emitting diode")
+			)
+			(property
+				(name "MPN")
+				(value "Lumileds L128-3090HA35000K1")
+			)
+			(property
+				(name "Sheetname")
+				(value "led_mcpcb_revB")
+			)
+			(property
+				(name "Sheetfile")
+				(value "led_mcpcb_revB.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "LED diode")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "LED* LED_SMD:* LED_THT:*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "7cc2fc91-ab33-57c4-8a60-432bef343d4c")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "D2")
+			(value "WW 3000K")
+			(footprint "OpenVettamB:LED_LUXEON_2835")
+			(description "LUXEON 2835 HE 90CRI, 65 mA, Vf 2.71 V typ")
+			(fields
+				(field
+					(name "MPN") "Lumileds L128-3090HA35000K1")
+				(field
+					(name "Footprint") "OpenVettamB:LED_LUXEON_2835")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "LUXEON 2835 HE 90CRI, 65 mA, Vf 2.71 V typ")
+			)
+			(libsource
+				(lib "Device")
+				(part "LED")
+				(description "Light emitting diode")
+			)
+			(property
+				(name "MPN")
+				(value "Lumileds L128-3090HA35000K1")
+			)
+			(property
+				(name "Sheetname")
+				(value "led_mcpcb_revB")
+			)
+			(property
+				(name "Sheetfile")
+				(value "led_mcpcb_revB.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "LED diode")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "LED* LED_SMD:* LED_THT:*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "a76eee45-082f-5e08-8f06-c0b09889302a")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "D3")
+			(value "WW 3000K")
+			(footprint "OpenVettamB:LED_LUXEON_2835")
+			(description "LUXEON 2835 HE 90CRI, 65 mA, Vf 2.71 V typ")
+			(fields
+				(field
+					(name "MPN") "Lumileds L128-3090HA35000K1")
+				(field
+					(name "Footprint") "OpenVettamB:LED_LUXEON_2835")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "LUXEON 2835 HE 90CRI, 65 mA, Vf 2.71 V typ")
+			)
+			(libsource
+				(lib "Device")
+				(part "LED")
+				(description "Light emitting diode")
+			)
+			(property
+				(name "MPN")
+				(value "Lumileds L128-3090HA35000K1")
+			)
+			(property
+				(name "Sheetname")
+				(value "led_mcpcb_revB")
+			)
+			(property
+				(name "Sheetfile")
+				(value "led_mcpcb_revB.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "LED diode")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "LED* LED_SMD:* LED_THT:*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "2ee98197-ce1a-58d9-bc80-2e48f9f8ba2c")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "D4")
+			(value "WW 3000K")
+			(footprint "OpenVettamB:LED_LUXEON_2835")
+			(description "LUXEON 2835 HE 90CRI, 65 mA, Vf 2.71 V typ")
+			(fields
+				(field
+					(name "MPN") "Lumileds L128-3090HA35000K1")
+				(field
+					(name "Footprint") "OpenVettamB:LED_LUXEON_2835")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "LUXEON 2835 HE 90CRI, 65 mA, Vf 2.71 V typ")
+			)
+			(libsource
+				(lib "Device")
+				(part "LED")
+				(description "Light emitting diode")
+			)
+			(property
+				(name "MPN")
+				(value "Lumileds L128-3090HA35000K1")
+			)
+			(property
+				(name "Sheetname")
+				(value "led_mcpcb_revB")
+			)
+			(property
+				(name "Sheetfile")
+				(value "led_mcpcb_revB.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "LED diode")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "LED* LED_SMD:* LED_THT:*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "cdb3f30b-56f5-5da8-a123-de3f3af32001")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "D5")
+			(value "WW 3000K")
+			(footprint "OpenVettamB:LED_LUXEON_2835")
+			(description "LUXEON 2835 HE 90CRI, 65 mA, Vf 2.71 V typ")
+			(fields
+				(field
+					(name "MPN") "Lumileds L128-3090HA35000K1")
+				(field
+					(name "Footprint") "OpenVettamB:LED_LUXEON_2835")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "LUXEON 2835 HE 90CRI, 65 mA, Vf 2.71 V typ")
+			)
+			(libsource
+				(lib "Device")
+				(part "LED")
+				(description "Light emitting diode")
+			)
+			(property
+				(name "MPN")
+				(value "Lumileds L128-3090HA35000K1")
+			)
+			(property
+				(name "Sheetname")
+				(value "led_mcpcb_revB")
+			)
+			(property
+				(name "Sheetfile")
+				(value "led_mcpcb_revB.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "LED diode")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "LED* LED_SMD:* LED_THT:*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "1c248ef7-d559-5d1e-96af-2db0827e1269")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "D6")
+			(value "WW 3000K")
+			(footprint "OpenVettamB:LED_LUXEON_2835")
+			(description "LUXEON 2835 HE 90CRI, 65 mA, Vf 2.71 V typ")
+			(fields
+				(field
+					(name "MPN") "Lumileds L128-3090HA35000K1")
+				(field
+					(name "Footprint") "OpenVettamB:LED_LUXEON_2835")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "LUXEON 2835 HE 90CRI, 65 mA, Vf 2.71 V typ")
+			)
+			(libsource
+				(lib "Device")
+				(part "LED")
+				(description "Light emitting diode")
+			)
+			(property
+				(name "MPN")
+				(value "Lumileds L128-3090HA35000K1")
+			)
+			(property
+				(name "Sheetname")
+				(value "led_mcpcb_revB")
+			)
+			(property
+				(name "Sheetfile")
+				(value "led_mcpcb_revB.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "LED diode")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "LED* LED_SMD:* LED_THT:*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "a0226b34-aee6-5f4a-ac85-a30c065c0c82")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "D7")
+			(value "CW 5000K")
+			(footprint "OpenVettamB:LED_LUXEON_2835")
+			(description "LUXEON 2835 HE 90CRI, 65 mA, Vf 2.71 V typ")
+			(fields
+				(field
+					(name "MPN") "Lumileds L128-5090HA35000K1")
+				(field
+					(name "Footprint") "OpenVettamB:LED_LUXEON_2835")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "LUXEON 2835 HE 90CRI, 65 mA, Vf 2.71 V typ")
+			)
+			(libsource
+				(lib "Device")
+				(part "LED")
+				(description "Light emitting diode")
+			)
+			(property
+				(name "MPN")
+				(value "Lumileds L128-5090HA35000K1")
+			)
+			(property
+				(name "Sheetname")
+				(value "led_mcpcb_revB")
+			)
+			(property
+				(name "Sheetfile")
+				(value "led_mcpcb_revB.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "LED diode")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "LED* LED_SMD:* LED_THT:*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "36d647e0-d660-542b-92f5-200d5921788a")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "D8")
+			(value "CW 5000K")
+			(footprint "OpenVettamB:LED_LUXEON_2835")
+			(description "LUXEON 2835 HE 90CRI, 65 mA, Vf 2.71 V typ")
+			(fields
+				(field
+					(name "MPN") "Lumileds L128-5090HA35000K1")
+				(field
+					(name "Footprint") "OpenVettamB:LED_LUXEON_2835")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "LUXEON 2835 HE 90CRI, 65 mA, Vf 2.71 V typ")
+			)
+			(libsource
+				(lib "Device")
+				(part "LED")
+				(description "Light emitting diode")
+			)
+			(property
+				(name "MPN")
+				(value "Lumileds L128-5090HA35000K1")
+			)
+			(property
+				(name "Sheetname")
+				(value "led_mcpcb_revB")
+			)
+			(property
+				(name "Sheetfile")
+				(value "led_mcpcb_revB.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "LED diode")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "LED* LED_SMD:* LED_THT:*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "4a6a5e5d-bd05-5ca3-8406-83366689df69")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "D9")
+			(value "CW 5000K")
+			(footprint "OpenVettamB:LED_LUXEON_2835")
+			(description "LUXEON 2835 HE 90CRI, 65 mA, Vf 2.71 V typ")
+			(fields
+				(field
+					(name "MPN") "Lumileds L128-5090HA35000K1")
+				(field
+					(name "Footprint") "OpenVettamB:LED_LUXEON_2835")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "LUXEON 2835 HE 90CRI, 65 mA, Vf 2.71 V typ")
+			)
+			(libsource
+				(lib "Device")
+				(part "LED")
+				(description "Light emitting diode")
+			)
+			(property
+				(name "MPN")
+				(value "Lumileds L128-5090HA35000K1")
+			)
+			(property
+				(name "Sheetname")
+				(value "led_mcpcb_revB")
+			)
+			(property
+				(name "Sheetfile")
+				(value "led_mcpcb_revB.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "LED diode")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "LED* LED_SMD:* LED_THT:*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "d829a6db-208e-5cc2-a399-d5fadeb78cd0")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "D10")
+			(value "CW 5000K")
+			(footprint "OpenVettamB:LED_LUXEON_2835")
+			(description "LUXEON 2835 HE 90CRI, 65 mA, Vf 2.71 V typ")
+			(fields
+				(field
+					(name "MPN") "Lumileds L128-5090HA35000K1")
+				(field
+					(name "Footprint") "OpenVettamB:LED_LUXEON_2835")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "LUXEON 2835 HE 90CRI, 65 mA, Vf 2.71 V typ")
+			)
+			(libsource
+				(lib "Device")
+				(part "LED")
+				(description "Light emitting diode")
+			)
+			(property
+				(name "MPN")
+				(value "Lumileds L128-5090HA35000K1")
+			)
+			(property
+				(name "Sheetname")
+				(value "led_mcpcb_revB")
+			)
+			(property
+				(name "Sheetfile")
+				(value "led_mcpcb_revB.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "LED diode")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "LED* LED_SMD:* LED_THT:*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "2ae82696-ae5f-5987-a06c-8027e7427f16")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "D11")
+			(value "CW 5000K")
+			(footprint "OpenVettamB:LED_LUXEON_2835")
+			(description "LUXEON 2835 HE 90CRI, 65 mA, Vf 2.71 V typ")
+			(fields
+				(field
+					(name "MPN") "Lumileds L128-5090HA35000K1")
+				(field
+					(name "Footprint") "OpenVettamB:LED_LUXEON_2835")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "LUXEON 2835 HE 90CRI, 65 mA, Vf 2.71 V typ")
+			)
+			(libsource
+				(lib "Device")
+				(part "LED")
+				(description "Light emitting diode")
+			)
+			(property
+				(name "MPN")
+				(value "Lumileds L128-5090HA35000K1")
+			)
+			(property
+				(name "Sheetname")
+				(value "led_mcpcb_revB")
+			)
+			(property
+				(name "Sheetfile")
+				(value "led_mcpcb_revB.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "LED diode")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "LED* LED_SMD:* LED_THT:*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "ea71b914-eaaa-5ece-8b17-6db72e9b39bd")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "D12")
+			(value "CW 5000K")
+			(footprint "OpenVettamB:LED_LUXEON_2835")
+			(description "LUXEON 2835 HE 90CRI, 65 mA, Vf 2.71 V typ")
+			(fields
+				(field
+					(name "MPN") "Lumileds L128-5090HA35000K1")
+				(field
+					(name "Footprint") "OpenVettamB:LED_LUXEON_2835")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "LUXEON 2835 HE 90CRI, 65 mA, Vf 2.71 V typ")
+			)
+			(libsource
+				(lib "Device")
+				(part "LED")
+				(description "Light emitting diode")
+			)
+			(property
+				(name "MPN")
+				(value "Lumileds L128-5090HA35000K1")
+			)
+			(property
+				(name "Sheetname")
+				(value "led_mcpcb_revB")
+			)
+			(property
+				(name "Sheetfile")
+				(value "led_mcpcb_revB.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "LED diode")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "LED* LED_SMD:* LED_THT:*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "43850005-0733-5bd5-9ae1-d2e560630558")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "D13")
+			(value "WW 3000K")
+			(footprint "OpenVettamB:LED_LUXEON_2835")
+			(description "LUXEON 2835 HE 90CRI, 65 mA, Vf 2.71 V typ")
+			(fields
+				(field
+					(name "MPN") "Lumileds L128-3090HA35000K1")
+				(field
+					(name "Footprint") "OpenVettamB:LED_LUXEON_2835")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "LUXEON 2835 HE 90CRI, 65 mA, Vf 2.71 V typ")
+			)
+			(libsource
+				(lib "Device")
+				(part "LED")
+				(description "Light emitting diode")
+			)
+			(property
+				(name "MPN")
+				(value "Lumileds L128-3090HA35000K1")
+			)
+			(property
+				(name "Sheetname")
+				(value "led_mcpcb_revB")
+			)
+			(property
+				(name "Sheetfile")
+				(value "led_mcpcb_revB.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "LED diode")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "LED* LED_SMD:* LED_THT:*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "c541ec5d-ef8d-5298-bd1c-de7c7830a6c8")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "D14")
+			(value "WW 3000K")
+			(footprint "OpenVettamB:LED_LUXEON_2835")
+			(description "LUXEON 2835 HE 90CRI, 65 mA, Vf 2.71 V typ")
+			(fields
+				(field
+					(name "MPN") "Lumileds L128-3090HA35000K1")
+				(field
+					(name "Footprint") "OpenVettamB:LED_LUXEON_2835")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "LUXEON 2835 HE 90CRI, 65 mA, Vf 2.71 V typ")
+			)
+			(libsource
+				(lib "Device")
+				(part "LED")
+				(description "Light emitting diode")
+			)
+			(property
+				(name "MPN")
+				(value "Lumileds L128-3090HA35000K1")
+			)
+			(property
+				(name "Sheetname")
+				(value "led_mcpcb_revB")
+			)
+			(property
+				(name "Sheetfile")
+				(value "led_mcpcb_revB.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "LED diode")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "LED* LED_SMD:* LED_THT:*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "2fdf8632-e88a-5dec-adbe-b490d606e79c")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "D15")
+			(value "WW 3000K")
+			(footprint "OpenVettamB:LED_LUXEON_2835")
+			(description "LUXEON 2835 HE 90CRI, 65 mA, Vf 2.71 V typ")
+			(fields
+				(field
+					(name "MPN") "Lumileds L128-3090HA35000K1")
+				(field
+					(name "Footprint") "OpenVettamB:LED_LUXEON_2835")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "LUXEON 2835 HE 90CRI, 65 mA, Vf 2.71 V typ")
+			)
+			(libsource
+				(lib "Device")
+				(part "LED")
+				(description "Light emitting diode")
+			)
+			(property
+				(name "MPN")
+				(value "Lumileds L128-3090HA35000K1")
+			)
+			(property
+				(name "Sheetname")
+				(value "led_mcpcb_revB")
+			)
+			(property
+				(name "Sheetfile")
+				(value "led_mcpcb_revB.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "LED diode")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "LED* LED_SMD:* LED_THT:*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "1b425af1-da24-5898-9d93-055455160b93")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "D16")
+			(value "WW 3000K")
+			(footprint "OpenVettamB:LED_LUXEON_2835")
+			(description "LUXEON 2835 HE 90CRI, 65 mA, Vf 2.71 V typ")
+			(fields
+				(field
+					(name "MPN") "Lumileds L128-3090HA35000K1")
+				(field
+					(name "Footprint") "OpenVettamB:LED_LUXEON_2835")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "LUXEON 2835 HE 90CRI, 65 mA, Vf 2.71 V typ")
+			)
+			(libsource
+				(lib "Device")
+				(part "LED")
+				(description "Light emitting diode")
+			)
+			(property
+				(name "MPN")
+				(value "Lumileds L128-3090HA35000K1")
+			)
+			(property
+				(name "Sheetname")
+				(value "led_mcpcb_revB")
+			)
+			(property
+				(name "Sheetfile")
+				(value "led_mcpcb_revB.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "LED diode")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "LED* LED_SMD:* LED_THT:*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "c0b2950f-0233-5b5b-b35b-2ca65138dd3b")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "D17")
+			(value "WW 3000K")
+			(footprint "OpenVettamB:LED_LUXEON_2835")
+			(description "LUXEON 2835 HE 90CRI, 65 mA, Vf 2.71 V typ")
+			(fields
+				(field
+					(name "MPN") "Lumileds L128-3090HA35000K1")
+				(field
+					(name "Footprint") "OpenVettamB:LED_LUXEON_2835")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "LUXEON 2835 HE 90CRI, 65 mA, Vf 2.71 V typ")
+			)
+			(libsource
+				(lib "Device")
+				(part "LED")
+				(description "Light emitting diode")
+			)
+			(property
+				(name "MPN")
+				(value "Lumileds L128-3090HA35000K1")
+			)
+			(property
+				(name "Sheetname")
+				(value "led_mcpcb_revB")
+			)
+			(property
+				(name "Sheetfile")
+				(value "led_mcpcb_revB.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "LED diode")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "LED* LED_SMD:* LED_THT:*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "e0e506b6-aa99-58b1-b79d-b875bc6a9a03")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "D18")
+			(value "WW 3000K")
+			(footprint "OpenVettamB:LED_LUXEON_2835")
+			(description "LUXEON 2835 HE 90CRI, 65 mA, Vf 2.71 V typ")
+			(fields
+				(field
+					(name "MPN") "Lumileds L128-3090HA35000K1")
+				(field
+					(name "Footprint") "OpenVettamB:LED_LUXEON_2835")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "LUXEON 2835 HE 90CRI, 65 mA, Vf 2.71 V typ")
+			)
+			(libsource
+				(lib "Device")
+				(part "LED")
+				(description "Light emitting diode")
+			)
+			(property
+				(name "MPN")
+				(value "Lumileds L128-3090HA35000K1")
+			)
+			(property
+				(name "Sheetname")
+				(value "led_mcpcb_revB")
+			)
+			(property
+				(name "Sheetfile")
+				(value "led_mcpcb_revB.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "LED diode")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "LED* LED_SMD:* LED_THT:*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "0302db49-a8f1-5d38-b6fc-88f6bf22708c")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "D19")
+			(value "CW 5000K")
+			(footprint "OpenVettamB:LED_LUXEON_2835")
+			(description "LUXEON 2835 HE 90CRI, 65 mA, Vf 2.71 V typ")
+			(fields
+				(field
+					(name "MPN") "Lumileds L128-5090HA35000K1")
+				(field
+					(name "Footprint") "OpenVettamB:LED_LUXEON_2835")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "LUXEON 2835 HE 90CRI, 65 mA, Vf 2.71 V typ")
+			)
+			(libsource
+				(lib "Device")
+				(part "LED")
+				(description "Light emitting diode")
+			)
+			(property
+				(name "MPN")
+				(value "Lumileds L128-5090HA35000K1")
+			)
+			(property
+				(name "Sheetname")
+				(value "led_mcpcb_revB")
+			)
+			(property
+				(name "Sheetfile")
+				(value "led_mcpcb_revB.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "LED diode")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "LED* LED_SMD:* LED_THT:*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "f0723d16-0d62-5dff-afb3-29f39bb9f490")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "D20")
+			(value "CW 5000K")
+			(footprint "OpenVettamB:LED_LUXEON_2835")
+			(description "LUXEON 2835 HE 90CRI, 65 mA, Vf 2.71 V typ")
+			(fields
+				(field
+					(name "MPN") "Lumileds L128-5090HA35000K1")
+				(field
+					(name "Footprint") "OpenVettamB:LED_LUXEON_2835")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "LUXEON 2835 HE 90CRI, 65 mA, Vf 2.71 V typ")
+			)
+			(libsource
+				(lib "Device")
+				(part "LED")
+				(description "Light emitting diode")
+			)
+			(property
+				(name "MPN")
+				(value "Lumileds L128-5090HA35000K1")
+			)
+			(property
+				(name "Sheetname")
+				(value "led_mcpcb_revB")
+			)
+			(property
+				(name "Sheetfile")
+				(value "led_mcpcb_revB.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "LED diode")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "LED* LED_SMD:* LED_THT:*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "6ea993e4-9cfa-59db-8851-5636fe5988b4")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "D21")
+			(value "CW 5000K")
+			(footprint "OpenVettamB:LED_LUXEON_2835")
+			(description "LUXEON 2835 HE 90CRI, 65 mA, Vf 2.71 V typ")
+			(fields
+				(field
+					(name "MPN") "Lumileds L128-5090HA35000K1")
+				(field
+					(name "Footprint") "OpenVettamB:LED_LUXEON_2835")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "LUXEON 2835 HE 90CRI, 65 mA, Vf 2.71 V typ")
+			)
+			(libsource
+				(lib "Device")
+				(part "LED")
+				(description "Light emitting diode")
+			)
+			(property
+				(name "MPN")
+				(value "Lumileds L128-5090HA35000K1")
+			)
+			(property
+				(name "Sheetname")
+				(value "led_mcpcb_revB")
+			)
+			(property
+				(name "Sheetfile")
+				(value "led_mcpcb_revB.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "LED diode")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "LED* LED_SMD:* LED_THT:*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "7db3db49-2c9f-59f0-878e-262bd37cb531")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "D22")
+			(value "CW 5000K")
+			(footprint "OpenVettamB:LED_LUXEON_2835")
+			(description "LUXEON 2835 HE 90CRI, 65 mA, Vf 2.71 V typ")
+			(fields
+				(field
+					(name "MPN") "Lumileds L128-5090HA35000K1")
+				(field
+					(name "Footprint") "OpenVettamB:LED_LUXEON_2835")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "LUXEON 2835 HE 90CRI, 65 mA, Vf 2.71 V typ")
+			)
+			(libsource
+				(lib "Device")
+				(part "LED")
+				(description "Light emitting diode")
+			)
+			(property
+				(name "MPN")
+				(value "Lumileds L128-5090HA35000K1")
+			)
+			(property
+				(name "Sheetname")
+				(value "led_mcpcb_revB")
+			)
+			(property
+				(name "Sheetfile")
+				(value "led_mcpcb_revB.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "LED diode")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "LED* LED_SMD:* LED_THT:*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "17e24e5f-ef81-5047-b9f0-d9af32e2c26f")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "D23")
+			(value "CW 5000K")
+			(footprint "OpenVettamB:LED_LUXEON_2835")
+			(description "LUXEON 2835 HE 90CRI, 65 mA, Vf 2.71 V typ")
+			(fields
+				(field
+					(name "MPN") "Lumileds L128-5090HA35000K1")
+				(field
+					(name "Footprint") "OpenVettamB:LED_LUXEON_2835")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "LUXEON 2835 HE 90CRI, 65 mA, Vf 2.71 V typ")
+			)
+			(libsource
+				(lib "Device")
+				(part "LED")
+				(description "Light emitting diode")
+			)
+			(property
+				(name "MPN")
+				(value "Lumileds L128-5090HA35000K1")
+			)
+			(property
+				(name "Sheetname")
+				(value "led_mcpcb_revB")
+			)
+			(property
+				(name "Sheetfile")
+				(value "led_mcpcb_revB.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "LED diode")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "LED* LED_SMD:* LED_THT:*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "d4f4064b-fda0-5fb8-b2eb-75daacdbd424")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "D24")
+			(value "CW 5000K")
+			(footprint "OpenVettamB:LED_LUXEON_2835")
+			(description "LUXEON 2835 HE 90CRI, 65 mA, Vf 2.71 V typ")
+			(fields
+				(field
+					(name "MPN") "Lumileds L128-5090HA35000K1")
+				(field
+					(name "Footprint") "OpenVettamB:LED_LUXEON_2835")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "LUXEON 2835 HE 90CRI, 65 mA, Vf 2.71 V typ")
+			)
+			(libsource
+				(lib "Device")
+				(part "LED")
+				(description "Light emitting diode")
+			)
+			(property
+				(name "MPN")
+				(value "Lumileds L128-5090HA35000K1")
+			)
+			(property
+				(name "Sheetname")
+				(value "led_mcpcb_revB")
+			)
+			(property
+				(name "Sheetfile")
+				(value "led_mcpcb_revB.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "LED diode")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "LED* LED_SMD:* LED_THT:*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "4a282b86-ec3a-5589-b147-9de00a311616")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "D25")
+			(value "WW 3000K")
+			(footprint "OpenVettamB:LED_LUXEON_2835")
+			(description "LUXEON 2835 HE 90CRI, 65 mA, Vf 2.71 V typ")
+			(fields
+				(field
+					(name "MPN") "Lumileds L128-3090HA35000K1")
+				(field
+					(name "Footprint") "OpenVettamB:LED_LUXEON_2835")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "LUXEON 2835 HE 90CRI, 65 mA, Vf 2.71 V typ")
+			)
+			(libsource
+				(lib "Device")
+				(part "LED")
+				(description "Light emitting diode")
+			)
+			(property
+				(name "MPN")
+				(value "Lumileds L128-3090HA35000K1")
+			)
+			(property
+				(name "Sheetname")
+				(value "led_mcpcb_revB")
+			)
+			(property
+				(name "Sheetfile")
+				(value "led_mcpcb_revB.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "LED diode")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "LED* LED_SMD:* LED_THT:*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "6d819e76-ab84-597e-a888-180b53dbf093")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "D26")
+			(value "WW 3000K")
+			(footprint "OpenVettamB:LED_LUXEON_2835")
+			(description "LUXEON 2835 HE 90CRI, 65 mA, Vf 2.71 V typ")
+			(fields
+				(field
+					(name "MPN") "Lumileds L128-3090HA35000K1")
+				(field
+					(name "Footprint") "OpenVettamB:LED_LUXEON_2835")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "LUXEON 2835 HE 90CRI, 65 mA, Vf 2.71 V typ")
+			)
+			(libsource
+				(lib "Device")
+				(part "LED")
+				(description "Light emitting diode")
+			)
+			(property
+				(name "MPN")
+				(value "Lumileds L128-3090HA35000K1")
+			)
+			(property
+				(name "Sheetname")
+				(value "led_mcpcb_revB")
+			)
+			(property
+				(name "Sheetfile")
+				(value "led_mcpcb_revB.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "LED diode")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "LED* LED_SMD:* LED_THT:*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "9f164ca1-6325-579b-b634-2f801b5a2795")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "D27")
+			(value "WW 3000K")
+			(footprint "OpenVettamB:LED_LUXEON_2835")
+			(description "LUXEON 2835 HE 90CRI, 65 mA, Vf 2.71 V typ")
+			(fields
+				(field
+					(name "MPN") "Lumileds L128-3090HA35000K1")
+				(field
+					(name "Footprint") "OpenVettamB:LED_LUXEON_2835")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "LUXEON 2835 HE 90CRI, 65 mA, Vf 2.71 V typ")
+			)
+			(libsource
+				(lib "Device")
+				(part "LED")
+				(description "Light emitting diode")
+			)
+			(property
+				(name "MPN")
+				(value "Lumileds L128-3090HA35000K1")
+			)
+			(property
+				(name "Sheetname")
+				(value "led_mcpcb_revB")
+			)
+			(property
+				(name "Sheetfile")
+				(value "led_mcpcb_revB.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "LED diode")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "LED* LED_SMD:* LED_THT:*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "45dfbb82-8796-5c3e-a666-af6e7455d3a6")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "D28")
+			(value "WW 3000K")
+			(footprint "OpenVettamB:LED_LUXEON_2835")
+			(description "LUXEON 2835 HE 90CRI, 65 mA, Vf 2.71 V typ")
+			(fields
+				(field
+					(name "MPN") "Lumileds L128-3090HA35000K1")
+				(field
+					(name "Footprint") "OpenVettamB:LED_LUXEON_2835")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "LUXEON 2835 HE 90CRI, 65 mA, Vf 2.71 V typ")
+			)
+			(libsource
+				(lib "Device")
+				(part "LED")
+				(description "Light emitting diode")
+			)
+			(property
+				(name "MPN")
+				(value "Lumileds L128-3090HA35000K1")
+			)
+			(property
+				(name "Sheetname")
+				(value "led_mcpcb_revB")
+			)
+			(property
+				(name "Sheetfile")
+				(value "led_mcpcb_revB.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "LED diode")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "LED* LED_SMD:* LED_THT:*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "3058df3d-24f8-5d8e-9184-162ae0a86c64")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "D29")
+			(value "WW 3000K")
+			(footprint "OpenVettamB:LED_LUXEON_2835")
+			(description "LUXEON 2835 HE 90CRI, 65 mA, Vf 2.71 V typ")
+			(fields
+				(field
+					(name "MPN") "Lumileds L128-3090HA35000K1")
+				(field
+					(name "Footprint") "OpenVettamB:LED_LUXEON_2835")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "LUXEON 2835 HE 90CRI, 65 mA, Vf 2.71 V typ")
+			)
+			(libsource
+				(lib "Device")
+				(part "LED")
+				(description "Light emitting diode")
+			)
+			(property
+				(name "MPN")
+				(value "Lumileds L128-3090HA35000K1")
+			)
+			(property
+				(name "Sheetname")
+				(value "led_mcpcb_revB")
+			)
+			(property
+				(name "Sheetfile")
+				(value "led_mcpcb_revB.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "LED diode")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "LED* LED_SMD:* LED_THT:*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "b09dac55-2763-5c88-b629-77b3d4f3146e")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "D30")
+			(value "WW 3000K")
+			(footprint "OpenVettamB:LED_LUXEON_2835")
+			(description "LUXEON 2835 HE 90CRI, 65 mA, Vf 2.71 V typ")
+			(fields
+				(field
+					(name "MPN") "Lumileds L128-3090HA35000K1")
+				(field
+					(name "Footprint") "OpenVettamB:LED_LUXEON_2835")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "LUXEON 2835 HE 90CRI, 65 mA, Vf 2.71 V typ")
+			)
+			(libsource
+				(lib "Device")
+				(part "LED")
+				(description "Light emitting diode")
+			)
+			(property
+				(name "MPN")
+				(value "Lumileds L128-3090HA35000K1")
+			)
+			(property
+				(name "Sheetname")
+				(value "led_mcpcb_revB")
+			)
+			(property
+				(name "Sheetfile")
+				(value "led_mcpcb_revB.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "LED diode")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "LED* LED_SMD:* LED_THT:*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "8bf2463b-c713-5ef0-bd18-71fe82e047a1")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "D31")
+			(value "CW 5000K")
+			(footprint "OpenVettamB:LED_LUXEON_2835")
+			(description "LUXEON 2835 HE 90CRI, 65 mA, Vf 2.71 V typ")
+			(fields
+				(field
+					(name "MPN") "Lumileds L128-5090HA35000K1")
+				(field
+					(name "Footprint") "OpenVettamB:LED_LUXEON_2835")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "LUXEON 2835 HE 90CRI, 65 mA, Vf 2.71 V typ")
+			)
+			(libsource
+				(lib "Device")
+				(part "LED")
+				(description "Light emitting diode")
+			)
+			(property
+				(name "MPN")
+				(value "Lumileds L128-5090HA35000K1")
+			)
+			(property
+				(name "Sheetname")
+				(value "led_mcpcb_revB")
+			)
+			(property
+				(name "Sheetfile")
+				(value "led_mcpcb_revB.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "LED diode")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "LED* LED_SMD:* LED_THT:*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "31becd8b-71d7-5b5f-bdb3-99abf665d132")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "D32")
+			(value "CW 5000K")
+			(footprint "OpenVettamB:LED_LUXEON_2835")
+			(description "LUXEON 2835 HE 90CRI, 65 mA, Vf 2.71 V typ")
+			(fields
+				(field
+					(name "MPN") "Lumileds L128-5090HA35000K1")
+				(field
+					(name "Footprint") "OpenVettamB:LED_LUXEON_2835")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "LUXEON 2835 HE 90CRI, 65 mA, Vf 2.71 V typ")
+			)
+			(libsource
+				(lib "Device")
+				(part "LED")
+				(description "Light emitting diode")
+			)
+			(property
+				(name "MPN")
+				(value "Lumileds L128-5090HA35000K1")
+			)
+			(property
+				(name "Sheetname")
+				(value "led_mcpcb_revB")
+			)
+			(property
+				(name "Sheetfile")
+				(value "led_mcpcb_revB.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "LED diode")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "LED* LED_SMD:* LED_THT:*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "d208bc36-6ac6-5a7b-a6bc-3cfa73367d8e")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "D33")
+			(value "CW 5000K")
+			(footprint "OpenVettamB:LED_LUXEON_2835")
+			(description "LUXEON 2835 HE 90CRI, 65 mA, Vf 2.71 V typ")
+			(fields
+				(field
+					(name "MPN") "Lumileds L128-5090HA35000K1")
+				(field
+					(name "Footprint") "OpenVettamB:LED_LUXEON_2835")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "LUXEON 2835 HE 90CRI, 65 mA, Vf 2.71 V typ")
+			)
+			(libsource
+				(lib "Device")
+				(part "LED")
+				(description "Light emitting diode")
+			)
+			(property
+				(name "MPN")
+				(value "Lumileds L128-5090HA35000K1")
+			)
+			(property
+				(name "Sheetname")
+				(value "led_mcpcb_revB")
+			)
+			(property
+				(name "Sheetfile")
+				(value "led_mcpcb_revB.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "LED diode")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "LED* LED_SMD:* LED_THT:*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "af32a740-9fd0-5173-b659-f99e5bf08b7d")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "D34")
+			(value "CW 5000K")
+			(footprint "OpenVettamB:LED_LUXEON_2835")
+			(description "LUXEON 2835 HE 90CRI, 65 mA, Vf 2.71 V typ")
+			(fields
+				(field
+					(name "MPN") "Lumileds L128-5090HA35000K1")
+				(field
+					(name "Footprint") "OpenVettamB:LED_LUXEON_2835")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "LUXEON 2835 HE 90CRI, 65 mA, Vf 2.71 V typ")
+			)
+			(libsource
+				(lib "Device")
+				(part "LED")
+				(description "Light emitting diode")
+			)
+			(property
+				(name "MPN")
+				(value "Lumileds L128-5090HA35000K1")
+			)
+			(property
+				(name "Sheetname")
+				(value "led_mcpcb_revB")
+			)
+			(property
+				(name "Sheetfile")
+				(value "led_mcpcb_revB.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "LED diode")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "LED* LED_SMD:* LED_THT:*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "ab930917-7c9d-5c57-89eb-cfc55ee1bfab")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "D35")
+			(value "CW 5000K")
+			(footprint "OpenVettamB:LED_LUXEON_2835")
+			(description "LUXEON 2835 HE 90CRI, 65 mA, Vf 2.71 V typ")
+			(fields
+				(field
+					(name "MPN") "Lumileds L128-5090HA35000K1")
+				(field
+					(name "Footprint") "OpenVettamB:LED_LUXEON_2835")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "LUXEON 2835 HE 90CRI, 65 mA, Vf 2.71 V typ")
+			)
+			(libsource
+				(lib "Device")
+				(part "LED")
+				(description "Light emitting diode")
+			)
+			(property
+				(name "MPN")
+				(value "Lumileds L128-5090HA35000K1")
+			)
+			(property
+				(name "Sheetname")
+				(value "led_mcpcb_revB")
+			)
+			(property
+				(name "Sheetfile")
+				(value "led_mcpcb_revB.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "LED diode")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "LED* LED_SMD:* LED_THT:*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "a3dbdfb2-a76f-5e3e-872f-411c4ef8055e")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "D36")
+			(value "CW 5000K")
+			(footprint "OpenVettamB:LED_LUXEON_2835")
+			(description "LUXEON 2835 HE 90CRI, 65 mA, Vf 2.71 V typ")
+			(fields
+				(field
+					(name "MPN") "Lumileds L128-5090HA35000K1")
+				(field
+					(name "Footprint") "OpenVettamB:LED_LUXEON_2835")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "LUXEON 2835 HE 90CRI, 65 mA, Vf 2.71 V typ")
+			)
+			(libsource
+				(lib "Device")
+				(part "LED")
+				(description "Light emitting diode")
+			)
+			(property
+				(name "MPN")
+				(value "Lumileds L128-5090HA35000K1")
+			)
+			(property
+				(name "Sheetname")
+				(value "led_mcpcb_revB")
+			)
+			(property
+				(name "Sheetfile")
+				(value "led_mcpcb_revB.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "LED diode")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "LED* LED_SMD:* LED_THT:*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "f8fd6a3d-266d-5183-acaa-9cdcc9ed9834")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "D37")
+			(value "WW 3000K")
+			(footprint "OpenVettamB:LED_LUXEON_2835")
+			(description "LUXEON 2835 HE 90CRI, 65 mA, Vf 2.71 V typ")
+			(fields
+				(field
+					(name "MPN") "Lumileds L128-3090HA35000K1")
+				(field
+					(name "Footprint") "OpenVettamB:LED_LUXEON_2835")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "LUXEON 2835 HE 90CRI, 65 mA, Vf 2.71 V typ")
+			)
+			(libsource
+				(lib "Device")
+				(part "LED")
+				(description "Light emitting diode")
+			)
+			(property
+				(name "MPN")
+				(value "Lumileds L128-3090HA35000K1")
+			)
+			(property
+				(name "Sheetname")
+				(value "led_mcpcb_revB")
+			)
+			(property
+				(name "Sheetfile")
+				(value "led_mcpcb_revB.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "LED diode")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "LED* LED_SMD:* LED_THT:*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "c7be9d54-f09c-56c3-bc2b-bb4eb240a893")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "D38")
+			(value "WW 3000K")
+			(footprint "OpenVettamB:LED_LUXEON_2835")
+			(description "LUXEON 2835 HE 90CRI, 65 mA, Vf 2.71 V typ")
+			(fields
+				(field
+					(name "MPN") "Lumileds L128-3090HA35000K1")
+				(field
+					(name "Footprint") "OpenVettamB:LED_LUXEON_2835")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "LUXEON 2835 HE 90CRI, 65 mA, Vf 2.71 V typ")
+			)
+			(libsource
+				(lib "Device")
+				(part "LED")
+				(description "Light emitting diode")
+			)
+			(property
+				(name "MPN")
+				(value "Lumileds L128-3090HA35000K1")
+			)
+			(property
+				(name "Sheetname")
+				(value "led_mcpcb_revB")
+			)
+			(property
+				(name "Sheetfile")
+				(value "led_mcpcb_revB.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "LED diode")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "LED* LED_SMD:* LED_THT:*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "6e99da1d-3115-5e14-b79a-b9ea7ec98df4")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "D39")
+			(value "WW 3000K")
+			(footprint "OpenVettamB:LED_LUXEON_2835")
+			(description "LUXEON 2835 HE 90CRI, 65 mA, Vf 2.71 V typ")
+			(fields
+				(field
+					(name "MPN") "Lumileds L128-3090HA35000K1")
+				(field
+					(name "Footprint") "OpenVettamB:LED_LUXEON_2835")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "LUXEON 2835 HE 90CRI, 65 mA, Vf 2.71 V typ")
+			)
+			(libsource
+				(lib "Device")
+				(part "LED")
+				(description "Light emitting diode")
+			)
+			(property
+				(name "MPN")
+				(value "Lumileds L128-3090HA35000K1")
+			)
+			(property
+				(name "Sheetname")
+				(value "led_mcpcb_revB")
+			)
+			(property
+				(name "Sheetfile")
+				(value "led_mcpcb_revB.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "LED diode")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "LED* LED_SMD:* LED_THT:*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "0ac2747b-d2b7-5066-8cd5-7d605c9dd3ab")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "D40")
+			(value "WW 3000K")
+			(footprint "OpenVettamB:LED_LUXEON_2835")
+			(description "LUXEON 2835 HE 90CRI, 65 mA, Vf 2.71 V typ")
+			(fields
+				(field
+					(name "MPN") "Lumileds L128-3090HA35000K1")
+				(field
+					(name "Footprint") "OpenVettamB:LED_LUXEON_2835")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "LUXEON 2835 HE 90CRI, 65 mA, Vf 2.71 V typ")
+			)
+			(libsource
+				(lib "Device")
+				(part "LED")
+				(description "Light emitting diode")
+			)
+			(property
+				(name "MPN")
+				(value "Lumileds L128-3090HA35000K1")
+			)
+			(property
+				(name "Sheetname")
+				(value "led_mcpcb_revB")
+			)
+			(property
+				(name "Sheetfile")
+				(value "led_mcpcb_revB.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "LED diode")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "LED* LED_SMD:* LED_THT:*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "548f4867-ef58-5c4b-a55d-9316a660bd06")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "D41")
+			(value "WW 3000K")
+			(footprint "OpenVettamB:LED_LUXEON_2835")
+			(description "LUXEON 2835 HE 90CRI, 65 mA, Vf 2.71 V typ")
+			(fields
+				(field
+					(name "MPN") "Lumileds L128-3090HA35000K1")
+				(field
+					(name "Footprint") "OpenVettamB:LED_LUXEON_2835")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "LUXEON 2835 HE 90CRI, 65 mA, Vf 2.71 V typ")
+			)
+			(libsource
+				(lib "Device")
+				(part "LED")
+				(description "Light emitting diode")
+			)
+			(property
+				(name "MPN")
+				(value "Lumileds L128-3090HA35000K1")
+			)
+			(property
+				(name "Sheetname")
+				(value "led_mcpcb_revB")
+			)
+			(property
+				(name "Sheetfile")
+				(value "led_mcpcb_revB.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "LED diode")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "LED* LED_SMD:* LED_THT:*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "c2186828-cd6e-54f6-9441-b69799b593b3")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "D42")
+			(value "WW 3000K")
+			(footprint "OpenVettamB:LED_LUXEON_2835")
+			(description "LUXEON 2835 HE 90CRI, 65 mA, Vf 2.71 V typ")
+			(fields
+				(field
+					(name "MPN") "Lumileds L128-3090HA35000K1")
+				(field
+					(name "Footprint") "OpenVettamB:LED_LUXEON_2835")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "LUXEON 2835 HE 90CRI, 65 mA, Vf 2.71 V typ")
+			)
+			(libsource
+				(lib "Device")
+				(part "LED")
+				(description "Light emitting diode")
+			)
+			(property
+				(name "MPN")
+				(value "Lumileds L128-3090HA35000K1")
+			)
+			(property
+				(name "Sheetname")
+				(value "led_mcpcb_revB")
+			)
+			(property
+				(name "Sheetfile")
+				(value "led_mcpcb_revB.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "LED diode")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "LED* LED_SMD:* LED_THT:*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "a2605dc0-11bd-5d0f-b6d8-19288f001459")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "D43")
+			(value "CW 5000K")
+			(footprint "OpenVettamB:LED_LUXEON_2835")
+			(description "LUXEON 2835 HE 90CRI, 65 mA, Vf 2.71 V typ")
+			(fields
+				(field
+					(name "MPN") "Lumileds L128-5090HA35000K1")
+				(field
+					(name "Footprint") "OpenVettamB:LED_LUXEON_2835")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "LUXEON 2835 HE 90CRI, 65 mA, Vf 2.71 V typ")
+			)
+			(libsource
+				(lib "Device")
+				(part "LED")
+				(description "Light emitting diode")
+			)
+			(property
+				(name "MPN")
+				(value "Lumileds L128-5090HA35000K1")
+			)
+			(property
+				(name "Sheetname")
+				(value "led_mcpcb_revB")
+			)
+			(property
+				(name "Sheetfile")
+				(value "led_mcpcb_revB.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "LED diode")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "LED* LED_SMD:* LED_THT:*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "556e8a12-243a-5d74-b050-aad398e5855b")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "D44")
+			(value "CW 5000K")
+			(footprint "OpenVettamB:LED_LUXEON_2835")
+			(description "LUXEON 2835 HE 90CRI, 65 mA, Vf 2.71 V typ")
+			(fields
+				(field
+					(name "MPN") "Lumileds L128-5090HA35000K1")
+				(field
+					(name "Footprint") "OpenVettamB:LED_LUXEON_2835")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "LUXEON 2835 HE 90CRI, 65 mA, Vf 2.71 V typ")
+			)
+			(libsource
+				(lib "Device")
+				(part "LED")
+				(description "Light emitting diode")
+			)
+			(property
+				(name "MPN")
+				(value "Lumileds L128-5090HA35000K1")
+			)
+			(property
+				(name "Sheetname")
+				(value "led_mcpcb_revB")
+			)
+			(property
+				(name "Sheetfile")
+				(value "led_mcpcb_revB.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "LED diode")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "LED* LED_SMD:* LED_THT:*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "83c24df9-db71-5d80-8d1c-af0ce26529b2")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "D45")
+			(value "CW 5000K")
+			(footprint "OpenVettamB:LED_LUXEON_2835")
+			(description "LUXEON 2835 HE 90CRI, 65 mA, Vf 2.71 V typ")
+			(fields
+				(field
+					(name "MPN") "Lumileds L128-5090HA35000K1")
+				(field
+					(name "Footprint") "OpenVettamB:LED_LUXEON_2835")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "LUXEON 2835 HE 90CRI, 65 mA, Vf 2.71 V typ")
+			)
+			(libsource
+				(lib "Device")
+				(part "LED")
+				(description "Light emitting diode")
+			)
+			(property
+				(name "MPN")
+				(value "Lumileds L128-5090HA35000K1")
+			)
+			(property
+				(name "Sheetname")
+				(value "led_mcpcb_revB")
+			)
+			(property
+				(name "Sheetfile")
+				(value "led_mcpcb_revB.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "LED diode")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "LED* LED_SMD:* LED_THT:*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "271a9b9b-a3ae-5feb-96df-83a4654c2352")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "D46")
+			(value "CW 5000K")
+			(footprint "OpenVettamB:LED_LUXEON_2835")
+			(description "LUXEON 2835 HE 90CRI, 65 mA, Vf 2.71 V typ")
+			(fields
+				(field
+					(name "MPN") "Lumileds L128-5090HA35000K1")
+				(field
+					(name "Footprint") "OpenVettamB:LED_LUXEON_2835")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "LUXEON 2835 HE 90CRI, 65 mA, Vf 2.71 V typ")
+			)
+			(libsource
+				(lib "Device")
+				(part "LED")
+				(description "Light emitting diode")
+			)
+			(property
+				(name "MPN")
+				(value "Lumileds L128-5090HA35000K1")
+			)
+			(property
+				(name "Sheetname")
+				(value "led_mcpcb_revB")
+			)
+			(property
+				(name "Sheetfile")
+				(value "led_mcpcb_revB.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "LED diode")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "LED* LED_SMD:* LED_THT:*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "8510c8a5-2fd0-52e6-afc7-2eb7a05c15e1")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "D47")
+			(value "CW 5000K")
+			(footprint "OpenVettamB:LED_LUXEON_2835")
+			(description "LUXEON 2835 HE 90CRI, 65 mA, Vf 2.71 V typ")
+			(fields
+				(field
+					(name "MPN") "Lumileds L128-5090HA35000K1")
+				(field
+					(name "Footprint") "OpenVettamB:LED_LUXEON_2835")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "LUXEON 2835 HE 90CRI, 65 mA, Vf 2.71 V typ")
+			)
+			(libsource
+				(lib "Device")
+				(part "LED")
+				(description "Light emitting diode")
+			)
+			(property
+				(name "MPN")
+				(value "Lumileds L128-5090HA35000K1")
+			)
+			(property
+				(name "Sheetname")
+				(value "led_mcpcb_revB")
+			)
+			(property
+				(name "Sheetfile")
+				(value "led_mcpcb_revB.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "LED diode")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "LED* LED_SMD:* LED_THT:*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "5245f49d-e0b1-52df-8ab1-8fb524b95dc1")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "D48")
+			(value "CW 5000K")
+			(footprint "OpenVettamB:LED_LUXEON_2835")
+			(description "LUXEON 2835 HE 90CRI, 65 mA, Vf 2.71 V typ")
+			(fields
+				(field
+					(name "MPN") "Lumileds L128-5090HA35000K1")
+				(field
+					(name "Footprint") "OpenVettamB:LED_LUXEON_2835")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "LUXEON 2835 HE 90CRI, 65 mA, Vf 2.71 V typ")
+			)
+			(libsource
+				(lib "Device")
+				(part "LED")
+				(description "Light emitting diode")
+			)
+			(property
+				(name "MPN")
+				(value "Lumileds L128-5090HA35000K1")
+			)
+			(property
+				(name "Sheetname")
+				(value "led_mcpcb_revB")
+			)
+			(property
+				(name "Sheetfile")
+				(value "led_mcpcb_revB.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "LED diode")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "LED* LED_SMD:* LED_THT:*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "c2950e5f-f635-535c-87f3-87916f308c5d")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "D49")
+			(value "WW 3000K")
+			(footprint "OpenVettamB:LED_LUXEON_2835")
+			(description "LUXEON 2835 HE 90CRI, 65 mA, Vf 2.71 V typ")
+			(fields
+				(field
+					(name "MPN") "Lumileds L128-3090HA35000K1")
+				(field
+					(name "Footprint") "OpenVettamB:LED_LUXEON_2835")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "LUXEON 2835 HE 90CRI, 65 mA, Vf 2.71 V typ")
+			)
+			(libsource
+				(lib "Device")
+				(part "LED")
+				(description "Light emitting diode")
+			)
+			(property
+				(name "MPN")
+				(value "Lumileds L128-3090HA35000K1")
+			)
+			(property
+				(name "Sheetname")
+				(value "led_mcpcb_revB")
+			)
+			(property
+				(name "Sheetfile")
+				(value "led_mcpcb_revB.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "LED diode")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "LED* LED_SMD:* LED_THT:*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "777ba285-3aed-5a31-b87d-a9dd63d85232")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "D50")
+			(value "WW 3000K")
+			(footprint "OpenVettamB:LED_LUXEON_2835")
+			(description "LUXEON 2835 HE 90CRI, 65 mA, Vf 2.71 V typ")
+			(fields
+				(field
+					(name "MPN") "Lumileds L128-3090HA35000K1")
+				(field
+					(name "Footprint") "OpenVettamB:LED_LUXEON_2835")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "LUXEON 2835 HE 90CRI, 65 mA, Vf 2.71 V typ")
+			)
+			(libsource
+				(lib "Device")
+				(part "LED")
+				(description "Light emitting diode")
+			)
+			(property
+				(name "MPN")
+				(value "Lumileds L128-3090HA35000K1")
+			)
+			(property
+				(name "Sheetname")
+				(value "led_mcpcb_revB")
+			)
+			(property
+				(name "Sheetfile")
+				(value "led_mcpcb_revB.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "LED diode")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "LED* LED_SMD:* LED_THT:*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "544fd3ff-fba7-51e9-b139-4442082a7ee9")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "D51")
+			(value "WW 3000K")
+			(footprint "OpenVettamB:LED_LUXEON_2835")
+			(description "LUXEON 2835 HE 90CRI, 65 mA, Vf 2.71 V typ")
+			(fields
+				(field
+					(name "MPN") "Lumileds L128-3090HA35000K1")
+				(field
+					(name "Footprint") "OpenVettamB:LED_LUXEON_2835")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "LUXEON 2835 HE 90CRI, 65 mA, Vf 2.71 V typ")
+			)
+			(libsource
+				(lib "Device")
+				(part "LED")
+				(description "Light emitting diode")
+			)
+			(property
+				(name "MPN")
+				(value "Lumileds L128-3090HA35000K1")
+			)
+			(property
+				(name "Sheetname")
+				(value "led_mcpcb_revB")
+			)
+			(property
+				(name "Sheetfile")
+				(value "led_mcpcb_revB.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "LED diode")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "LED* LED_SMD:* LED_THT:*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "320bbfed-3bba-5be6-a499-91a4015eae01")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "D52")
+			(value "WW 3000K")
+			(footprint "OpenVettamB:LED_LUXEON_2835")
+			(description "LUXEON 2835 HE 90CRI, 65 mA, Vf 2.71 V typ")
+			(fields
+				(field
+					(name "MPN") "Lumileds L128-3090HA35000K1")
+				(field
+					(name "Footprint") "OpenVettamB:LED_LUXEON_2835")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "LUXEON 2835 HE 90CRI, 65 mA, Vf 2.71 V typ")
+			)
+			(libsource
+				(lib "Device")
+				(part "LED")
+				(description "Light emitting diode")
+			)
+			(property
+				(name "MPN")
+				(value "Lumileds L128-3090HA35000K1")
+			)
+			(property
+				(name "Sheetname")
+				(value "led_mcpcb_revB")
+			)
+			(property
+				(name "Sheetfile")
+				(value "led_mcpcb_revB.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "LED diode")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "LED* LED_SMD:* LED_THT:*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "6d6739c2-0239-52c6-a67c-06323e351bfd")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "D53")
+			(value "WW 3000K")
+			(footprint "OpenVettamB:LED_LUXEON_2835")
+			(description "LUXEON 2835 HE 90CRI, 65 mA, Vf 2.71 V typ")
+			(fields
+				(field
+					(name "MPN") "Lumileds L128-3090HA35000K1")
+				(field
+					(name "Footprint") "OpenVettamB:LED_LUXEON_2835")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "LUXEON 2835 HE 90CRI, 65 mA, Vf 2.71 V typ")
+			)
+			(libsource
+				(lib "Device")
+				(part "LED")
+				(description "Light emitting diode")
+			)
+			(property
+				(name "MPN")
+				(value "Lumileds L128-3090HA35000K1")
+			)
+			(property
+				(name "Sheetname")
+				(value "led_mcpcb_revB")
+			)
+			(property
+				(name "Sheetfile")
+				(value "led_mcpcb_revB.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "LED diode")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "LED* LED_SMD:* LED_THT:*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "97b31b7f-852c-5330-b930-d2caf61ac4d9")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "D54")
+			(value "WW 3000K")
+			(footprint "OpenVettamB:LED_LUXEON_2835")
+			(description "LUXEON 2835 HE 90CRI, 65 mA, Vf 2.71 V typ")
+			(fields
+				(field
+					(name "MPN") "Lumileds L128-3090HA35000K1")
+				(field
+					(name "Footprint") "OpenVettamB:LED_LUXEON_2835")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "LUXEON 2835 HE 90CRI, 65 mA, Vf 2.71 V typ")
+			)
+			(libsource
+				(lib "Device")
+				(part "LED")
+				(description "Light emitting diode")
+			)
+			(property
+				(name "MPN")
+				(value "Lumileds L128-3090HA35000K1")
+			)
+			(property
+				(name "Sheetname")
+				(value "led_mcpcb_revB")
+			)
+			(property
+				(name "Sheetfile")
+				(value "led_mcpcb_revB.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "LED diode")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "LED* LED_SMD:* LED_THT:*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "baea73da-1b4c-5757-b4de-186cc51f61ea")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "D55")
+			(value "CW 5000K")
+			(footprint "OpenVettamB:LED_LUXEON_2835")
+			(description "LUXEON 2835 HE 90CRI, 65 mA, Vf 2.71 V typ")
+			(fields
+				(field
+					(name "MPN") "Lumileds L128-5090HA35000K1")
+				(field
+					(name "Footprint") "OpenVettamB:LED_LUXEON_2835")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "LUXEON 2835 HE 90CRI, 65 mA, Vf 2.71 V typ")
+			)
+			(libsource
+				(lib "Device")
+				(part "LED")
+				(description "Light emitting diode")
+			)
+			(property
+				(name "MPN")
+				(value "Lumileds L128-5090HA35000K1")
+			)
+			(property
+				(name "Sheetname")
+				(value "led_mcpcb_revB")
+			)
+			(property
+				(name "Sheetfile")
+				(value "led_mcpcb_revB.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "LED diode")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "LED* LED_SMD:* LED_THT:*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "40a667da-c55e-5e04-a91c-53698c33a1a3")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "D56")
+			(value "CW 5000K")
+			(footprint "OpenVettamB:LED_LUXEON_2835")
+			(description "LUXEON 2835 HE 90CRI, 65 mA, Vf 2.71 V typ")
+			(fields
+				(field
+					(name "MPN") "Lumileds L128-5090HA35000K1")
+				(field
+					(name "Footprint") "OpenVettamB:LED_LUXEON_2835")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "LUXEON 2835 HE 90CRI, 65 mA, Vf 2.71 V typ")
+			)
+			(libsource
+				(lib "Device")
+				(part "LED")
+				(description "Light emitting diode")
+			)
+			(property
+				(name "MPN")
+				(value "Lumileds L128-5090HA35000K1")
+			)
+			(property
+				(name "Sheetname")
+				(value "led_mcpcb_revB")
+			)
+			(property
+				(name "Sheetfile")
+				(value "led_mcpcb_revB.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "LED diode")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "LED* LED_SMD:* LED_THT:*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "5cad9f1c-9b87-55cf-a198-277ab8dd9f8e")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "D57")
+			(value "CW 5000K")
+			(footprint "OpenVettamB:LED_LUXEON_2835")
+			(description "LUXEON 2835 HE 90CRI, 65 mA, Vf 2.71 V typ")
+			(fields
+				(field
+					(name "MPN") "Lumileds L128-5090HA35000K1")
+				(field
+					(name "Footprint") "OpenVettamB:LED_LUXEON_2835")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "LUXEON 2835 HE 90CRI, 65 mA, Vf 2.71 V typ")
+			)
+			(libsource
+				(lib "Device")
+				(part "LED")
+				(description "Light emitting diode")
+			)
+			(property
+				(name "MPN")
+				(value "Lumileds L128-5090HA35000K1")
+			)
+			(property
+				(name "Sheetname")
+				(value "led_mcpcb_revB")
+			)
+			(property
+				(name "Sheetfile")
+				(value "led_mcpcb_revB.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "LED diode")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "LED* LED_SMD:* LED_THT:*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "03f4bb86-a6ec-53a4-a3ab-d017b3db31fd")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "D58")
+			(value "CW 5000K")
+			(footprint "OpenVettamB:LED_LUXEON_2835")
+			(description "LUXEON 2835 HE 90CRI, 65 mA, Vf 2.71 V typ")
+			(fields
+				(field
+					(name "MPN") "Lumileds L128-5090HA35000K1")
+				(field
+					(name "Footprint") "OpenVettamB:LED_LUXEON_2835")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "LUXEON 2835 HE 90CRI, 65 mA, Vf 2.71 V typ")
+			)
+			(libsource
+				(lib "Device")
+				(part "LED")
+				(description "Light emitting diode")
+			)
+			(property
+				(name "MPN")
+				(value "Lumileds L128-5090HA35000K1")
+			)
+			(property
+				(name "Sheetname")
+				(value "led_mcpcb_revB")
+			)
+			(property
+				(name "Sheetfile")
+				(value "led_mcpcb_revB.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "LED diode")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "LED* LED_SMD:* LED_THT:*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "ac89a33a-12a3-5447-96fb-392903324397")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "D59")
+			(value "CW 5000K")
+			(footprint "OpenVettamB:LED_LUXEON_2835")
+			(description "LUXEON 2835 HE 90CRI, 65 mA, Vf 2.71 V typ")
+			(fields
+				(field
+					(name "MPN") "Lumileds L128-5090HA35000K1")
+				(field
+					(name "Footprint") "OpenVettamB:LED_LUXEON_2835")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "LUXEON 2835 HE 90CRI, 65 mA, Vf 2.71 V typ")
+			)
+			(libsource
+				(lib "Device")
+				(part "LED")
+				(description "Light emitting diode")
+			)
+			(property
+				(name "MPN")
+				(value "Lumileds L128-5090HA35000K1")
+			)
+			(property
+				(name "Sheetname")
+				(value "led_mcpcb_revB")
+			)
+			(property
+				(name "Sheetfile")
+				(value "led_mcpcb_revB.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "LED diode")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "LED* LED_SMD:* LED_THT:*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "c1a2f4ef-adaa-504a-b7fa-90cd3d7b734f")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "D60")
+			(value "CW 5000K")
+			(footprint "OpenVettamB:LED_LUXEON_2835")
+			(description "LUXEON 2835 HE 90CRI, 65 mA, Vf 2.71 V typ")
+			(fields
+				(field
+					(name "MPN") "Lumileds L128-5090HA35000K1")
+				(field
+					(name "Footprint") "OpenVettamB:LED_LUXEON_2835")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "LUXEON 2835 HE 90CRI, 65 mA, Vf 2.71 V typ")
+			)
+			(libsource
+				(lib "Device")
+				(part "LED")
+				(description "Light emitting diode")
+			)
+			(property
+				(name "MPN")
+				(value "Lumileds L128-5090HA35000K1")
+			)
+			(property
+				(name "Sheetname")
+				(value "led_mcpcb_revB")
+			)
+			(property
+				(name "Sheetfile")
+				(value "led_mcpcb_revB.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "LED diode")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "LED* LED_SMD:* LED_THT:*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "4a868050-b8f1-5043-89b6-e989bd6f1c3f")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "D61")
+			(value "WW 3000K")
+			(footprint "OpenVettamB:LED_LUXEON_2835")
+			(description "LUXEON 2835 HE 90CRI, 65 mA, Vf 2.71 V typ")
+			(fields
+				(field
+					(name "MPN") "Lumileds L128-3090HA35000K1")
+				(field
+					(name "Footprint") "OpenVettamB:LED_LUXEON_2835")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "LUXEON 2835 HE 90CRI, 65 mA, Vf 2.71 V typ")
+			)
+			(libsource
+				(lib "Device")
+				(part "LED")
+				(description "Light emitting diode")
+			)
+			(property
+				(name "MPN")
+				(value "Lumileds L128-3090HA35000K1")
+			)
+			(property
+				(name "Sheetname")
+				(value "led_mcpcb_revB")
+			)
+			(property
+				(name "Sheetfile")
+				(value "led_mcpcb_revB.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "LED diode")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "LED* LED_SMD:* LED_THT:*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "5b23b25e-6001-5476-b717-a716b1d3259f")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "D62")
+			(value "WW 3000K")
+			(footprint "OpenVettamB:LED_LUXEON_2835")
+			(description "LUXEON 2835 HE 90CRI, 65 mA, Vf 2.71 V typ")
+			(fields
+				(field
+					(name "MPN") "Lumileds L128-3090HA35000K1")
+				(field
+					(name "Footprint") "OpenVettamB:LED_LUXEON_2835")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "LUXEON 2835 HE 90CRI, 65 mA, Vf 2.71 V typ")
+			)
+			(libsource
+				(lib "Device")
+				(part "LED")
+				(description "Light emitting diode")
+			)
+			(property
+				(name "MPN")
+				(value "Lumileds L128-3090HA35000K1")
+			)
+			(property
+				(name "Sheetname")
+				(value "led_mcpcb_revB")
+			)
+			(property
+				(name "Sheetfile")
+				(value "led_mcpcb_revB.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "LED diode")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "LED* LED_SMD:* LED_THT:*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "b8e9ac72-e918-5ca4-8097-37fcbfd146d0")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "D63")
+			(value "WW 3000K")
+			(footprint "OpenVettamB:LED_LUXEON_2835")
+			(description "LUXEON 2835 HE 90CRI, 65 mA, Vf 2.71 V typ")
+			(fields
+				(field
+					(name "MPN") "Lumileds L128-3090HA35000K1")
+				(field
+					(name "Footprint") "OpenVettamB:LED_LUXEON_2835")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "LUXEON 2835 HE 90CRI, 65 mA, Vf 2.71 V typ")
+			)
+			(libsource
+				(lib "Device")
+				(part "LED")
+				(description "Light emitting diode")
+			)
+			(property
+				(name "MPN")
+				(value "Lumileds L128-3090HA35000K1")
+			)
+			(property
+				(name "Sheetname")
+				(value "led_mcpcb_revB")
+			)
+			(property
+				(name "Sheetfile")
+				(value "led_mcpcb_revB.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "LED diode")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "LED* LED_SMD:* LED_THT:*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "3fdaf33f-a25b-579a-901f-7f30cadad648")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "D64")
+			(value "WW 3000K")
+			(footprint "OpenVettamB:LED_LUXEON_2835")
+			(description "LUXEON 2835 HE 90CRI, 65 mA, Vf 2.71 V typ")
+			(fields
+				(field
+					(name "MPN") "Lumileds L128-3090HA35000K1")
+				(field
+					(name "Footprint") "OpenVettamB:LED_LUXEON_2835")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "LUXEON 2835 HE 90CRI, 65 mA, Vf 2.71 V typ")
+			)
+			(libsource
+				(lib "Device")
+				(part "LED")
+				(description "Light emitting diode")
+			)
+			(property
+				(name "MPN")
+				(value "Lumileds L128-3090HA35000K1")
+			)
+			(property
+				(name "Sheetname")
+				(value "led_mcpcb_revB")
+			)
+			(property
+				(name "Sheetfile")
+				(value "led_mcpcb_revB.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "LED diode")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "LED* LED_SMD:* LED_THT:*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "8ba9ae3f-1618-5312-a95d-546f203bbe6f")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "D65")
+			(value "WW 3000K")
+			(footprint "OpenVettamB:LED_LUXEON_2835")
+			(description "LUXEON 2835 HE 90CRI, 65 mA, Vf 2.71 V typ")
+			(fields
+				(field
+					(name "MPN") "Lumileds L128-3090HA35000K1")
+				(field
+					(name "Footprint") "OpenVettamB:LED_LUXEON_2835")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "LUXEON 2835 HE 90CRI, 65 mA, Vf 2.71 V typ")
+			)
+			(libsource
+				(lib "Device")
+				(part "LED")
+				(description "Light emitting diode")
+			)
+			(property
+				(name "MPN")
+				(value "Lumileds L128-3090HA35000K1")
+			)
+			(property
+				(name "Sheetname")
+				(value "led_mcpcb_revB")
+			)
+			(property
+				(name "Sheetfile")
+				(value "led_mcpcb_revB.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "LED diode")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "LED* LED_SMD:* LED_THT:*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "83b50930-96cf-5438-b4e6-40db2dcdf37f")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "D66")
+			(value "WW 3000K")
+			(footprint "OpenVettamB:LED_LUXEON_2835")
+			(description "LUXEON 2835 HE 90CRI, 65 mA, Vf 2.71 V typ")
+			(fields
+				(field
+					(name "MPN") "Lumileds L128-3090HA35000K1")
+				(field
+					(name "Footprint") "OpenVettamB:LED_LUXEON_2835")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "LUXEON 2835 HE 90CRI, 65 mA, Vf 2.71 V typ")
+			)
+			(libsource
+				(lib "Device")
+				(part "LED")
+				(description "Light emitting diode")
+			)
+			(property
+				(name "MPN")
+				(value "Lumileds L128-3090HA35000K1")
+			)
+			(property
+				(name "Sheetname")
+				(value "led_mcpcb_revB")
+			)
+			(property
+				(name "Sheetfile")
+				(value "led_mcpcb_revB.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "LED diode")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "LED* LED_SMD:* LED_THT:*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "9931f9f0-d96a-553f-b5e6-804a38ac4152")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "D67")
+			(value "CW 5000K")
+			(footprint "OpenVettamB:LED_LUXEON_2835")
+			(description "LUXEON 2835 HE 90CRI, 65 mA, Vf 2.71 V typ")
+			(fields
+				(field
+					(name "MPN") "Lumileds L128-5090HA35000K1")
+				(field
+					(name "Footprint") "OpenVettamB:LED_LUXEON_2835")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "LUXEON 2835 HE 90CRI, 65 mA, Vf 2.71 V typ")
+			)
+			(libsource
+				(lib "Device")
+				(part "LED")
+				(description "Light emitting diode")
+			)
+			(property
+				(name "MPN")
+				(value "Lumileds L128-5090HA35000K1")
+			)
+			(property
+				(name "Sheetname")
+				(value "led_mcpcb_revB")
+			)
+			(property
+				(name "Sheetfile")
+				(value "led_mcpcb_revB.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "LED diode")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "LED* LED_SMD:* LED_THT:*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "234b4dde-4c3a-5bea-ae5b-182c42cf0ba7")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "D68")
+			(value "CW 5000K")
+			(footprint "OpenVettamB:LED_LUXEON_2835")
+			(description "LUXEON 2835 HE 90CRI, 65 mA, Vf 2.71 V typ")
+			(fields
+				(field
+					(name "MPN") "Lumileds L128-5090HA35000K1")
+				(field
+					(name "Footprint") "OpenVettamB:LED_LUXEON_2835")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "LUXEON 2835 HE 90CRI, 65 mA, Vf 2.71 V typ")
+			)
+			(libsource
+				(lib "Device")
+				(part "LED")
+				(description "Light emitting diode")
+			)
+			(property
+				(name "MPN")
+				(value "Lumileds L128-5090HA35000K1")
+			)
+			(property
+				(name "Sheetname")
+				(value "led_mcpcb_revB")
+			)
+			(property
+				(name "Sheetfile")
+				(value "led_mcpcb_revB.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "LED diode")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "LED* LED_SMD:* LED_THT:*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "886bcef1-379f-5353-b7dc-131008527dd7")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "D69")
+			(value "CW 5000K")
+			(footprint "OpenVettamB:LED_LUXEON_2835")
+			(description "LUXEON 2835 HE 90CRI, 65 mA, Vf 2.71 V typ")
+			(fields
+				(field
+					(name "MPN") "Lumileds L128-5090HA35000K1")
+				(field
+					(name "Footprint") "OpenVettamB:LED_LUXEON_2835")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "LUXEON 2835 HE 90CRI, 65 mA, Vf 2.71 V typ")
+			)
+			(libsource
+				(lib "Device")
+				(part "LED")
+				(description "Light emitting diode")
+			)
+			(property
+				(name "MPN")
+				(value "Lumileds L128-5090HA35000K1")
+			)
+			(property
+				(name "Sheetname")
+				(value "led_mcpcb_revB")
+			)
+			(property
+				(name "Sheetfile")
+				(value "led_mcpcb_revB.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "LED diode")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "LED* LED_SMD:* LED_THT:*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "ae56b042-9df4-524d-a62c-7d60c26c1812")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "D70")
+			(value "CW 5000K")
+			(footprint "OpenVettamB:LED_LUXEON_2835")
+			(description "LUXEON 2835 HE 90CRI, 65 mA, Vf 2.71 V typ")
+			(fields
+				(field
+					(name "MPN") "Lumileds L128-5090HA35000K1")
+				(field
+					(name "Footprint") "OpenVettamB:LED_LUXEON_2835")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "LUXEON 2835 HE 90CRI, 65 mA, Vf 2.71 V typ")
+			)
+			(libsource
+				(lib "Device")
+				(part "LED")
+				(description "Light emitting diode")
+			)
+			(property
+				(name "MPN")
+				(value "Lumileds L128-5090HA35000K1")
+			)
+			(property
+				(name "Sheetname")
+				(value "led_mcpcb_revB")
+			)
+			(property
+				(name "Sheetfile")
+				(value "led_mcpcb_revB.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "LED diode")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "LED* LED_SMD:* LED_THT:*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "7f592c4e-2f07-5501-9518-29838365ccf5")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "D71")
+			(value "CW 5000K")
+			(footprint "OpenVettamB:LED_LUXEON_2835")
+			(description "LUXEON 2835 HE 90CRI, 65 mA, Vf 2.71 V typ")
+			(fields
+				(field
+					(name "MPN") "Lumileds L128-5090HA35000K1")
+				(field
+					(name "Footprint") "OpenVettamB:LED_LUXEON_2835")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "LUXEON 2835 HE 90CRI, 65 mA, Vf 2.71 V typ")
+			)
+			(libsource
+				(lib "Device")
+				(part "LED")
+				(description "Light emitting diode")
+			)
+			(property
+				(name "MPN")
+				(value "Lumileds L128-5090HA35000K1")
+			)
+			(property
+				(name "Sheetname")
+				(value "led_mcpcb_revB")
+			)
+			(property
+				(name "Sheetfile")
+				(value "led_mcpcb_revB.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "LED diode")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "LED* LED_SMD:* LED_THT:*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "442310c4-e43c-5239-829d-a42804870712")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "D72")
+			(value "CW 5000K")
+			(footprint "OpenVettamB:LED_LUXEON_2835")
+			(description "LUXEON 2835 HE 90CRI, 65 mA, Vf 2.71 V typ")
+			(fields
+				(field
+					(name "MPN") "Lumileds L128-5090HA35000K1")
+				(field
+					(name "Footprint") "OpenVettamB:LED_LUXEON_2835")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "LUXEON 2835 HE 90CRI, 65 mA, Vf 2.71 V typ")
+			)
+			(libsource
+				(lib "Device")
+				(part "LED")
+				(description "Light emitting diode")
+			)
+			(property
+				(name "MPN")
+				(value "Lumileds L128-5090HA35000K1")
+			)
+			(property
+				(name "Sheetname")
+				(value "led_mcpcb_revB")
+			)
+			(property
+				(name "Sheetfile")
+				(value "led_mcpcb_revB.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "LED diode")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "LED* LED_SMD:* LED_THT:*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "9d5f131d-4777-5f63-a7e4-ed6a585c4327")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "D73")
+			(value "WW 3000K")
+			(footprint "OpenVettamB:LED_LUXEON_2835")
+			(description "LUXEON 2835 HE 90CRI, 65 mA, Vf 2.71 V typ")
+			(fields
+				(field
+					(name "MPN") "Lumileds L128-3090HA35000K1")
+				(field
+					(name "Footprint") "OpenVettamB:LED_LUXEON_2835")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "LUXEON 2835 HE 90CRI, 65 mA, Vf 2.71 V typ")
+			)
+			(libsource
+				(lib "Device")
+				(part "LED")
+				(description "Light emitting diode")
+			)
+			(property
+				(name "MPN")
+				(value "Lumileds L128-3090HA35000K1")
+			)
+			(property
+				(name "Sheetname")
+				(value "led_mcpcb_revB")
+			)
+			(property
+				(name "Sheetfile")
+				(value "led_mcpcb_revB.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "LED diode")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "LED* LED_SMD:* LED_THT:*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "32a385ac-cab0-5519-9f2a-63220e2359bd")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "D74")
+			(value "WW 3000K")
+			(footprint "OpenVettamB:LED_LUXEON_2835")
+			(description "LUXEON 2835 HE 90CRI, 65 mA, Vf 2.71 V typ")
+			(fields
+				(field
+					(name "MPN") "Lumileds L128-3090HA35000K1")
+				(field
+					(name "Footprint") "OpenVettamB:LED_LUXEON_2835")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "LUXEON 2835 HE 90CRI, 65 mA, Vf 2.71 V typ")
+			)
+			(libsource
+				(lib "Device")
+				(part "LED")
+				(description "Light emitting diode")
+			)
+			(property
+				(name "MPN")
+				(value "Lumileds L128-3090HA35000K1")
+			)
+			(property
+				(name "Sheetname")
+				(value "led_mcpcb_revB")
+			)
+			(property
+				(name "Sheetfile")
+				(value "led_mcpcb_revB.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "LED diode")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "LED* LED_SMD:* LED_THT:*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "786ff48a-3375-502c-b81c-6f2710706bc7")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "D75")
+			(value "WW 3000K")
+			(footprint "OpenVettamB:LED_LUXEON_2835")
+			(description "LUXEON 2835 HE 90CRI, 65 mA, Vf 2.71 V typ")
+			(fields
+				(field
+					(name "MPN") "Lumileds L128-3090HA35000K1")
+				(field
+					(name "Footprint") "OpenVettamB:LED_LUXEON_2835")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "LUXEON 2835 HE 90CRI, 65 mA, Vf 2.71 V typ")
+			)
+			(libsource
+				(lib "Device")
+				(part "LED")
+				(description "Light emitting diode")
+			)
+			(property
+				(name "MPN")
+				(value "Lumileds L128-3090HA35000K1")
+			)
+			(property
+				(name "Sheetname")
+				(value "led_mcpcb_revB")
+			)
+			(property
+				(name "Sheetfile")
+				(value "led_mcpcb_revB.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "LED diode")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "LED* LED_SMD:* LED_THT:*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "8b63eae7-104d-5010-9b74-79bc8fb6058d")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "D76")
+			(value "WW 3000K")
+			(footprint "OpenVettamB:LED_LUXEON_2835")
+			(description "LUXEON 2835 HE 90CRI, 65 mA, Vf 2.71 V typ")
+			(fields
+				(field
+					(name "MPN") "Lumileds L128-3090HA35000K1")
+				(field
+					(name "Footprint") "OpenVettamB:LED_LUXEON_2835")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "LUXEON 2835 HE 90CRI, 65 mA, Vf 2.71 V typ")
+			)
+			(libsource
+				(lib "Device")
+				(part "LED")
+				(description "Light emitting diode")
+			)
+			(property
+				(name "MPN")
+				(value "Lumileds L128-3090HA35000K1")
+			)
+			(property
+				(name "Sheetname")
+				(value "led_mcpcb_revB")
+			)
+			(property
+				(name "Sheetfile")
+				(value "led_mcpcb_revB.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "LED diode")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "LED* LED_SMD:* LED_THT:*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "3c810ed8-e99c-51fd-8562-5d231d928d49")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "D77")
+			(value "WW 3000K")
+			(footprint "OpenVettamB:LED_LUXEON_2835")
+			(description "LUXEON 2835 HE 90CRI, 65 mA, Vf 2.71 V typ")
+			(fields
+				(field
+					(name "MPN") "Lumileds L128-3090HA35000K1")
+				(field
+					(name "Footprint") "OpenVettamB:LED_LUXEON_2835")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "LUXEON 2835 HE 90CRI, 65 mA, Vf 2.71 V typ")
+			)
+			(libsource
+				(lib "Device")
+				(part "LED")
+				(description "Light emitting diode")
+			)
+			(property
+				(name "MPN")
+				(value "Lumileds L128-3090HA35000K1")
+			)
+			(property
+				(name "Sheetname")
+				(value "led_mcpcb_revB")
+			)
+			(property
+				(name "Sheetfile")
+				(value "led_mcpcb_revB.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "LED diode")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "LED* LED_SMD:* LED_THT:*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "09ef0dc5-885d-5019-9edb-d4d3fba8bc33")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "D78")
+			(value "WW 3000K")
+			(footprint "OpenVettamB:LED_LUXEON_2835")
+			(description "LUXEON 2835 HE 90CRI, 65 mA, Vf 2.71 V typ")
+			(fields
+				(field
+					(name "MPN") "Lumileds L128-3090HA35000K1")
+				(field
+					(name "Footprint") "OpenVettamB:LED_LUXEON_2835")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "LUXEON 2835 HE 90CRI, 65 mA, Vf 2.71 V typ")
+			)
+			(libsource
+				(lib "Device")
+				(part "LED")
+				(description "Light emitting diode")
+			)
+			(property
+				(name "MPN")
+				(value "Lumileds L128-3090HA35000K1")
+			)
+			(property
+				(name "Sheetname")
+				(value "led_mcpcb_revB")
+			)
+			(property
+				(name "Sheetfile")
+				(value "led_mcpcb_revB.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "LED diode")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "LED* LED_SMD:* LED_THT:*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "37b906db-93ed-53b5-9f03-8978892546d9")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "D79")
+			(value "CW 5000K")
+			(footprint "OpenVettamB:LED_LUXEON_2835")
+			(description "LUXEON 2835 HE 90CRI, 65 mA, Vf 2.71 V typ")
+			(fields
+				(field
+					(name "MPN") "Lumileds L128-5090HA35000K1")
+				(field
+					(name "Footprint") "OpenVettamB:LED_LUXEON_2835")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "LUXEON 2835 HE 90CRI, 65 mA, Vf 2.71 V typ")
+			)
+			(libsource
+				(lib "Device")
+				(part "LED")
+				(description "Light emitting diode")
+			)
+			(property
+				(name "MPN")
+				(value "Lumileds L128-5090HA35000K1")
+			)
+			(property
+				(name "Sheetname")
+				(value "led_mcpcb_revB")
+			)
+			(property
+				(name "Sheetfile")
+				(value "led_mcpcb_revB.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "LED diode")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "LED* LED_SMD:* LED_THT:*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "5f63967b-b3db-5af2-b7c0-155ce0313b3f")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "D80")
+			(value "CW 5000K")
+			(footprint "OpenVettamB:LED_LUXEON_2835")
+			(description "LUXEON 2835 HE 90CRI, 65 mA, Vf 2.71 V typ")
+			(fields
+				(field
+					(name "MPN") "Lumileds L128-5090HA35000K1")
+				(field
+					(name "Footprint") "OpenVettamB:LED_LUXEON_2835")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "LUXEON 2835 HE 90CRI, 65 mA, Vf 2.71 V typ")
+			)
+			(libsource
+				(lib "Device")
+				(part "LED")
+				(description "Light emitting diode")
+			)
+			(property
+				(name "MPN")
+				(value "Lumileds L128-5090HA35000K1")
+			)
+			(property
+				(name "Sheetname")
+				(value "led_mcpcb_revB")
+			)
+			(property
+				(name "Sheetfile")
+				(value "led_mcpcb_revB.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "LED diode")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "LED* LED_SMD:* LED_THT:*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "530ab7db-59ba-5b3e-bf70-94cf52ef1e1f")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "D81")
+			(value "CW 5000K")
+			(footprint "OpenVettamB:LED_LUXEON_2835")
+			(description "LUXEON 2835 HE 90CRI, 65 mA, Vf 2.71 V typ")
+			(fields
+				(field
+					(name "MPN") "Lumileds L128-5090HA35000K1")
+				(field
+					(name "Footprint") "OpenVettamB:LED_LUXEON_2835")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "LUXEON 2835 HE 90CRI, 65 mA, Vf 2.71 V typ")
+			)
+			(libsource
+				(lib "Device")
+				(part "LED")
+				(description "Light emitting diode")
+			)
+			(property
+				(name "MPN")
+				(value "Lumileds L128-5090HA35000K1")
+			)
+			(property
+				(name "Sheetname")
+				(value "led_mcpcb_revB")
+			)
+			(property
+				(name "Sheetfile")
+				(value "led_mcpcb_revB.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "LED diode")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "LED* LED_SMD:* LED_THT:*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "b0c31d23-9c55-5785-b0d3-14709df3870b")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "D82")
+			(value "CW 5000K")
+			(footprint "OpenVettamB:LED_LUXEON_2835")
+			(description "LUXEON 2835 HE 90CRI, 65 mA, Vf 2.71 V typ")
+			(fields
+				(field
+					(name "MPN") "Lumileds L128-5090HA35000K1")
+				(field
+					(name "Footprint") "OpenVettamB:LED_LUXEON_2835")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "LUXEON 2835 HE 90CRI, 65 mA, Vf 2.71 V typ")
+			)
+			(libsource
+				(lib "Device")
+				(part "LED")
+				(description "Light emitting diode")
+			)
+			(property
+				(name "MPN")
+				(value "Lumileds L128-5090HA35000K1")
+			)
+			(property
+				(name "Sheetname")
+				(value "led_mcpcb_revB")
+			)
+			(property
+				(name "Sheetfile")
+				(value "led_mcpcb_revB.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "LED diode")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "LED* LED_SMD:* LED_THT:*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "a75ab8d3-8768-5542-a0b2-429bd412ccf5")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "D83")
+			(value "CW 5000K")
+			(footprint "OpenVettamB:LED_LUXEON_2835")
+			(description "LUXEON 2835 HE 90CRI, 65 mA, Vf 2.71 V typ")
+			(fields
+				(field
+					(name "MPN") "Lumileds L128-5090HA35000K1")
+				(field
+					(name "Footprint") "OpenVettamB:LED_LUXEON_2835")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "LUXEON 2835 HE 90CRI, 65 mA, Vf 2.71 V typ")
+			)
+			(libsource
+				(lib "Device")
+				(part "LED")
+				(description "Light emitting diode")
+			)
+			(property
+				(name "MPN")
+				(value "Lumileds L128-5090HA35000K1")
+			)
+			(property
+				(name "Sheetname")
+				(value "led_mcpcb_revB")
+			)
+			(property
+				(name "Sheetfile")
+				(value "led_mcpcb_revB.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "LED diode")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "LED* LED_SMD:* LED_THT:*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "5b3b7aa9-caac-56ca-9d3f-bc99a5e4af4d")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "D84")
+			(value "CW 5000K")
+			(footprint "OpenVettamB:LED_LUXEON_2835")
+			(description "LUXEON 2835 HE 90CRI, 65 mA, Vf 2.71 V typ")
+			(fields
+				(field
+					(name "MPN") "Lumileds L128-5090HA35000K1")
+				(field
+					(name "Footprint") "OpenVettamB:LED_LUXEON_2835")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "LUXEON 2835 HE 90CRI, 65 mA, Vf 2.71 V typ")
+			)
+			(libsource
+				(lib "Device")
+				(part "LED")
+				(description "Light emitting diode")
+			)
+			(property
+				(name "MPN")
+				(value "Lumileds L128-5090HA35000K1")
+			)
+			(property
+				(name "Sheetname")
+				(value "led_mcpcb_revB")
+			)
+			(property
+				(name "Sheetfile")
+				(value "led_mcpcb_revB.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "LED diode")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "LED* LED_SMD:* LED_THT:*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "2aeddb6b-a735-57c0-b360-6049957e559d")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "FID1")
+			(value "FID")
+			(footprint "OpenVettamB:Fiducial_1mm_Mask2mm")
+			(fields
+				(field
+					(name "Footprint") "OpenVettamB:Fiducial_1mm_Mask2mm")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Mechanical")
+				(part "Fiducial")
+				(description "Fiducial Marker")
+			)
+			(property
+				(name "Sheetname")
+				(value "led_mcpcb_revB")
+			)
+			(property
+				(name "Sheetfile")
+				(value "led_mcpcb_revB.kicad_sch")
+			)
+			(property
+				(name "exclude_from_bom")
+			)
+			(property
+				(name "ki_keywords")
+				(value "fiducial marker")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "Fiducial*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "3542b37e-6e29-5a61-9d2d-2e63f8ff752c")
+			(units
+				(unit
+					(name "A")
+					(pins)
+				)
+			)
+		)
+		(comp
+			(ref "FID2")
+			(value "FID")
+			(footprint "OpenVettamB:Fiducial_1mm_Mask2mm")
+			(fields
+				(field
+					(name "Footprint") "OpenVettamB:Fiducial_1mm_Mask2mm")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Mechanical")
+				(part "Fiducial")
+				(description "Fiducial Marker")
+			)
+			(property
+				(name "Sheetname")
+				(value "led_mcpcb_revB")
+			)
+			(property
+				(name "Sheetfile")
+				(value "led_mcpcb_revB.kicad_sch")
+			)
+			(property
+				(name "exclude_from_bom")
+			)
+			(property
+				(name "ki_keywords")
+				(value "fiducial marker")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "Fiducial*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "93a28014-1203-54b9-952f-2ed83df66e94")
+			(units
+				(unit
+					(name "A")
+					(pins)
+				)
+			)
+		)
+		(comp
+			(ref "FID3")
+			(value "FID")
+			(footprint "OpenVettamB:Fiducial_1mm_Mask2mm")
+			(fields
+				(field
+					(name "Footprint") "OpenVettamB:Fiducial_1mm_Mask2mm")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Mechanical")
+				(part "Fiducial")
+				(description "Fiducial Marker")
+			)
+			(property
+				(name "Sheetname")
+				(value "led_mcpcb_revB")
+			)
+			(property
+				(name "Sheetfile")
+				(value "led_mcpcb_revB.kicad_sch")
+			)
+			(property
+				(name "exclude_from_bom")
+			)
+			(property
+				(name "ki_keywords")
+				(value "fiducial marker")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "Fiducial*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "2270d575-069e-506f-a87d-ee61676a40e2")
+			(units
+				(unit
+					(name "A")
+					(pins)
+				)
+			)
+		)
+		(comp
+			(ref "H1")
+			(value "M3")
+			(footprint "OpenVettamB:MountingHole_3.4mm_KO6.4")
+			(description "Heatsink screw (rev A position)")
+			(fields
+				(field
+					(name "Footprint") "OpenVettamB:MountingHole_3.4mm_KO6.4")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Heatsink screw (rev A position)")
+			)
+			(libsource
+				(lib "Mechanical")
+				(part "MountingHole")
+				(description "Mounting Hole without connection")
+			)
+			(property
+				(name "Sheetname")
+				(value "led_mcpcb_revB")
+			)
+			(property
+				(name "Sheetfile")
+				(value "led_mcpcb_revB.kicad_sch")
+			)
+			(property
+				(name "exclude_from_bom")
+			)
+			(property
+				(name "ki_keywords")
+				(value "mounting hole")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "MountingHole*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "ad1b38f8-a3d9-5b89-934e-442d75852fd7")
+			(units
+				(unit
+					(name "A")
+					(pins)
+				)
+			)
+		)
+		(comp
+			(ref "H2")
+			(value "M3")
+			(footprint "OpenVettamB:MountingHole_3.4mm_KO6.4")
+			(description "Heatsink screw (rev A position)")
+			(fields
+				(field
+					(name "Footprint") "OpenVettamB:MountingHole_3.4mm_KO6.4")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Heatsink screw (rev A position)")
+			)
+			(libsource
+				(lib "Mechanical")
+				(part "MountingHole")
+				(description "Mounting Hole without connection")
+			)
+			(property
+				(name "Sheetname")
+				(value "led_mcpcb_revB")
+			)
+			(property
+				(name "Sheetfile")
+				(value "led_mcpcb_revB.kicad_sch")
+			)
+			(property
+				(name "exclude_from_bom")
+			)
+			(property
+				(name "ki_keywords")
+				(value "mounting hole")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "MountingHole*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "c93818bd-5465-599b-bf0a-3c3f7f01a37b")
+			(units
+				(unit
+					(name "A")
+					(pins)
+				)
+			)
+		)
+		(comp
+			(ref "H3")
+			(value "M3")
+			(footprint "OpenVettamB:MountingHole_3.4mm_KO6.4")
+			(description "Heatsink screw (rev A position)")
+			(fields
+				(field
+					(name "Footprint") "OpenVettamB:MountingHole_3.4mm_KO6.4")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Heatsink screw (rev A position)")
+			)
+			(libsource
+				(lib "Mechanical")
+				(part "MountingHole")
+				(description "Mounting Hole without connection")
+			)
+			(property
+				(name "Sheetname")
+				(value "led_mcpcb_revB")
+			)
+			(property
+				(name "Sheetfile")
+				(value "led_mcpcb_revB.kicad_sch")
+			)
+			(property
+				(name "exclude_from_bom")
+			)
+			(property
+				(name "ki_keywords")
+				(value "mounting hole")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "MountingHole*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "4a991fbf-df8b-574f-b7db-36f3e0d99eef")
+			(units
+				(unit
+					(name "A")
+					(pins)
+				)
+			)
+		)
+		(comp
+			(ref "H4")
+			(value "M3")
+			(footprint "OpenVettamB:MountingHole_3.4mm_KO6.4")
+			(description "Heatsink screw (rev A position)")
+			(fields
+				(field
+					(name "Footprint") "OpenVettamB:MountingHole_3.4mm_KO6.4")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Heatsink screw (rev A position)")
+			)
+			(libsource
+				(lib "Mechanical")
+				(part "MountingHole")
+				(description "Mounting Hole without connection")
+			)
+			(property
+				(name "Sheetname")
+				(value "led_mcpcb_revB")
+			)
+			(property
+				(name "Sheetfile")
+				(value "led_mcpcb_revB.kicad_sch")
+			)
+			(property
+				(name "exclude_from_bom")
+			)
+			(property
+				(name "ki_keywords")
+				(value "mounting hole")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "MountingHole*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "365bdd9e-0b2d-5f7f-847d-7695ebddee18")
+			(units
+				(unit
+					(name "A")
+					(pins)
+				)
+			)
+		)
+		(comp
+			(ref "R1")
+			(value "15R")
+			(footprint "Resistor_SMD:R_1206_3216Metric")
+			(description "String ballast: 0.92 V at 61 mA; survives a shorted LED (0.39 W, sim/lv)")
+			(fields
+				(field
+					(name "MPN") "Panasonic ERJ-P08F15R0V (1206 15R 1% 0.66 W anti-surge)")
+				(field
+					(name "Footprint") "Resistor_SMD:R_1206_3216Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "String ballast: 0.92 V at 61 mA; survives a shorted LED (0.39 W, sim/lv)")
+			)
+			(libsource
+				(lib "Device")
+				(part "R")
+				(description "Resistor")
+			)
+			(property
+				(name "MPN")
+				(value "Panasonic ERJ-P08F15R0V (1206 15R 1% 0.66 W anti-surge)")
+			)
+			(property
+				(name "Sheetname")
+				(value "led_mcpcb_revB")
+			)
+			(property
+				(name "Sheetfile")
+				(value "led_mcpcb_revB.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "R res resistor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "R_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "21d85835-3fa3-529d-bcc6-91a67f734f59")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R2")
+			(value "15R")
+			(footprint "Resistor_SMD:R_1206_3216Metric")
+			(description "String ballast: 0.92 V at 61 mA; survives a shorted LED (0.39 W, sim/lv)")
+			(fields
+				(field
+					(name "MPN") "Panasonic ERJ-P08F15R0V (1206 15R 1% 0.66 W anti-surge)")
+				(field
+					(name "Footprint") "Resistor_SMD:R_1206_3216Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "String ballast: 0.92 V at 61 mA; survives a shorted LED (0.39 W, sim/lv)")
+			)
+			(libsource
+				(lib "Device")
+				(part "R")
+				(description "Resistor")
+			)
+			(property
+				(name "MPN")
+				(value "Panasonic ERJ-P08F15R0V (1206 15R 1% 0.66 W anti-surge)")
+			)
+			(property
+				(name "Sheetname")
+				(value "led_mcpcb_revB")
+			)
+			(property
+				(name "Sheetfile")
+				(value "led_mcpcb_revB.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "R res resistor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "R_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "1cc505bc-e461-5918-a9c3-21230ebad17b")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R3")
+			(value "15R")
+			(footprint "Resistor_SMD:R_1206_3216Metric")
+			(description "String ballast: 0.92 V at 61 mA; survives a shorted LED (0.39 W, sim/lv)")
+			(fields
+				(field
+					(name "MPN") "Panasonic ERJ-P08F15R0V (1206 15R 1% 0.66 W anti-surge)")
+				(field
+					(name "Footprint") "Resistor_SMD:R_1206_3216Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "String ballast: 0.92 V at 61 mA; survives a shorted LED (0.39 W, sim/lv)")
+			)
+			(libsource
+				(lib "Device")
+				(part "R")
+				(description "Resistor")
+			)
+			(property
+				(name "MPN")
+				(value "Panasonic ERJ-P08F15R0V (1206 15R 1% 0.66 W anti-surge)")
+			)
+			(property
+				(name "Sheetname")
+				(value "led_mcpcb_revB")
+			)
+			(property
+				(name "Sheetfile")
+				(value "led_mcpcb_revB.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "R res resistor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "R_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "2965e394-8001-5a73-a53c-666847a0e9b8")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R4")
+			(value "15R")
+			(footprint "Resistor_SMD:R_1206_3216Metric")
+			(description "String ballast: 0.92 V at 61 mA; survives a shorted LED (0.39 W, sim/lv)")
+			(fields
+				(field
+					(name "MPN") "Panasonic ERJ-P08F15R0V (1206 15R 1% 0.66 W anti-surge)")
+				(field
+					(name "Footprint") "Resistor_SMD:R_1206_3216Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "String ballast: 0.92 V at 61 mA; survives a shorted LED (0.39 W, sim/lv)")
+			)
+			(libsource
+				(lib "Device")
+				(part "R")
+				(description "Resistor")
+			)
+			(property
+				(name "MPN")
+				(value "Panasonic ERJ-P08F15R0V (1206 15R 1% 0.66 W anti-surge)")
+			)
+			(property
+				(name "Sheetname")
+				(value "led_mcpcb_revB")
+			)
+			(property
+				(name "Sheetfile")
+				(value "led_mcpcb_revB.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "R res resistor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "R_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "6269df3b-d70e-5d35-b8c5-755f8980eb9b")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R5")
+			(value "15R")
+			(footprint "Resistor_SMD:R_1206_3216Metric")
+			(description "String ballast: 0.92 V at 61 mA; survives a shorted LED (0.39 W, sim/lv)")
+			(fields
+				(field
+					(name "MPN") "Panasonic ERJ-P08F15R0V (1206 15R 1% 0.66 W anti-surge)")
+				(field
+					(name "Footprint") "Resistor_SMD:R_1206_3216Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "String ballast: 0.92 V at 61 mA; survives a shorted LED (0.39 W, sim/lv)")
+			)
+			(libsource
+				(lib "Device")
+				(part "R")
+				(description "Resistor")
+			)
+			(property
+				(name "MPN")
+				(value "Panasonic ERJ-P08F15R0V (1206 15R 1% 0.66 W anti-surge)")
+			)
+			(property
+				(name "Sheetname")
+				(value "led_mcpcb_revB")
+			)
+			(property
+				(name "Sheetfile")
+				(value "led_mcpcb_revB.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "R res resistor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "R_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "a6728e95-d780-5c85-aa8b-1a175222bf9d")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R6")
+			(value "15R")
+			(footprint "Resistor_SMD:R_1206_3216Metric")
+			(description "String ballast: 0.92 V at 61 mA; survives a shorted LED (0.39 W, sim/lv)")
+			(fields
+				(field
+					(name "MPN") "Panasonic ERJ-P08F15R0V (1206 15R 1% 0.66 W anti-surge)")
+				(field
+					(name "Footprint") "Resistor_SMD:R_1206_3216Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "String ballast: 0.92 V at 61 mA; survives a shorted LED (0.39 W, sim/lv)")
+			)
+			(libsource
+				(lib "Device")
+				(part "R")
+				(description "Resistor")
+			)
+			(property
+				(name "MPN")
+				(value "Panasonic ERJ-P08F15R0V (1206 15R 1% 0.66 W anti-surge)")
+			)
+			(property
+				(name "Sheetname")
+				(value "led_mcpcb_revB")
+			)
+			(property
+				(name "Sheetfile")
+				(value "led_mcpcb_revB.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "R res resistor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "R_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "64907da9-5aa5-575d-8b2f-19aa9c277903")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R7")
+			(value "15R")
+			(footprint "Resistor_SMD:R_1206_3216Metric")
+			(description "String ballast: 0.92 V at 61 mA; survives a shorted LED (0.39 W, sim/lv)")
+			(fields
+				(field
+					(name "MPN") "Panasonic ERJ-P08F15R0V (1206 15R 1% 0.66 W anti-surge)")
+				(field
+					(name "Footprint") "Resistor_SMD:R_1206_3216Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "String ballast: 0.92 V at 61 mA; survives a shorted LED (0.39 W, sim/lv)")
+			)
+			(libsource
+				(lib "Device")
+				(part "R")
+				(description "Resistor")
+			)
+			(property
+				(name "MPN")
+				(value "Panasonic ERJ-P08F15R0V (1206 15R 1% 0.66 W anti-surge)")
+			)
+			(property
+				(name "Sheetname")
+				(value "led_mcpcb_revB")
+			)
+			(property
+				(name "Sheetfile")
+				(value "led_mcpcb_revB.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "R res resistor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "R_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "573936ad-7127-5079-b3dd-5eafc727a6ed")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R8")
+			(value "15R")
+			(footprint "Resistor_SMD:R_1206_3216Metric")
+			(description "String ballast: 0.92 V at 61 mA; survives a shorted LED (0.39 W, sim/lv)")
+			(fields
+				(field
+					(name "MPN") "Panasonic ERJ-P08F15R0V (1206 15R 1% 0.66 W anti-surge)")
+				(field
+					(name "Footprint") "Resistor_SMD:R_1206_3216Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "String ballast: 0.92 V at 61 mA; survives a shorted LED (0.39 W, sim/lv)")
+			)
+			(libsource
+				(lib "Device")
+				(part "R")
+				(description "Resistor")
+			)
+			(property
+				(name "MPN")
+				(value "Panasonic ERJ-P08F15R0V (1206 15R 1% 0.66 W anti-surge)")
+			)
+			(property
+				(name "Sheetname")
+				(value "led_mcpcb_revB")
+			)
+			(property
+				(name "Sheetfile")
+				(value "led_mcpcb_revB.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "R res resistor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "R_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "77d44d2d-be03-5197-b87f-5a32c6b7e310")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R9")
+			(value "15R")
+			(footprint "Resistor_SMD:R_1206_3216Metric")
+			(description "String ballast: 0.92 V at 61 mA; survives a shorted LED (0.39 W, sim/lv)")
+			(fields
+				(field
+					(name "MPN") "Panasonic ERJ-P08F15R0V (1206 15R 1% 0.66 W anti-surge)")
+				(field
+					(name "Footprint") "Resistor_SMD:R_1206_3216Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "String ballast: 0.92 V at 61 mA; survives a shorted LED (0.39 W, sim/lv)")
+			)
+			(libsource
+				(lib "Device")
+				(part "R")
+				(description "Resistor")
+			)
+			(property
+				(name "MPN")
+				(value "Panasonic ERJ-P08F15R0V (1206 15R 1% 0.66 W anti-surge)")
+			)
+			(property
+				(name "Sheetname")
+				(value "led_mcpcb_revB")
+			)
+			(property
+				(name "Sheetfile")
+				(value "led_mcpcb_revB.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "R res resistor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "R_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "a59ad48b-dd1b-5b3f-b125-1d8addd4a2d7")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R10")
+			(value "15R")
+			(footprint "Resistor_SMD:R_1206_3216Metric")
+			(description "String ballast: 0.92 V at 61 mA; survives a shorted LED (0.39 W, sim/lv)")
+			(fields
+				(field
+					(name "MPN") "Panasonic ERJ-P08F15R0V (1206 15R 1% 0.66 W anti-surge)")
+				(field
+					(name "Footprint") "Resistor_SMD:R_1206_3216Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "String ballast: 0.92 V at 61 mA; survives a shorted LED (0.39 W, sim/lv)")
+			)
+			(libsource
+				(lib "Device")
+				(part "R")
+				(description "Resistor")
+			)
+			(property
+				(name "MPN")
+				(value "Panasonic ERJ-P08F15R0V (1206 15R 1% 0.66 W anti-surge)")
+			)
+			(property
+				(name "Sheetname")
+				(value "led_mcpcb_revB")
+			)
+			(property
+				(name "Sheetfile")
+				(value "led_mcpcb_revB.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "R res resistor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "R_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "ff23bdee-a9f7-5d1a-b28c-4a004e4c3b97")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R11")
+			(value "15R")
+			(footprint "Resistor_SMD:R_1206_3216Metric")
+			(description "String ballast: 0.92 V at 61 mA; survives a shorted LED (0.39 W, sim/lv)")
+			(fields
+				(field
+					(name "MPN") "Panasonic ERJ-P08F15R0V (1206 15R 1% 0.66 W anti-surge)")
+				(field
+					(name "Footprint") "Resistor_SMD:R_1206_3216Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "String ballast: 0.92 V at 61 mA; survives a shorted LED (0.39 W, sim/lv)")
+			)
+			(libsource
+				(lib "Device")
+				(part "R")
+				(description "Resistor")
+			)
+			(property
+				(name "MPN")
+				(value "Panasonic ERJ-P08F15R0V (1206 15R 1% 0.66 W anti-surge)")
+			)
+			(property
+				(name "Sheetname")
+				(value "led_mcpcb_revB")
+			)
+			(property
+				(name "Sheetfile")
+				(value "led_mcpcb_revB.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "R res resistor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "R_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "27c1779a-9615-53ee-8746-28190e39c1f4")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R12")
+			(value "15R")
+			(footprint "Resistor_SMD:R_1206_3216Metric")
+			(description "String ballast: 0.92 V at 61 mA; survives a shorted LED (0.39 W, sim/lv)")
+			(fields
+				(field
+					(name "MPN") "Panasonic ERJ-P08F15R0V (1206 15R 1% 0.66 W anti-surge)")
+				(field
+					(name "Footprint") "Resistor_SMD:R_1206_3216Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "String ballast: 0.92 V at 61 mA; survives a shorted LED (0.39 W, sim/lv)")
+			)
+			(libsource
+				(lib "Device")
+				(part "R")
+				(description "Resistor")
+			)
+			(property
+				(name "MPN")
+				(value "Panasonic ERJ-P08F15R0V (1206 15R 1% 0.66 W anti-surge)")
+			)
+			(property
+				(name "Sheetname")
+				(value "led_mcpcb_revB")
+			)
+			(property
+				(name "Sheetfile")
+				(value "led_mcpcb_revB.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "R res resistor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "R_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "a5c53625-c015-5042-bef5-e3f3ea6723a1")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R13")
+			(value "15R")
+			(footprint "Resistor_SMD:R_1206_3216Metric")
+			(description "String ballast: 0.92 V at 61 mA; survives a shorted LED (0.39 W, sim/lv)")
+			(fields
+				(field
+					(name "MPN") "Panasonic ERJ-P08F15R0V (1206 15R 1% 0.66 W anti-surge)")
+				(field
+					(name "Footprint") "Resistor_SMD:R_1206_3216Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "String ballast: 0.92 V at 61 mA; survives a shorted LED (0.39 W, sim/lv)")
+			)
+			(libsource
+				(lib "Device")
+				(part "R")
+				(description "Resistor")
+			)
+			(property
+				(name "MPN")
+				(value "Panasonic ERJ-P08F15R0V (1206 15R 1% 0.66 W anti-surge)")
+			)
+			(property
+				(name "Sheetname")
+				(value "led_mcpcb_revB")
+			)
+			(property
+				(name "Sheetfile")
+				(value "led_mcpcb_revB.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "R res resistor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "R_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "f6c4ab05-2894-5ba2-84cb-c3ede3e4584a")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R14")
+			(value "15R")
+			(footprint "Resistor_SMD:R_1206_3216Metric")
+			(description "String ballast: 0.92 V at 61 mA; survives a shorted LED (0.39 W, sim/lv)")
+			(fields
+				(field
+					(name "MPN") "Panasonic ERJ-P08F15R0V (1206 15R 1% 0.66 W anti-surge)")
+				(field
+					(name "Footprint") "Resistor_SMD:R_1206_3216Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "String ballast: 0.92 V at 61 mA; survives a shorted LED (0.39 W, sim/lv)")
+			)
+			(libsource
+				(lib "Device")
+				(part "R")
+				(description "Resistor")
+			)
+			(property
+				(name "MPN")
+				(value "Panasonic ERJ-P08F15R0V (1206 15R 1% 0.66 W anti-surge)")
+			)
+			(property
+				(name "Sheetname")
+				(value "led_mcpcb_revB")
+			)
+			(property
+				(name "Sheetfile")
+				(value "led_mcpcb_revB.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "R res resistor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "R_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "cc03b953-70da-523c-b8e6-cde0a764e97d")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "TH1")
+			(value "10k B3380")
+			(footprint "Resistor_SMD:R_0603_1608Metric")
+			(description "LED board temperature (to ESP32 ADC)")
+			(fields
+				(field
+					(name "MPN") "Murata NCP18XH103F03RB")
+				(field
+					(name "Footprint") "Resistor_SMD:R_0603_1608Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "LED board temperature (to ESP32 ADC)")
+			)
+			(libsource
+				(lib "Device")
+				(part "Thermistor_NTC")
+				(description "Temperature dependent resistor, negative temperature coefficient")
+			)
+			(property
+				(name "MPN")
+				(value "Murata NCP18XH103F03RB")
+			)
+			(property
+				(name "Sheetname")
+				(value "led_mcpcb_revB")
+			)
+			(property
+				(name "Sheetfile")
+				(value "led_mcpcb_revB.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "thermistor NTC resistor sensor RTD")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "R_* RV_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "fa8be119-6aee-5acb-8316-6e8085b38e6f")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "W1")
+			(value "+24V (LED anode)")
+			(footprint "OpenVettamB:WirePad_SMD_2.2x3.2mm")
+			(description "Solder pad for wire from main board (through centre hole)")
+			(fields
+				(field
+					(name "Footprint") "OpenVettamB:WirePad_SMD_2.2x3.2mm")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Solder pad for wire from main board (through centre hole)")
+			)
+			(libsource
+				(lib "Connector_Generic")
+				(part "Conn_01x01")
+				(description "Generic connector, single row, 01x01, script generated (kicad-library-utils/schlib/autogen/connector/)")
+			)
+			(property
+				(name "Sheetname")
+				(value "led_mcpcb_revB")
+			)
+			(property
+				(name "Sheetfile")
+				(value "led_mcpcb_revB.kicad_sch")
+			)
+			(property
+				(name "exclude_from_bom")
+			)
+			(property
+				(name "ki_keywords")
+				(value "connector")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "Connector*:*_1x??_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "2781cf5f-e882-5334-b763-11ca8e073869")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "W2")
+			(value "WW- (warm return)")
+			(footprint "OpenVettamB:WirePad_SMD_2.2x3.2mm")
+			(description "Solder pad for wire from main board (through centre hole)")
+			(fields
+				(field
+					(name "Footprint") "OpenVettamB:WirePad_SMD_2.2x3.2mm")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Solder pad for wire from main board (through centre hole)")
+			)
+			(libsource
+				(lib "Connector_Generic")
+				(part "Conn_01x01")
+				(description "Generic connector, single row, 01x01, script generated (kicad-library-utils/schlib/autogen/connector/)")
+			)
+			(property
+				(name "Sheetname")
+				(value "led_mcpcb_revB")
+			)
+			(property
+				(name "Sheetfile")
+				(value "led_mcpcb_revB.kicad_sch")
+			)
+			(property
+				(name "exclude_from_bom")
+			)
+			(property
+				(name "ki_keywords")
+				(value "connector")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "Connector*:*_1x??_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "a1d8a28d-0c4b-5497-a507-fc613eef0968")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "W3")
+			(value "CW- (cool return)")
+			(footprint "OpenVettamB:WirePad_SMD_2.2x3.2mm")
+			(description "Solder pad for wire from main board (through centre hole)")
+			(fields
+				(field
+					(name "Footprint") "OpenVettamB:WirePad_SMD_2.2x3.2mm")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Solder pad for wire from main board (through centre hole)")
+			)
+			(libsource
+				(lib "Connector_Generic")
+				(part "Conn_01x01")
+				(description "Generic connector, single row, 01x01, script generated (kicad-library-utils/schlib/autogen/connector/)")
+			)
+			(property
+				(name "Sheetname")
+				(value "led_mcpcb_revB")
+			)
+			(property
+				(name "Sheetfile")
+				(value "led_mcpcb_revB.kicad_sch")
+			)
+			(property
+				(name "exclude_from_bom")
+			)
+			(property
+				(name "ki_keywords")
+				(value "connector")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "Connector*:*_1x??_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "0d77a256-486d-5819-800e-24b7262f4ff9")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "W4")
+			(value "NTC")
+			(footprint "OpenVettamB:WirePad_SMD_2.2x3.2mm")
+			(description "Solder pad for wire from main board (through centre hole)")
+			(fields
+				(field
+					(name "Footprint") "OpenVettamB:WirePad_SMD_2.2x3.2mm")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Solder pad for wire from main board (through centre hole)")
+			)
+			(libsource
+				(lib "Connector_Generic")
+				(part "Conn_01x01")
+				(description "Generic connector, single row, 01x01, script generated (kicad-library-utils/schlib/autogen/connector/)")
+			)
+			(property
+				(name "Sheetname")
+				(value "led_mcpcb_revB")
+			)
+			(property
+				(name "Sheetfile")
+				(value "led_mcpcb_revB.kicad_sch")
+			)
+			(property
+				(name "exclude_from_bom")
+			)
+			(property
+				(name "ki_keywords")
+				(value "connector")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "Connector*:*_1x??_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "3f3bf909-4679-5c39-a418-9d6333508a18")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "W5")
+			(value "NTC GND")
+			(footprint "OpenVettamB:WirePad_SMD_2.2x3.2mm")
+			(description "Solder pad for wire from main board (through centre hole)")
+			(fields
+				(field
+					(name "Footprint") "OpenVettamB:WirePad_SMD_2.2x3.2mm")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Solder pad for wire from main board (through centre hole)")
+			)
+			(libsource
+				(lib "Connector_Generic")
+				(part "Conn_01x01")
+				(description "Generic connector, single row, 01x01, script generated (kicad-library-utils/schlib/autogen/connector/)")
+			)
+			(property
+				(name "Sheetname")
+				(value "led_mcpcb_revB")
+			)
+			(property
+				(name "Sheetfile")
+				(value "led_mcpcb_revB.kicad_sch")
+			)
+			(property
+				(name "exclude_from_bom")
+			)
+			(property
+				(name "ki_keywords")
+				(value "connector")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "Connector*:*_1x??_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "dcd36dfa-c466-5326-8387-83ab6ebf190f")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+					)
+				)
+			)
+		)
+	)
+	(groups)
+	(variants)
+	(libparts
+		(libpart
+			(lib "Connector_Generic")
+			(part "Conn_01x01")
+			(description "Generic connector, single row, 01x01, script generated (kicad-library-utils/schlib/autogen/connector/)")
+			(footprints
+				(fp "Connector*:*_1x??_*")
+			)
+			(fields
+				(field
+					(name "Reference") "J")
+				(field
+					(name "Value") "Conn_01x01")
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Generic connector, single row, 01x01, script generated (kicad-library-utils/schlib/autogen/connector/)")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "Pin_1")
+					(type "passive")
+				)
+			)
+		)
+		(libpart
+			(lib "Device")
+			(part "LED")
+			(description "Light emitting diode")
+			(footprints
+				(fp "LED*")
+				(fp "LED_SMD:*")
+				(fp "LED_THT:*")
+			)
+			(fields
+				(field
+					(name "Reference") "D")
+				(field
+					(name "Value") "LED")
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Light emitting diode")
+				(field
+					(name "Sim.Pins") "1=K 2=A")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "K")
+					(type "passive")
+				)
+				(pin
+					(num "2")
+					(name "A")
+					(type "passive")
+				)
+			)
+		)
+		(libpart
+			(lib "Device")
+			(part "R")
+			(description "Resistor")
+			(footprints
+				(fp "R_*")
+			)
+			(fields
+				(field
+					(name "Reference") "R")
+				(field
+					(name "Value") "R")
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Resistor")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "")
+					(type "passive")
+				)
+				(pin
+					(num "2")
+					(name "")
+					(type "passive")
+				)
+			)
+		)
+		(libpart
+			(lib "Device")
+			(part "Thermistor_NTC")
+			(description "Temperature dependent resistor, negative temperature coefficient")
+			(footprints
+				(fp "R_*")
+				(fp "RV_*")
+			)
+			(fields
+				(field
+					(name "Reference") "TH")
+				(field
+					(name "Value") "Thermistor_NTC")
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Temperature dependent resistor, negative temperature coefficient")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "")
+					(type "passive")
+				)
+				(pin
+					(num "2")
+					(name "")
+					(type "passive")
+				)
+			)
+		)
+		(libpart
+			(lib "Mechanical")
+			(part "Fiducial")
+			(description "Fiducial Marker")
+			(footprints
+				(fp "Fiducial*")
+			)
+			(fields
+				(field
+					(name "Reference") "FID")
+				(field
+					(name "Value") "Fiducial")
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Fiducial Marker")
+			)
+		)
+		(libpart
+			(lib "Mechanical")
+			(part "MountingHole")
+			(description "Mounting Hole without connection")
+			(footprints
+				(fp "MountingHole*")
+			)
+			(fields
+				(field
+					(name "Reference") "H")
+				(field
+					(name "Value") "MountingHole")
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Mounting Hole without connection")
+			)
+		)
+	)
+	(libraries
+		(library
+			(logical "Connector_Generic")
+			(uri "${KICAD10_SYMBOL_DIR}/Connector_Generic.kicad_sym")
+		)
+		(library
+			(logical "Device")
+			(uri "${KICAD10_SYMBOL_DIR}/Device.kicad_sym")
+		)
+		(library
+			(logical "Mechanical")
+			(uri "${KICAD10_SYMBOL_DIR}/Mechanical.kicad_sym")
+		)
+	)
+	(nets
+		(net
+			(code "1")
+			(name "+24V")
+			(class "Default")
+			(node
+				(ref "D1")
+				(pin "2")
+				(pinfunction "A_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "D13")
+				(pin "2")
+				(pinfunction "A_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "D19")
+				(pin "2")
+				(pinfunction "A_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "D25")
+				(pin "2")
+				(pinfunction "A_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "D31")
+				(pin "2")
+				(pinfunction "A_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "D37")
+				(pin "2")
+				(pinfunction "A_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "D43")
+				(pin "2")
+				(pinfunction "A_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "D49")
+				(pin "2")
+				(pinfunction "A_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "D55")
+				(pin "2")
+				(pinfunction "A_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "D61")
+				(pin "2")
+				(pinfunction "A_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "D67")
+				(pin "2")
+				(pinfunction "A_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "D7")
+				(pin "2")
+				(pinfunction "A_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "D73")
+				(pin "2")
+				(pinfunction "A_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "D79")
+				(pin "2")
+				(pinfunction "A_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "W1")
+				(pin "1")
+				(pinfunction "Pin_1_1")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "2")
+			(name "/CW-")
+			(class "Default")
+			(node
+				(ref "R10")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "R12")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "R14")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "R2")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "R4")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "R6")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "R8")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "W3")
+				(pin "1")
+				(pinfunction "Pin_1_1")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "3")
+			(name "/NTC")
+			(class "Default")
+			(node
+				(ref "TH1")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "W4")
+				(pin "1")
+				(pinfunction "Pin_1_1")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "4")
+			(name "/NTC_GND")
+			(class "Default")
+			(node
+				(ref "TH1")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "W5")
+				(pin "1")
+				(pinfunction "Pin_1_1")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "5")
+			(name "/WW-")
+			(class "Default")
+			(node
+				(ref "R1")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "R11")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "R13")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "R3")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "R5")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "R7")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "R9")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "W2")
+				(pin "1")
+				(pinfunction "Pin_1_1")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "6")
+			(name "Net-(D1-K)")
+			(class "Default")
+			(node
+				(ref "D1")
+				(pin "1")
+				(pinfunction "K_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "D2")
+				(pin "2")
+				(pinfunction "A_2")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "7")
+			(name "Net-(D2-K)")
+			(class "Default")
+			(node
+				(ref "D2")
+				(pin "1")
+				(pinfunction "K_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "D3")
+				(pin "2")
+				(pinfunction "A_2")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "8")
+			(name "Net-(D3-K)")
+			(class "Default")
+			(node
+				(ref "D3")
+				(pin "1")
+				(pinfunction "K_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "D4")
+				(pin "2")
+				(pinfunction "A_2")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "9")
+			(name "Net-(D4-K)")
+			(class "Default")
+			(node
+				(ref "D4")
+				(pin "1")
+				(pinfunction "K_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "D5")
+				(pin "2")
+				(pinfunction "A_2")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "10")
+			(name "Net-(D5-K)")
+			(class "Default")
+			(node
+				(ref "D5")
+				(pin "1")
+				(pinfunction "K_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "D6")
+				(pin "2")
+				(pinfunction "A_2")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "11")
+			(name "Net-(D6-K)")
+			(class "Default")
+			(node
+				(ref "D6")
+				(pin "1")
+				(pinfunction "K_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "R1")
+				(pin "1")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "12")
+			(name "Net-(D7-K)")
+			(class "Default")
+			(node
+				(ref "D7")
+				(pin "1")
+				(pinfunction "K_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "D8")
+				(pin "2")
+				(pinfunction "A_2")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "13")
+			(name "Net-(D8-K)")
+			(class "Default")
+			(node
+				(ref "D8")
+				(pin "1")
+				(pinfunction "K_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "D9")
+				(pin "2")
+				(pinfunction "A_2")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "14")
+			(name "Net-(D10-A)")
+			(class "Default")
+			(node
+				(ref "D10")
+				(pin "2")
+				(pinfunction "A_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "D9")
+				(pin "1")
+				(pinfunction "K_1")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "15")
+			(name "Net-(D10-K)")
+			(class "Default")
+			(node
+				(ref "D10")
+				(pin "1")
+				(pinfunction "K_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "D11")
+				(pin "2")
+				(pinfunction "A_2")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "16")
+			(name "Net-(D11-K)")
+			(class "Default")
+			(node
+				(ref "D11")
+				(pin "1")
+				(pinfunction "K_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "D12")
+				(pin "2")
+				(pinfunction "A_2")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "17")
+			(name "Net-(D12-K)")
+			(class "Default")
+			(node
+				(ref "D12")
+				(pin "1")
+				(pinfunction "K_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "R2")
+				(pin "1")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "18")
+			(name "Net-(D13-K)")
+			(class "Default")
+			(node
+				(ref "D13")
+				(pin "1")
+				(pinfunction "K_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "D14")
+				(pin "2")
+				(pinfunction "A_2")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "19")
+			(name "Net-(D14-K)")
+			(class "Default")
+			(node
+				(ref "D14")
+				(pin "1")
+				(pinfunction "K_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "D15")
+				(pin "2")
+				(pinfunction "A_2")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "20")
+			(name "Net-(D15-K)")
+			(class "Default")
+			(node
+				(ref "D15")
+				(pin "1")
+				(pinfunction "K_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "D16")
+				(pin "2")
+				(pinfunction "A_2")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "21")
+			(name "Net-(D16-K)")
+			(class "Default")
+			(node
+				(ref "D16")
+				(pin "1")
+				(pinfunction "K_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "D17")
+				(pin "2")
+				(pinfunction "A_2")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "22")
+			(name "Net-(D17-K)")
+			(class "Default")
+			(node
+				(ref "D17")
+				(pin "1")
+				(pinfunction "K_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "D18")
+				(pin "2")
+				(pinfunction "A_2")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "23")
+			(name "Net-(D18-K)")
+			(class "Default")
+			(node
+				(ref "D18")
+				(pin "1")
+				(pinfunction "K_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "R3")
+				(pin "1")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "24")
+			(name "Net-(D19-K)")
+			(class "Default")
+			(node
+				(ref "D19")
+				(pin "1")
+				(pinfunction "K_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "D20")
+				(pin "2")
+				(pinfunction "A_2")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "25")
+			(name "Net-(D20-K)")
+			(class "Default")
+			(node
+				(ref "D20")
+				(pin "1")
+				(pinfunction "K_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "D21")
+				(pin "2")
+				(pinfunction "A_2")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "26")
+			(name "Net-(D21-K)")
+			(class "Default")
+			(node
+				(ref "D21")
+				(pin "1")
+				(pinfunction "K_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "D22")
+				(pin "2")
+				(pinfunction "A_2")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "27")
+			(name "Net-(D22-K)")
+			(class "Default")
+			(node
+				(ref "D22")
+				(pin "1")
+				(pinfunction "K_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "D23")
+				(pin "2")
+				(pinfunction "A_2")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "28")
+			(name "Net-(D23-K)")
+			(class "Default")
+			(node
+				(ref "D23")
+				(pin "1")
+				(pinfunction "K_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "D24")
+				(pin "2")
+				(pinfunction "A_2")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "29")
+			(name "Net-(D24-K)")
+			(class "Default")
+			(node
+				(ref "D24")
+				(pin "1")
+				(pinfunction "K_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "R4")
+				(pin "1")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "30")
+			(name "Net-(D25-K)")
+			(class "Default")
+			(node
+				(ref "D25")
+				(pin "1")
+				(pinfunction "K_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "D26")
+				(pin "2")
+				(pinfunction "A_2")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "31")
+			(name "Net-(D26-K)")
+			(class "Default")
+			(node
+				(ref "D26")
+				(pin "1")
+				(pinfunction "K_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "D27")
+				(pin "2")
+				(pinfunction "A_2")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "32")
+			(name "Net-(D27-K)")
+			(class "Default")
+			(node
+				(ref "D27")
+				(pin "1")
+				(pinfunction "K_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "D28")
+				(pin "2")
+				(pinfunction "A_2")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "33")
+			(name "Net-(D28-K)")
+			(class "Default")
+			(node
+				(ref "D28")
+				(pin "1")
+				(pinfunction "K_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "D29")
+				(pin "2")
+				(pinfunction "A_2")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "34")
+			(name "Net-(D29-K)")
+			(class "Default")
+			(node
+				(ref "D29")
+				(pin "1")
+				(pinfunction "K_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "D30")
+				(pin "2")
+				(pinfunction "A_2")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "35")
+			(name "Net-(D30-K)")
+			(class "Default")
+			(node
+				(ref "D30")
+				(pin "1")
+				(pinfunction "K_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "R5")
+				(pin "1")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "36")
+			(name "Net-(D31-K)")
+			(class "Default")
+			(node
+				(ref "D31")
+				(pin "1")
+				(pinfunction "K_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "D32")
+				(pin "2")
+				(pinfunction "A_2")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "37")
+			(name "Net-(D32-K)")
+			(class "Default")
+			(node
+				(ref "D32")
+				(pin "1")
+				(pinfunction "K_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "D33")
+				(pin "2")
+				(pinfunction "A_2")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "38")
+			(name "Net-(D33-K)")
+			(class "Default")
+			(node
+				(ref "D33")
+				(pin "1")
+				(pinfunction "K_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "D34")
+				(pin "2")
+				(pinfunction "A_2")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "39")
+			(name "Net-(D34-K)")
+			(class "Default")
+			(node
+				(ref "D34")
+				(pin "1")
+				(pinfunction "K_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "D35")
+				(pin "2")
+				(pinfunction "A_2")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "40")
+			(name "Net-(D35-K)")
+			(class "Default")
+			(node
+				(ref "D35")
+				(pin "1")
+				(pinfunction "K_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "D36")
+				(pin "2")
+				(pinfunction "A_2")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "41")
+			(name "Net-(D36-K)")
+			(class "Default")
+			(node
+				(ref "D36")
+				(pin "1")
+				(pinfunction "K_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "R6")
+				(pin "1")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "42")
+			(name "Net-(D37-K)")
+			(class "Default")
+			(node
+				(ref "D37")
+				(pin "1")
+				(pinfunction "K_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "D38")
+				(pin "2")
+				(pinfunction "A_2")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "43")
+			(name "Net-(D38-K)")
+			(class "Default")
+			(node
+				(ref "D38")
+				(pin "1")
+				(pinfunction "K_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "D39")
+				(pin "2")
+				(pinfunction "A_2")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "44")
+			(name "Net-(D39-K)")
+			(class "Default")
+			(node
+				(ref "D39")
+				(pin "1")
+				(pinfunction "K_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "D40")
+				(pin "2")
+				(pinfunction "A_2")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "45")
+			(name "Net-(D40-K)")
+			(class "Default")
+			(node
+				(ref "D40")
+				(pin "1")
+				(pinfunction "K_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "D41")
+				(pin "2")
+				(pinfunction "A_2")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "46")
+			(name "Net-(D41-K)")
+			(class "Default")
+			(node
+				(ref "D41")
+				(pin "1")
+				(pinfunction "K_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "D42")
+				(pin "2")
+				(pinfunction "A_2")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "47")
+			(name "Net-(D42-K)")
+			(class "Default")
+			(node
+				(ref "D42")
+				(pin "1")
+				(pinfunction "K_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "R7")
+				(pin "1")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "48")
+			(name "Net-(D43-K)")
+			(class "Default")
+			(node
+				(ref "D43")
+				(pin "1")
+				(pinfunction "K_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "D44")
+				(pin "2")
+				(pinfunction "A_2")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "49")
+			(name "Net-(D44-K)")
+			(class "Default")
+			(node
+				(ref "D44")
+				(pin "1")
+				(pinfunction "K_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "D45")
+				(pin "2")
+				(pinfunction "A_2")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "50")
+			(name "Net-(D45-K)")
+			(class "Default")
+			(node
+				(ref "D45")
+				(pin "1")
+				(pinfunction "K_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "D46")
+				(pin "2")
+				(pinfunction "A_2")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "51")
+			(name "Net-(D46-K)")
+			(class "Default")
+			(node
+				(ref "D46")
+				(pin "1")
+				(pinfunction "K_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "D47")
+				(pin "2")
+				(pinfunction "A_2")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "52")
+			(name "Net-(D47-K)")
+			(class "Default")
+			(node
+				(ref "D47")
+				(pin "1")
+				(pinfunction "K_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "D48")
+				(pin "2")
+				(pinfunction "A_2")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "53")
+			(name "Net-(D48-K)")
+			(class "Default")
+			(node
+				(ref "D48")
+				(pin "1")
+				(pinfunction "K_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "R8")
+				(pin "1")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "54")
+			(name "Net-(D49-K)")
+			(class "Default")
+			(node
+				(ref "D49")
+				(pin "1")
+				(pinfunction "K_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "D50")
+				(pin "2")
+				(pinfunction "A_2")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "55")
+			(name "Net-(D50-K)")
+			(class "Default")
+			(node
+				(ref "D50")
+				(pin "1")
+				(pinfunction "K_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "D51")
+				(pin "2")
+				(pinfunction "A_2")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "56")
+			(name "Net-(D51-K)")
+			(class "Default")
+			(node
+				(ref "D51")
+				(pin "1")
+				(pinfunction "K_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "D52")
+				(pin "2")
+				(pinfunction "A_2")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "57")
+			(name "Net-(D52-K)")
+			(class "Default")
+			(node
+				(ref "D52")
+				(pin "1")
+				(pinfunction "K_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "D53")
+				(pin "2")
+				(pinfunction "A_2")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "58")
+			(name "Net-(D53-K)")
+			(class "Default")
+			(node
+				(ref "D53")
+				(pin "1")
+				(pinfunction "K_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "D54")
+				(pin "2")
+				(pinfunction "A_2")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "59")
+			(name "Net-(D54-K)")
+			(class "Default")
+			(node
+				(ref "D54")
+				(pin "1")
+				(pinfunction "K_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "R9")
+				(pin "1")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "60")
+			(name "Net-(D55-K)")
+			(class "Default")
+			(node
+				(ref "D55")
+				(pin "1")
+				(pinfunction "K_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "D56")
+				(pin "2")
+				(pinfunction "A_2")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "61")
+			(name "Net-(D56-K)")
+			(class "Default")
+			(node
+				(ref "D56")
+				(pin "1")
+				(pinfunction "K_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "D57")
+				(pin "2")
+				(pinfunction "A_2")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "62")
+			(name "Net-(D57-K)")
+			(class "Default")
+			(node
+				(ref "D57")
+				(pin "1")
+				(pinfunction "K_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "D58")
+				(pin "2")
+				(pinfunction "A_2")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "63")
+			(name "Net-(D58-K)")
+			(class "Default")
+			(node
+				(ref "D58")
+				(pin "1")
+				(pinfunction "K_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "D59")
+				(pin "2")
+				(pinfunction "A_2")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "64")
+			(name "Net-(D59-K)")
+			(class "Default")
+			(node
+				(ref "D59")
+				(pin "1")
+				(pinfunction "K_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "D60")
+				(pin "2")
+				(pinfunction "A_2")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "65")
+			(name "Net-(D60-K)")
+			(class "Default")
+			(node
+				(ref "D60")
+				(pin "1")
+				(pinfunction "K_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "R10")
+				(pin "1")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "66")
+			(name "Net-(D61-K)")
+			(class "Default")
+			(node
+				(ref "D61")
+				(pin "1")
+				(pinfunction "K_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "D62")
+				(pin "2")
+				(pinfunction "A_2")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "67")
+			(name "Net-(D62-K)")
+			(class "Default")
+			(node
+				(ref "D62")
+				(pin "1")
+				(pinfunction "K_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "D63")
+				(pin "2")
+				(pinfunction "A_2")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "68")
+			(name "Net-(D63-K)")
+			(class "Default")
+			(node
+				(ref "D63")
+				(pin "1")
+				(pinfunction "K_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "D64")
+				(pin "2")
+				(pinfunction "A_2")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "69")
+			(name "Net-(D64-K)")
+			(class "Default")
+			(node
+				(ref "D64")
+				(pin "1")
+				(pinfunction "K_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "D65")
+				(pin "2")
+				(pinfunction "A_2")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "70")
+			(name "Net-(D65-K)")
+			(class "Default")
+			(node
+				(ref "D65")
+				(pin "1")
+				(pinfunction "K_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "D66")
+				(pin "2")
+				(pinfunction "A_2")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "71")
+			(name "Net-(D66-K)")
+			(class "Default")
+			(node
+				(ref "D66")
+				(pin "1")
+				(pinfunction "K_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "R11")
+				(pin "1")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "72")
+			(name "Net-(D67-K)")
+			(class "Default")
+			(node
+				(ref "D67")
+				(pin "1")
+				(pinfunction "K_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "D68")
+				(pin "2")
+				(pinfunction "A_2")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "73")
+			(name "Net-(D68-K)")
+			(class "Default")
+			(node
+				(ref "D68")
+				(pin "1")
+				(pinfunction "K_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "D69")
+				(pin "2")
+				(pinfunction "A_2")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "74")
+			(name "Net-(D69-K)")
+			(class "Default")
+			(node
+				(ref "D69")
+				(pin "1")
+				(pinfunction "K_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "D70")
+				(pin "2")
+				(pinfunction "A_2")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "75")
+			(name "Net-(D70-K)")
+			(class "Default")
+			(node
+				(ref "D70")
+				(pin "1")
+				(pinfunction "K_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "D71")
+				(pin "2")
+				(pinfunction "A_2")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "76")
+			(name "Net-(D71-K)")
+			(class "Default")
+			(node
+				(ref "D71")
+				(pin "1")
+				(pinfunction "K_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "D72")
+				(pin "2")
+				(pinfunction "A_2")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "77")
+			(name "Net-(D72-K)")
+			(class "Default")
+			(node
+				(ref "D72")
+				(pin "1")
+				(pinfunction "K_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "R12")
+				(pin "1")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "78")
+			(name "Net-(D73-K)")
+			(class "Default")
+			(node
+				(ref "D73")
+				(pin "1")
+				(pinfunction "K_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "D74")
+				(pin "2")
+				(pinfunction "A_2")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "79")
+			(name "Net-(D74-K)")
+			(class "Default")
+			(node
+				(ref "D74")
+				(pin "1")
+				(pinfunction "K_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "D75")
+				(pin "2")
+				(pinfunction "A_2")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "80")
+			(name "Net-(D75-K)")
+			(class "Default")
+			(node
+				(ref "D75")
+				(pin "1")
+				(pinfunction "K_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "D76")
+				(pin "2")
+				(pinfunction "A_2")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "81")
+			(name "Net-(D76-K)")
+			(class "Default")
+			(node
+				(ref "D76")
+				(pin "1")
+				(pinfunction "K_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "D77")
+				(pin "2")
+				(pinfunction "A_2")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "82")
+			(name "Net-(D77-K)")
+			(class "Default")
+			(node
+				(ref "D77")
+				(pin "1")
+				(pinfunction "K_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "D78")
+				(pin "2")
+				(pinfunction "A_2")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "83")
+			(name "Net-(D78-K)")
+			(class "Default")
+			(node
+				(ref "D78")
+				(pin "1")
+				(pinfunction "K_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "R13")
+				(pin "1")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "84")
+			(name "Net-(D79-K)")
+			(class "Default")
+			(node
+				(ref "D79")
+				(pin "1")
+				(pinfunction "K_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "D80")
+				(pin "2")
+				(pinfunction "A_2")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "85")
+			(name "Net-(D80-K)")
+			(class "Default")
+			(node
+				(ref "D80")
+				(pin "1")
+				(pinfunction "K_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "D81")
+				(pin "2")
+				(pinfunction "A_2")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "86")
+			(name "Net-(D81-K)")
+			(class "Default")
+			(node
+				(ref "D81")
+				(pin "1")
+				(pinfunction "K_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "D82")
+				(pin "2")
+				(pinfunction "A_2")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "87")
+			(name "Net-(D82-K)")
+			(class "Default")
+			(node
+				(ref "D82")
+				(pin "1")
+				(pinfunction "K_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "D83")
+				(pin "2")
+				(pinfunction "A_2")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "88")
+			(name "Net-(D83-K)")
+			(class "Default")
+			(node
+				(ref "D83")
+				(pin "1")
+				(pinfunction "K_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "D84")
+				(pin "2")
+				(pinfunction "A_2")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "89")
+			(name "Net-(D84-K)")
+			(class "Default")
+			(node
+				(ref "D84")
+				(pin "1")
+				(pinfunction "K_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "R14")
+				(pin "1")
+				(pintype "passive")
+			)
+		)
+	)
+)

@@ -1,0 +1,5 @@
+"Designators","Value","Footprint","MPN","Description","Qty"
+"D1-D6,D13-D18,D25-D30,D37-D42,D49-D54,D61-D66,D73-D78","WW 3000K","OpenVettamB:LED_LUXEON_2835","Lumileds L128-3090HA35000K1","LUXEON 2835 HE 90CRI, 65 mA, Vf 2.71 V typ","42"
+"D7-D12,D19-D24,D31-D36,D43-D48,D55-D60,D67-D72,D79-D84","CW 5000K","OpenVettamB:LED_LUXEON_2835","Lumileds L128-5090HA35000K1","LUXEON 2835 HE 90CRI, 65 mA, Vf 2.71 V typ","42"
+"R1-R14","15R","Resistor_SMD:R_1206_3216Metric","Panasonic ERJ-P08F15R0V (1206 15R 1% 0.66 W anti-surge)","String ballast: 0.92 V at 61 mA; survives a shorted LED (0.39 W, sim/lv)","14"
+"TH1","10k B3380","Resistor_SMD:R_0603_1608Metric","Murata NCP18XH103F03RB","LED board temperature (to ESP32 ADC)","1"

@@ -1,0 +1,9 @@
+analog 12.5 % without RDAMP: Iled 53.06 mA, COMP 0.622 V
+bleed100k  d_int   0.3 %  Iled_ss 0.000 mA (sim 0.111)  ideal 0.159 mA  ratio 0.00  IL 0.107 mA  bleed-div 0.115 mA  Vstr 13.65
+bleed100k  d_int   1.0 %  Iled_ss 0.203 mA (sim 0.266)  ideal 0.531 mA  ratio 0.38  IL 0.321 mA  bleed-div 0.118 mA  Vstr 13.87
+bleed100k  d_int   3.0 %  Iled_ss 2.424 mA (sim 2.425)  ideal 1.592 mA  ratio 1.52  IL 2.549 mA  bleed-div 0.124 mA  Vstr 14.42
+bleed100k  d_int  10.0 %  Iled_ss 5.041 mA (sim 5.040)  ideal 5.306 mA  ratio 0.95  IL 5.168 mA  bleed-div 0.127 mA  Vstr 14.60
+bleed100k  d_int  30.0 %  Iled_ss 15.586 mA (sim 15.586)  ideal 15.918 mA  ratio 0.98  IL 15.716 mA  bleed-div 0.130 mA  Vstr 14.88
+nobleed    d_int   0.3 %  Iled_ss 0.101 mA (sim 0.176)  ideal 0.159 mA  ratio 0.64  IL 0.080 mA  bleed-div -0.021 mA  Vstr 13.77
+nobleed    d_int   1.0 %  Iled_ss 0.371 mA (sim 0.400)  ideal 0.531 mA  ratio 0.70  IL 0.350 mA  bleed-div -0.021 mA  Vstr 13.97
+nobleed    d_int   3.0 %  Iled_ss 2.570 mA (sim 2.571)  ideal 1.592 mA  ratio 1.61  IL 2.551 mA  bleed-div -0.020 mA  Vstr 14.43

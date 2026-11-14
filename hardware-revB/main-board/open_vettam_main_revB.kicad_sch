@@ -1,0 +1,873 @@
+(kicad_sch
+	(version 20260101)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "9064fa9c-34e4-5f9e-9f2b-77897a47d7b4")
+	(paper "A3")
+	(title_block
+		(title "Open Vettam 15CCT main board")
+		(date "2026-11-06")
+		(rev "B")
+		(company "Open Vettam - Matter over Thread CCT surface light")
+		(comment 1 "230 VAC in, isolated 24 V flyback, 2 x TPS922053 CC drivers, ESP32-C6-MINI-1U")
+		(comment 2 "Rev B - designed for <= 11 mm component height")
+	)
+	(lib_symbols)
+	(text "OPEN VETTAM 15CCT MAIN BOARD  -  OVERVIEW"
+		(exclude_from_sim no)
+		(at 81.28 30.48 0)
+		(effects
+			(font
+				(size 2.5 2.5)
+				(bold yes)
+			)
+			(justify left bottom)
+		)
+		(uuid "4f8c24ec-4dce-5f47-a6d1-e63e602260ad")
+	)
+	(text "Each block is a sheet (double-click to open). Lines between blocks are the signals that go from one sheet to another."
+		(exclude_from_sim no)
+		(at 81.28 36.83 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "41eaabc5-cc9f-500c-8978-8ebd5184ed26")
+	)
+	(sheet
+		(at 81.28 50.8)
+		(size 50.8 25.4)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "69ed37ad-860a-5944-a730-40886da4b597")
+		(property "Sheetname" "Mains"
+			(at 81.28 50.0884 0)
+			(effects
+				(font
+					(size 1.5 1.5)
+					(bold yes)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "mains.kicad_sch"
+			(at 81.28 76.7846 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "P_PK" output
+			(at 132.08 63.5 0)
+			(uuid "c4f3ca36-4a26-550a-b19d-d76891a5dfd1")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(instances
+			(project "open_vettam_main_revB"
+				(path "/9064fa9c-34e4-5f9e-9f2b-77897a47d7b4"
+					(page "2")
+				)
+			)
+		)
+	)
+	(text "Fuse, MOV, X2, RF1 10R\nbridge, DM filter L1\nvalley-fill PFC\nsurge cap C18 + C19"
+		(exclude_from_sim no)
+		(at 83.82 54.61 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left top)
+		)
+		(uuid "d62929c7-faab-5155-b656-f4878ae23b2a")
+	)
+	(sheet
+		(at 182.88 50.8)
+		(size 50.8 25.4)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "f944d52f-bb0b-5aa5-a5f3-87b2d47c5550")
+		(property "Sheetname" "Flyback"
+			(at 182.88 50.0884 0)
+			(effects
+				(font
+					(size 1.5 1.5)
+					(bold yes)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "flyback.kicad_sch"
+			(at 182.88 76.7846 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "P_PK" input
+			(at 182.88 63.5 180)
+			(uuid "14aaacd4-ccf9-5e2e-94c1-bee6983b2655")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(instances
+			(project "open_vettam_main_revB"
+				(path "/9064fa9c-34e4-5f9e-9f2b-77897a47d7b4"
+					(page "3")
+				)
+			)
+		)
+	)
+	(text "TNY290K flyback, EFD20\nreinforced isolation\nPC817 + TL431 feedback\nout: +24 V / 0.8 A"
+		(exclude_from_sim no)
+		(at 195.58 54.61 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left top)
+		)
+		(uuid "d953831a-26ae-5ce4-9a4a-d4a7a382d3da")
+	)
+	(sheet
+		(at 284.48 50.8)
+		(size 50.8 25.4)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "34b2936c-e98f-54b6-a51e-d420f5c3ebaf")
+		(property "Sheetname" "Supply_3V3"
+			(at 284.48 50.0884 0)
+			(effects
+				(font
+					(size 1.5 1.5)
+					(bold yes)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "supply_3v3.kicad_sch"
+			(at 284.48 76.7846 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "open_vettam_main_revB"
+				(path "/9064fa9c-34e4-5f9e-9f2b-77897a47d7b4"
+					(page "6")
+				)
+			)
+		)
+	)
+	(text "LMR51610 buck, 1.1 MHz\n+24V -> +3V3 (3.39 V)"
+		(exclude_from_sim no)
+		(at 287.02 54.61 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left top)
+		)
+		(uuid "483cbeff-f6d3-5b61-ae60-115d12cb44b3")
+	)
+	(wire
+		(pts
+			(xy 132.08 63.5)
+			(xy 182.88 63.5)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "dc3b0783-8c76-5c74-acbf-6e4d81ffdaac")
+	)
+	(sheet
+		(at 81.28 104.14)
+		(size 50.8 86.36)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "cef15486-4c36-590a-accd-b0767ddf559f")
+		(property "Sheetname" "MCU"
+			(at 81.28 103.4284 0)
+			(effects
+				(font
+					(size 1.5 1.5)
+					(bold yes)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "mcu.kicad_sch"
+			(at 81.28 191.0846 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "PWM_WW" output
+			(at 132.08 109.22 0)
+			(uuid "36d2af5a-0c15-59d9-a30a-989da0265db8")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "FAULT_WW" input
+			(at 132.08 114.3 0)
+			(uuid "075f6d1c-f692-5d84-8681-cb311f739d9e")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "PWM_CW" output
+			(at 132.08 142.24 0)
+			(uuid "2647ec53-de9c-5ed0-a9dc-342a0de3e53b")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "FAULT_CW" input
+			(at 132.08 147.32 0)
+			(uuid "afa9f3c6-97cc-52aa-8f70-72b7be710903")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "NTC" passive
+			(at 132.08 167.64 0)
+			(uuid "054a35fe-9223-5bc8-b409-df22c7e478fa")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "EN" bidirectional
+			(at 132.08 170.18 0)
+			(uuid "d91af7d6-5689-5ac3-ae1e-a74c12e3d8de")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "BOOT" bidirectional
+			(at 132.08 172.72 0)
+			(uuid "d27ae77d-5bab-5378-bf8c-265918c7e345")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "U0TXD" output
+			(at 132.08 175.26 0)
+			(uuid "fe597777-3604-5f62-a668-cea3080d68de")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "U0RXD" input
+			(at 132.08 177.8 0)
+			(uuid "3ebc95bc-76ad-58e8-990f-fe80fa0ca2f1")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "USB_DN" bidirectional
+			(at 132.08 180.34 0)
+			(uuid "8a7dc2a4-59a4-5989-9336-8692fa91422f")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "USB_DP" bidirectional
+			(at 132.08 182.88 0)
+			(uuid "aa0e4803-bd1f-57c1-be40-e2be5d25a166")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(instances
+			(project "open_vettam_main_revB"
+				(path "/9064fa9c-34e4-5f9e-9f2b-77897a47d7b4"
+					(page "7")
+				)
+			)
+		)
+	)
+	(text "ESP32-C6-MINI-1U\nMatter over Thread\n\nEN / BOOT straps,\nNTC input,\n24 V sense,\nFAULT pull-ups"
+		(exclude_from_sim no)
+		(at 83.82 107.95 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left top)
+		)
+		(uuid "d243e0c2-4cfb-55ed-a75d-149aeb54cd5a")
+	)
+	(sheet
+		(at 182.88 104.14)
+		(size 50.8 25.4)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "b9e23140-988d-591d-9f20-46ac8084bf65")
+		(property "Sheetname" "Driver_WW"
+			(at 182.88 103.4284 0)
+			(effects
+				(font
+					(size 1.5 1.5)
+					(bold yes)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "driver_ww.kicad_sch"
+			(at 182.88 130.1246 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "PWM_WW" input
+			(at 182.88 109.22 180)
+			(uuid "5cba05c9-8348-5e18-9a83-af1c12b50610")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "FAULT_WW" output
+			(at 182.88 114.3 180)
+			(uuid "48442fd7-e43a-55ad-be71-6763429f1c1f")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "LEDK_WW" passive
+			(at 233.68 111.76 0)
+			(uuid "72b327a5-419f-5f59-88a2-171960a52e07")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(instances
+			(project "open_vettam_main_revB"
+				(path "/9064fa9c-34e4-5f9e-9f2b-77897a47d7b4"
+					(page "4")
+				)
+			)
+		)
+	)
+	(text "TPS922053 buck, 426 mA\nwarm white 3000 K"
+		(exclude_from_sim no)
+		(at 195.58 107.95 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left top)
+		)
+		(uuid "0eae5ad0-1842-5258-a4ce-17de2b419407")
+	)
+	(sheet
+		(at 182.88 137.16)
+		(size 50.8 25.4)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "22d5dc2f-6d7d-52d3-9ebf-a02fe1d3418d")
+		(property "Sheetname" "Driver_CW"
+			(at 182.88 136.4484 0)
+			(effects
+				(font
+					(size 1.5 1.5)
+					(bold yes)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "driver_cw.kicad_sch"
+			(at 182.88 163.1446 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "PWM_CW" input
+			(at 182.88 142.24 180)
+			(uuid "a9579121-6887-5dfb-84f3-bbb75980df5c")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "FAULT_CW" output
+			(at 182.88 147.32 180)
+			(uuid "119726c8-e842-531b-815d-fc83a9b9983f")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "LEDK_CW" passive
+			(at 233.68 144.78 0)
+			(uuid "b9e1f13e-a31a-5fa3-a3ba-49d9fb4e2d56")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(instances
+			(project "open_vettam_main_revB"
+				(path "/9064fa9c-34e4-5f9e-9f2b-77897a47d7b4"
+					(page "5")
+				)
+			)
+		)
+	)
+	(text "TPS922053 buck, 426 mA\ncool white 5000 K"
+		(exclude_from_sim no)
+		(at 195.58 140.97 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left top)
+		)
+		(uuid "5d83fa68-6fcd-5e55-93c9-6018a46c005d")
+	)
+	(sheet
+		(at 284.48 104.14)
+		(size 50.8 86.36)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "efb58b20-f5e8-5aed-8bca-fedef1d83740")
+		(property "Sheetname" "Connectors"
+			(at 284.48 103.4284 0)
+			(effects
+				(font
+					(size 1.5 1.5)
+					(bold yes)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "connectors.kicad_sch"
+			(at 284.48 191.0846 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "LEDK_WW" passive
+			(at 284.48 111.76 180)
+			(uuid "77f85316-95a1-514e-974d-72b764e480f0")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "LEDK_CW" passive
+			(at 284.48 144.78 180)
+			(uuid "8591ff3e-333c-5dd9-adb7-0046077a39fb")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "NTC" passive
+			(at 284.48 167.64 180)
+			(uuid "9da37206-f3af-5d8c-ad82-228588903865")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "EN" bidirectional
+			(at 284.48 170.18 180)
+			(uuid "ccb66d7c-31b2-5a19-a676-897eaae40410")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "BOOT" bidirectional
+			(at 284.48 172.72 180)
+			(uuid "b1061782-f142-55f8-941f-55a72a190387")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "U0TXD" input
+			(at 284.48 175.26 180)
+			(uuid "e4e7c655-34cd-5ced-8ecc-461d48b7a1e3")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "U0RXD" output
+			(at 284.48 177.8 180)
+			(uuid "aa2e1c7c-8eff-53f1-839e-b0941e5675a0")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "USB_DN" bidirectional
+			(at 284.48 180.34 180)
+			(uuid "5bfb3a32-cd2b-5e16-9451-2b52243370ee")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "USB_DP" bidirectional
+			(at 284.48 182.88 180)
+			(uuid "9bf3792b-3993-598d-ba2d-c90f39d0f51d")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(instances
+			(project "open_vettam_main_revB"
+				(path "/9064fa9c-34e4-5f9e-9f2b-77897a47d7b4"
+					(page "8")
+				)
+			)
+		)
+	)
+	(text "W1..W5: wires to\nthe LED board\n\nTP1..TP10: programming\nand bench pads\n\nH1..H4: M3 mounting"
+		(exclude_from_sim no)
+		(at 332.74 107.95 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right top)
+		)
+		(uuid "88cee2dd-5918-525a-a455-c56bc1972116")
+	)
+	(wire
+		(pts
+			(xy 132.08 109.22)
+			(xy 182.88 109.22)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d3b6344f-4f66-5eea-9b61-a46afd411c93")
+	)
+	(wire
+		(pts
+			(xy 132.08 114.3)
+			(xy 182.88 114.3)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "54592339-55a1-5ea7-9e43-cd1538874e6e")
+	)
+	(wire
+		(pts
+			(xy 132.08 142.24)
+			(xy 182.88 142.24)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4961a556-ac01-5ff2-abc6-fedb70dc9a05")
+	)
+	(wire
+		(pts
+			(xy 132.08 147.32)
+			(xy 182.88 147.32)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8949b0bc-e743-55a6-a3bf-b8387e3f0e21")
+	)
+	(wire
+		(pts
+			(xy 132.08 167.64)
+			(xy 284.48 167.64)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2b9a4ac1-0c73-5ea1-af2c-92f511f0cb90")
+	)
+	(wire
+		(pts
+			(xy 132.08 170.18)
+			(xy 284.48 170.18)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b7c6178a-2bda-54d2-bba7-9eeacd781c29")
+	)
+	(wire
+		(pts
+			(xy 132.08 172.72)
+			(xy 284.48 172.72)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "409ded3d-bf88-54d7-a3fb-56ebf011dd23")
+	)
+	(wire
+		(pts
+			(xy 132.08 175.26)
+			(xy 284.48 175.26)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0718068c-bd5b-5eb1-90df-6e5d808bebf4")
+	)
+	(wire
+		(pts
+			(xy 132.08 177.8)
+			(xy 284.48 177.8)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "02260e30-2c01-5e04-8190-b21aa65155e9")
+	)
+	(wire
+		(pts
+			(xy 132.08 180.34)
+			(xy 284.48 180.34)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1e50e2be-3ea8-584f-9432-18a936b118d3")
+	)
+	(wire
+		(pts
+			(xy 132.08 182.88)
+			(xy 284.48 182.88)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a59b1514-959b-5a90-936b-a8279b263ed6")
+	)
+	(wire
+		(pts
+			(xy 233.68 111.76)
+			(xy 284.48 111.76)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "193b6610-8263-5689-957f-eaef59d778de")
+	)
+	(wire
+		(pts
+			(xy 233.68 144.78)
+			(xy 284.48 144.78)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c9d43cad-7e0d-5991-bf96-da7487e05e55")
+	)
+	(text "POWER: AC 230 V -> Mains -> P_BUS (~325 V, HT arrow) -> Flyback (isolated) -> +24 V -> LED drivers and 3.3 V supply -> +3V3 -> MCU.\nPower rails are global power symbols on every sheet, so they are not wired on this page."
+		(exclude_from_sim no)
+		(at 81.28 205.74 0)
+		(effects
+			(font
+				(size 1.5 1.5)
+			)
+			(justify left top)
+		)
+		(uuid "0bcc1e24-4aef-5efa-9a32-b0bc2a2d2f6a")
+	)
+	(text "ISOLATION: every P_* net (HT and hatched-ground symbols) is mains-referenced.\nKeep >= 6.4 mm creepage / 4 mm clearance to all other nets. The barrier runs\nthrough T1 (reinforced, docs/transformer_spec.md) and U2 (5 kV PC817)."
+		(exclude_from_sim no)
+		(at 81.28 218.44 0)
+		(effects
+			(font
+				(size 1.5 1.5)
+				(bold yes)
+			)
+			(justify left top)
+		)
+		(uuid "d4af5a51-1e80-5317-ad77-7bf2edaff343")
+	)
+	(sheet_instances
+		(path "/"
+			(page "1")
+		)
+	)
+	(embedded_fonts no)
+)

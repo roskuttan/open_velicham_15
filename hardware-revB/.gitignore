@@ -1,0 +1,4 @@
+# Raw simulation waveforms (131 MB, regenerate with sim/*/run_all.py)
+*.npz
+__pycache__/
+*.pyc

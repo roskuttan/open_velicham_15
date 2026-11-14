@@ -1,0 +1,7 @@
+t1_led_mc.py exit 0  9 s
+t2_calc.py   exit 0  2 s
+t3_buck.py   exit 0  337 s
+t4_pwm.py    exit 0  161 s
+t6_lmr.py    exit 0  198 s
+plot_all.py  exit 0  7 s
+wrote out/tables.md

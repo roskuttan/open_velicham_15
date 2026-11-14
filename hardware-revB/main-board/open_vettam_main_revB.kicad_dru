@@ -1,0 +1,21 @@
+(version 1)
+(rule "Mains to SELV: reinforced"
+  (condition "(A.hasNetclass('PRI_HV') || A.hasNetclass('PRI_LV') || A.hasNetclass('PRI_ACL') || A.hasNetclass('PRI_DRAIN')) && B.NetName != '' && !B.hasNetclass('PRI_HV') && !B.hasNetclass('PRI_LV') && !B.hasNetclass('PRI_ACL') && !B.hasNetclass('PRI_DRAIN') && !B.hasNetclass('YMID')")
+  (constraint clearance (min 4.0mm))
+  (constraint creepage (min 6.4mm)))
+(rule "Y-cap mid node"
+  (condition "A.hasNetclass('YMID') && B.NetName != A.NetName && B.NetName != ''")
+  (constraint clearance (min 2.5mm))
+  (constraint creepage (min 2.5mm)))
+(rule "Drain node"
+  (condition "A.hasNetclass('PRI_DRAIN') && B.NetName != A.NetName && !(A.memberOfFootprint('U1') && B.memberOfFootprint('U1'))")
+  (constraint clearance (min 1.5mm)))
+(rule "Live before fuse"
+  (condition "A.hasNetclass('PRI_ACL') && B.NetName != A.NetName && B.NetName != '' && !(A.Type == 'Pad' && B.Type == 'Pad')")
+  (constraint clearance (min 2.5mm)))
+(rule "Mains HV functional"
+  (condition "(A.hasNetclass('PRI_HV') || A.hasNetclass('PRI_ACL') || A.hasNetclass('PRI_DRAIN')) && (B.hasNetclass('PRI_HV') || B.hasNetclass('PRI_LV') || B.hasNetclass('PRI_ACL') || B.hasNetclass('PRI_DRAIN')) && A.NetName != B.NetName")
+  (constraint clearance (min 1.0mm)))
+(rule "GND pad single spoke"
+  (condition "A.Type == 'Pad' && A.NetName == 'GND'")
+  (constraint min_resolved_spokes 1))

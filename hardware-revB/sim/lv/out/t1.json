@@ -1,0 +1,212 @@
+{
+ "1 LED sharing": [
+  {
+   "key": "Nominal string current (426 mA / 7)",
+   "value": 60.790273556231,
+   "limit": null,
+   "status": null,
+   "unit": "mA",
+   "note": "string+ballast voltage 17.13 V"
+  },
+  {
+   "key": "MC binK_25C_R10: max string I (of 5000 x 7)",
+   "value": 70.27476421880391,
+   "limit": 480,
+   "status": "PASS",
+   "unit": "mA",
+   "note": "P99.9 69.2 mA; LED abs max DC 480 mA"
+  },
+  {
+   "key": "MC binK_25C_R10: (Imax-Imin)/Imean P99",
+   "value": 21.171490943725978,
+   "limit": 20,
+   "status": "WARN",
+   "unit": "%",
+   "note": "mean 12.3 %, max 26.6 %; flux max/min P99 1.233"
+  },
+  {
+   "key": "MC binK_lin5C_R10: max string I (of 5000 x 7)",
+   "value": 71.40249346886256,
+   "limit": 480,
+   "status": "PASS",
+   "unit": "mA",
+   "note": "P99.9 70.4 mA; LED abs max DC 480 mA"
+  },
+  {
+   "key": "MC binK_lin5C_R10: (Imax-Imin)/Imean P99",
+   "value": 23.786296930449925,
+   "limit": 20,
+   "status": "WARN",
+   "unit": "%",
+   "note": "mean 13.4 %, max 30.4 %; flux max/min P99 1.262"
+  },
+  {
+   "key": "MC binK_str5C_R10: max string I (of 5000 x 7)",
+   "value": 72.20422406326611,
+   "limit": 480,
+   "status": "PASS",
+   "unit": "mA",
+   "note": "P99.9 70.5 mA; LED abs max DC 480 mA"
+  },
+  {
+   "key": "MC binK_str5C_R10: (Imax-Imin)/Imean P99",
+   "value": 23.807725249707467,
+   "limit": 20,
+   "status": "WARN",
+   "unit": "%",
+   "note": "mean 13.7 %, max 32.7 %; flux max/min P99 1.259"
+  },
+  {
+   "key": "MC binK+tol_str5C_R10: max string I (of 5000 x 7)",
+   "value": 97.1490441245777,
+   "limit": 480,
+   "status": "PASS",
+   "unit": "mA",
+   "note": "P99.9 87.3 mA; LED abs max DC 480 mA"
+  },
+  {
+   "key": "MC binK+tol_str5C_R10: (Imax-Imin)/Imean P99",
+   "value": 64.8630428834258,
+   "limit": 20,
+   "status": "WARN",
+   "unit": "%",
+   "note": "mean 37.6 %, max 85.9 %; flux max/min P99 1.936"
+  },
+  {
+   "key": "No ballast binK_25C_R0: max string I",
+   "value": 84.46669137785602,
+   "limit": 480,
+   "status": "info",
+   "unit": "mA",
+   "note": "(Imax-Imin)/Imean P99 50.8 %, flux max/min P99 1.655"
+  },
+  {
+   "key": "No ballast binK_str5C_R0: max string I",
+   "value": 89.8514721789048,
+   "limit": 480,
+   "status": "info",
+   "unit": "mA",
+   "note": "(Imax-Imin)/Imean P99 57.6 %, flux max/min P99 1.775"
+  },
+  {
+   "key": "No ballast binK+tol_str5C_R0: max string I",
+   "value": 142.4843795661618,
+   "limit": 480,
+   "status": "info",
+   "unit": "mA",
+   "note": "(Imax-Imin)/Imean P99 148.7 %, flux max/min P99 5.509"
+  },
+  {
+   "key": "Corner R10_bin: hot low-Vf string vs 6 cold high-Vf",
+   "value": 86.1369708996338,
+   "limit": 480,
+   "status": "PASS",
+   "unit": "mA",
+   "note": "others 56.6 mA, ratio 1.52"
+  },
+  {
+   "key": "Corner R10_bin+tol: hot low-Vf string vs 6 cold high-Vf",
+   "value": 128.78584023761925,
+   "limit": 480,
+   "status": "PASS",
+   "unit": "mA",
+   "note": "others 49.5 mA, ratio 2.60"
+  },
+  {
+   "key": "Corner R0_bin: hot low-Vf string vs 6 cold high-Vf",
+   "value": 125.11173113323285,
+   "limit": 480,
+   "status": "PASS",
+   "unit": "mA",
+   "note": "others 50.1 mA, ratio 2.50"
+  },
+  {
+   "key": "Corner R0_bin+tol: hot low-Vf string vs 6 cold high-Vf",
+   "value": 243.76144986678813,
+   "limit": 480,
+   "status": "PASS",
+   "unit": "mA",
+   "note": "others 30.3 mA, ratio 8.05"
+  },
+  {
+   "key": "Corner R22_bin: hot low-Vf string vs 6 cold high-Vf",
+   "value": 80.78627369685555,
+   "limit": 480,
+   "status": "PASS",
+   "unit": "mA",
+   "note": "others 57.5 mA, ratio 1.41"
+  },
+  {
+   "key": "Corner R22_bin+tol: hot low-Vf string vs 6 cold high-Vf",
+   "value": 113.7034050183436,
+   "limit": 480,
+   "status": "PASS",
+   "unit": "mA",
+   "note": "others 52.0 mA, ratio 2.19"
+  },
+  {
+   "key": "FIX check: 22R ballast, binK_str5C: (Imax-Imin)/Imean P99",
+   "value": 18.881313750426965,
+   "limit": 20,
+   "status": "info",
+   "unit": "%",
+   "note": "max string 69.3 mA, flux max/min P99 1.202"
+  },
+  {
+   "key": "1 LED shorted: that string's current (10R ballast)",
+   "value": 161.44508953954457,
+   "limit": 480,
+   "status": "PASS",
+   "unit": "mA",
+   "note": "healthy strings 44.0 mA; not detected by UVP"
+  },
+  {
+   "key": "1 LED shorted: 10R 1206 ballast dissipation",
+   "value": 390.9677540464734,
+   "limit": 250,
+   "status": "FAIL",
+   "unit": "mW",
+   "note": "single-fault overstress, 1206 rated 0.25 W"
+  },
+  {
+   "key": "2 LEDs shorted in one string: ballast dissipation",
+   "value": 1140.3555662987444,
+   "limit": 250,
+   "status": "FAIL",
+   "unit": "mW",
+   "note": "string 276 mA; others 25.0 mA"
+  },
+  {
+   "key": "FIX check: 1 LED shorted with 22R ballast",
+   "value": 137.62099925297463,
+   "limit": 480,
+   "status": "info",
+   "unit": "mA",
+   "note": "ballast 417 mW -> needs a >= 0.5 W part"
+  },
+  {
+   "key": "1 LED shorted, NO ballast",
+   "value": 354.65517760446915,
+   "limit": 480,
+   "status": "info",
+   "unit": "mA",
+   "note": "others 11.8 mA (what the ballast buys)"
+  },
+  {
+   "key": "1 string open: remaining 6 strings",
+   "value": 70.92198581560287,
+   "limit": 480,
+   "status": "PASS",
+   "unit": "mA",
+   "note": "not detectable by UVP (V changes 0.26 V)"
+  },
+  {
+   "key": "Whole string shorted (hub->ballast bridge)",
+   "value": 425.5319148936171,
+   "limit": null,
+   "status": "FAIL",
+   "unit": "mA",
+   "note": "ballast 2.72 W in a 1206; other strings 0.00 mA (dark); channel V 6.38 V, not detected"
+  }
+ ]
+}

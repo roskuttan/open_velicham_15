@@ -1,0 +1,582 @@
+{
+ "2 Headroom": [
+  {
+   "key": "LEDK (=VIN - string) | nominal: typ Vf, 25 C, 24.10 V",
+   "value": 6.923993627495297,
+   "limit": 2.667777777777778,
+   "status": "PASS",
+   "unit": "V",
+   "note": "string 17.13 V @ 60.8 mA/LED; margin to CV-mode 4.26 V; D=0.736 (Dmax 0.957), ton 1839 ns, toff 617 ns"
+  },
+  {
+   "key": "LEDK (=VIN - string) | cold 0 C, Vf max bin, VIN min",
+   "value": 5.351102894190842,
+   "limit": 2.667777777777778,
+   "status": "PASS",
+   "unit": "V",
+   "note": "string 17.73 V @ 60.8 mA/LED; margin to CV-mode 2.68 V; D=0.792 (Dmax 0.957), ton 1980 ns, toff 486 ns"
+  },
+  {
+   "key": "LEDK (=VIN - string) | cold -20 C, Vf max bin, VIN min",
+   "value": 5.11110289419084,
+   "limit": 2.667777777777778,
+   "status": "PASS",
+   "unit": "V",
+   "note": "string 17.97 V @ 60.8 mA/LED; margin to CV-mode 2.44 V; D=0.802 (Dmax 0.957), ton 2006 ns, toff 462 ns"
+  },
+  {
+   "key": "LEDK (=VIN - string) | cold -20 C, Vf max bin +0.1 V tester tol, VIN min",
+   "value": 4.511102894190842,
+   "limit": 2.667777777777778,
+   "status": "PASS",
+   "unit": "V",
+   "note": "string 18.57 V @ 60.8 mA/LED; margin to CV-mode 1.84 V; D=0.828 (Dmax 0.957), ton 2070 ns, toff 402 ns"
+  },
+  {
+   "key": "LEDK (=VIN - string) | hot Tj 100 C, Vf min bin, VIN max",
+   "value": 8.944529109818527,
+   "limit": 2.667777777777778,
+   "status": "PASS",
+   "unit": "V",
+   "note": "string 15.93 V @ 60.8 mA/LED; margin to CV-mode 6.28 V; D=0.664 (Dmax 0.957), ton 1660 ns, toff 785 ns"
+  },
+  {
+   "key": "Max string+ballast voltage before UVP CV-mode limits current (VIN inst. min 23.13 V)",
+   "value": 20.411031488917764,
+   "limit": null,
+   "status": "info",
+   "unit": "V",
+   "note": "= 3.250 V per LED at 61 mA incl. ballast"
+  },
+  {
+   "key": "24 V rail DC limits (TL431B + 1 % divider)",
+   "value": "23.50..24.72",
+   "limit": null,
+   "status": "info",
+   "unit": "V",
+   "note": "instantaneous incl. 400 mV p-p ripple, 0.5 % load reg, 50 mV drop: 23.13..24.92 V"
+  },
+  {
+   "key": "Channel current set point (Vref 194-206 mV, Rs 1 %)",
+   "value": "409 / 426 / 443",
+   "limit": null,
+   "status": "info",
+   "unit": "mA",
+   "note": "README 426 mA OK; 12.5 % floor 48.5..58.1 mA"
+  },
+  {
+   "key": "Inductor ripple at 100 % / at 12.5 % analog",
+   "value": "122 / 138",
+   "limit": null,
+   "status": "info",
+   "unit": "mA p-p",
+   "note": "CCM/DCM boundary at ~69 mA avg (~16 % level): analog dimming below ~15 % runs in DCM"
+  },
+  {
+   "key": "On-time at 12.5 % analog (DCM, fixed 400 kHz)",
+   "value": 1414.977779932,
+   "limit": 100,
+   "status": "PASS",
+   "unit": "ns",
+   "note": "Ipk 122 mA"
+  },
+  {
+   "key": "Shortest PWM pulse in hybrid PWM region",
+   "value": 150.0,
+   "limit": null,
+   "status": "info",
+   "unit": "ns",
+   "note": "at 20 kHz: 0.3 % of the 12.5 % level -> 1/2700 of full scale (ideal)"
+  }
+ ],
+ "4 Dimming/off": [
+  {
+   "key": "Off-state per-string LED current, bleed 100k, leak 15 uA",
+   "value": 5.930211599058558e-08,
+   "limit": 10,
+   "status": "PASS",
+   "unit": "nA",
+   "note": "string 5.44 V = 0.91 V/LED (low-current LED model 119 mV/dec, 2.48 V @ 1 mA)"
+  },
+  {
+   "key": "Off-state per-string LED current, bleed 100k, leak 15 uA + SW 10 uA",
+   "value": 8.634701417613675e-07,
+   "limit": 10,
+   "status": "PASS",
+   "unit": "nA",
+   "note": "string 6.27 V = 1.04 V/LED (low-current LED model 119 mV/dec, 2.48 V @ 1 mA)"
+  },
+  {
+   "key": "Off-state per-string LED current, no bleed, leak 15 uA",
+   "value": 5482.96743339468,
+   "limit": 10,
+   "status": "info",
+   "unit": "nA",
+   "note": "string 13.27 V = 2.21 V/LED (low-current LED model 119 mV/dec, 2.48 V @ 1 mA)"
+  },
+  {
+   "key": "Off-state per-string LED current, no bleed, leak 0 (UVP divider only)",
+   "value": 3383.7450643492466,
+   "limit": 10,
+   "status": "info",
+   "unit": "nA",
+   "note": "string 13.12 V = 2.19 V/LED (low-current LED model 119 mV/dec, 2.48 V @ 1 mA)"
+  },
+  {
+   "key": "Largest bleed keeping off-state < 10 nA/string (25 uA leakage)",
+   "value": 215.95546513542806,
+   "limit": 100,
+   "status": "PASS",
+   "unit": "kOhm",
+   "note": "string 11.31 V at 10 nA; margin 2.2x on the 100k bleed"
+  },
+  {
+   "key": "LED current lost to bleed - UVP divider at 100 % / 12.5 %",
+   "value": "0.037 / 0.26",
+   "limit": null,
+   "status": "PASS",
+   "unit": "%",
+   "note": "171 uA bleed, 14 uA UVP divider"
+  },
+  {
+   "key": "Deep-PWM floor: charge per 150 ns pulse vs bleed loss (20 kHz)",
+   "value": "160 uA vs 109 uA",
+   "limit": null,
+   "status": "WARN",
+   "unit": "",
+   "note": "at the 150 ns minimum pulse the bleed eats ~68 % of the average current: bottom ~0.05 % of the range is non-linear/dark"
+  }
+ ],
+ "5 UVP/fault": [
+  {
+   "key": "LEDK at CV mode starts (VUVP<1.4 V)",
+   "value": 2.5407407407407407,
+   "limit": null,
+   "status": "info",
+   "unit": "V",
+   "note": "string voltage (+24V->LEDK) at 24.10 V: 21.56 V; with +-1 % R and +-5 % threshold: 2.39..2.69 V LEDK"
+  },
+  {
+   "key": "LEDK at Fault/stop (VUVP<1.0 V)",
+   "value": 1.814814814814815,
+   "limit": null,
+   "status": "info",
+   "unit": "V",
+   "note": "string voltage (+24V->LEDK) at 24.10 V: 22.29 V; with +-1 % R and +-5 % threshold: 1.71..1.92 V LEDK"
+  },
+  {
+   "key": "LEDK at Recover (VUVP>1.05 V)",
+   "value": 1.905555555555556,
+   "limit": null,
+   "status": "info",
+   "unit": "V",
+   "note": "string voltage (+24V->LEDK) at 24.10 V: 22.20 V; with +-1 % R and +-5 % threshold: 1.79..2.02 V LEDK"
+  },
+  {
+   "key": "UVP Thevenin resistance / shift per 1 uA pin current",
+   "value": "121 k / 121 mV",
+   "limit": null,
+   "status": "WARN",
+   "unit": "",
+   "note": "UVP pin current not in the datasheet; 1 uA would move the 1.0 V threshold by 12 %"
+  },
+  {
+   "key": "V(UVP) | normal, 25 C",
+   "value": 3.815261794742306,
+   "limit": 1.4,
+   "status": "info",
+   "unit": "V",
+   "note": "string 17.13 V, LEDK 6.92 V; "
+  },
+  {
+   "key": "V(UVP) | 1 string open (6 left)",
+   "value": 3.673923544818867,
+   "limit": 1.4,
+   "status": "info",
+   "unit": "V",
+   "note": "string 17.38 V, LEDK 6.67 V; no fault expected"
+  },
+  {
+   "key": "V(UVP) | 1 LED shorted",
+   "value": 4.05847678520431,
+   "limit": 1.4,
+   "status": "info",
+   "unit": "V",
+   "note": "string 16.69 V, LEDK 7.37 V; no fault expected"
+  },
+  {
+   "key": "V(UVP) | 1 whole string shorted",
+   "value": 9.735826009552756,
+   "limit": 1.4,
+   "status": "info",
+   "unit": "V",
+   "note": "string 6.38 V, LEDK 17.67 V; VIN-VCSN = 6.58 V > 0.75 V -> not detected"
+  },
+  {
+   "key": "V(UVP) | all 7 strings open / W2 wire off",
+   "value": 0.9101204081632666,
+   "limit": 1.4,
+   "status": "info",
+   "unit": "V",
+   "note": "string 22.40 V, LEDK 1.65 V; CV->fault, see t5 SPICE"
+  },
+  {
+   "key": "V(UVP) | channel shorted (W1-W2)",
+   "value": 13.252977551020408,
+   "limit": 1.4,
+   "status": "info",
+   "unit": "V",
+   "note": "string 0.00 V, LEDK 24.05 V; VIN-VCSN < 0.75 V -> detected (keeps min-on switching)"
+  },
+  {
+   "key": "Min V(UVP) normal op: cold -20 C, Vf max+tol, VIN inst. min",
+   "value": 2.4857097580235252,
+   "limit": 1.47,
+   "status": "PASS",
+   "unit": "V",
+   "note": "margin 1.02 V to CV start"
+  },
+  {
+   "key": "Min V(UVP) at 12.5 % / PWM off-phase (cold)",
+   "value": 3.40024301232427,
+   "limit": 1.4,
+   "status": "PASS",
+   "unit": "V",
+   "note": "PWM off: Cout discharges -> LEDK rises -> moves away from the trip"
+  },
+  {
+   "key": "W2/W3 (LED-) shorted to GND: string current (not limited by driver)",
+   "value": 361.4661632316344,
+   "limit": 480,
+   "status": "WARN",
+   "unit": "mA",
+   "note": "detected (VUVP=0) but the driver cannot stop it: 7 x 361 mA = 2.5 A from the 0.8 A flyback, ballast 2.0 W each -> flyback overload/hiccup"
+  }
+ ],
+ "7 ADC": [
+  {
+   "key": "NTC R73=10.0k: V, slope, worst error at 25 C",
+   "value": "1.694 V, -31.6 mV/K, +-2.8 K",
+   "limit": "0.1-2.9 V",
+   "status": "PASS",
+   "unit": "",
+   "note": "0.03 K/LSB (12 bit, 0.81 mV)"
+  },
+  {
+   "key": "NTC R73=10.0k: V, slope, worst error at 70 C",
+   "value": "0.617 V, -14.9 mV/K, +-3.5 K",
+   "limit": null,
+   "status": "WARN",
+   "unit": "",
+   "note": "0.05 K/LSB (12 bit, 0.81 mV)"
+  },
+  {
+   "key": "NTC R73=10.0k: V, slope, worst error at 90 C",
+   "value": "0.381 V, -9.1 mV/K, +-4.6 K",
+   "limit": null,
+   "status": "WARN",
+   "unit": "",
+   "note": "0.09 K/LSB (12 bit, 0.81 mV)"
+  },
+  {
+   "key": "NTC R73=10.0k: V, slope, worst error at 110 C",
+   "value": "0.239 V, -5.4 mV/K, +-6.4 K",
+   "limit": null,
+   "status": "WARN",
+   "unit": "",
+   "note": "0.15 K/LSB (12 bit, 0.81 mV)"
+  },
+  {
+   "key": "NTC R73=10.0k: V, slope, worst error at 120 C",
+   "value": "0.191 V, -4.4 mV/K, +-7.3 K",
+   "limit": null,
+   "status": "WARN",
+   "unit": "",
+   "note": "0.18 K/LSB (12 bit, 0.81 mV)"
+  },
+  {
+   "key": "NTC R73=10.0k: V range -10..120 C",
+   "value": "0.191..2.743",
+   "limit": "0.1..2.9",
+   "status": "PASS",
+   "unit": "V",
+   "note": ""
+  },
+  {
+   "key": "NTC R73=4.7k: V, slope, worst error at 25 C",
+   "value": "2.305 V, -27.5 mV/K, +-3.8 K",
+   "limit": "0.1-2.9 V",
+   "status": "info",
+   "unit": "",
+   "note": "0.03 K/LSB (12 bit, 0.81 mV)"
+  },
+  {
+   "key": "NTC R73=4.7k: V, slope, worst error at 70 C",
+   "value": "1.090 V, -21.8 mV/K, +-3.3 K",
+   "limit": null,
+   "status": "info",
+   "unit": "",
+   "note": "0.04 K/LSB (12 bit, 0.81 mV)"
+  },
+  {
+   "key": "NTC R73=4.7k: V, slope, worst error at 90 C",
+   "value": "0.720 V, -15.2 mV/K, +-3.9 K",
+   "limit": null,
+   "status": "info",
+   "unit": "",
+   "note": "0.05 K/LSB (12 bit, 0.81 mV)"
+  },
+  {
+   "key": "NTC R73=4.7k: V, slope, worst error at 110 C",
+   "value": "0.471 V, -9.9 mV/K, +-4.8 K",
+   "limit": null,
+   "status": "info",
+   "unit": "",
+   "note": "0.08 K/LSB (12 bit, 0.81 mV)"
+  },
+  {
+   "key": "NTC R73=4.7k: V, slope, worst error at 120 C",
+   "value": "0.381 V, -8.2 mV/K, +-5.3 K",
+   "limit": null,
+   "status": "info",
+   "unit": "",
+   "note": "0.10 K/LSB (12 bit, 0.81 mV)"
+  },
+  {
+   "key": "NTC R73=4.7k: V range -10..120 C",
+   "value": "0.381..3.051",
+   "limit": "0.1..2.9",
+   "status": "WARN",
+   "unit": "V",
+   "note": ""
+  },
+  {
+   "key": "NTC R73=3.3k: V, slope, worst error at 25 C",
+   "value": "2.548 V, -23.6 mV/K, +-4.6 K",
+   "limit": "0.1-2.9 V",
+   "status": "info",
+   "unit": "",
+   "note": "0.03 K/LSB (12 bit, 0.81 mV)"
+  },
+  {
+   "key": "NTC R73=3.3k: V, slope, worst error at 70 C",
+   "value": "1.366 V, -24.1 mV/K, +-3.5 K",
+   "limit": null,
+   "status": "info",
+   "unit": "",
+   "note": "0.03 K/LSB (12 bit, 0.81 mV)"
+  },
+  {
+   "key": "NTC R73=3.3k: V, slope, worst error at 90 C",
+   "value": "0.941 V, -18.3 mV/K, +-3.8 K",
+   "limit": null,
+   "status": "info",
+   "unit": "",
+   "note": "0.04 K/LSB (12 bit, 0.81 mV)"
+  },
+  {
+   "key": "NTC R73=3.3k: V, slope, worst error at 110 C",
+   "value": "0.633 V, -12.6 mV/K, +-4.5 K",
+   "limit": null,
+   "status": "info",
+   "unit": "",
+   "note": "0.06 K/LSB (12 bit, 0.81 mV)"
+  },
+  {
+   "key": "NTC R73=3.3k: V, slope, worst error at 120 C",
+   "value": "0.518 V, -10.6 mV/K, +-4.8 K",
+   "limit": null,
+   "status": "info",
+   "unit": "",
+   "note": "0.08 K/LSB (12 bit, 0.81 mV)"
+  },
+  {
+   "key": "NTC R73=3.3k: V range -10..120 C",
+   "value": "0.518..3.144",
+   "limit": "0.1..2.9",
+   "status": "WARN",
+   "unit": "V",
+   "note": ""
+  },
+  {
+   "key": "NTC filter time constant at 25 C",
+   "value": 0.6000000000000002,
+   "limit": null,
+   "status": "PASS",
+   "unit": "ms",
+   "note": "charge-sharing error with ~10 pF S/H: 160 uV"
+  },
+  {
+   "key": "NTC filter time constant at 100 C",
+   "value": 0.18875523965737198,
+   "limit": null,
+   "status": "PASS",
+   "unit": "ms",
+   "note": "charge-sharing error with ~10 pF S/H: 160 uV"
+  },
+  {
+   "key": "VSENSE at nominal 24.10 V",
+   "value": 2.582325,
+   "limit": 2.9,
+   "status": "PASS",
+   "unit": "V",
+   "note": "code 3204"
+  },
+  {
+   "key": "VSENSE at TL431 DC min",
+   "value": 2.5174597200318245,
+   "limit": 2.9,
+   "status": "PASS",
+   "unit": "V",
+   "note": "code 3124"
+  },
+  {
+   "key": "VSENSE at TL431 DC max",
+   "value": 2.6488109445346324,
+   "limit": 2.9,
+   "status": "PASS",
+   "unit": "V",
+   "note": "code 3287"
+  },
+  {
+   "key": "VSENSE at OVP trip 33 V",
+   "value": 3.5357142857142856,
+   "limit": 2.9,
+   "status": "WARN",
+   "unit": "V",
+   "note": "ADC saturates above 27.07 V input; pin is 0.31 V above a 3.23 V rail (abs max VDD+0.3 V class)"
+  },
+  {
+   "key": "VSENSE filter tau (10.7k x 100 nF)",
+   "value": 1.071,
+   "limit": null,
+   "status": "PASS",
+   "unit": "ms",
+   "note": "averages skip-cycle ripple"
+  },
+  {
+   "key": "FIX check R76=9.1k: 24.1 V / 33 V",
+   "value": "2.010 / 2.753",
+   "limit": 2.9,
+   "status": "info",
+   "unit": "V",
+   "note": ""
+  }
+ ],
+ "8 Thermal": [
+  {
+   "key": "LED electrical power per channel (Tj 25 / 75 C)",
+   "value": "6.90 / 6.71",
+   "limit": null,
+   "status": "info",
+   "unit": "W",
+   "note": "+ ballast 0.39 W/ch; both channels LED+ballast 14.58 W (README ~13.8 W = LEDs only at 25 C)"
+  },
+  {
+   "key": "Heat into LED MCPCB (both channels full)",
+   "value": "10.2 W (70% (brief)) / 6.3 W (DS-derived 41%)",
+   "limit": null,
+   "status": "info",
+   "unit": "",
+   "note": "WPE at 65 mA/25 C = efficacy/LER(295-300 lm/W, ASSUMPTION) = 0.64/0.66"
+  },
+  {
+   "key": "LED Tj, housing R_sa=2 K/W, T_amb 40 C, 70 % heat",
+   "value": 65.01415567417688,
+   "limit": 125,
+   "status": "PASS",
+   "unit": "C",
+   "note": "board 63 C (Tcase max 105 C)"
+  },
+  {
+   "key": "LED Tj, housing R_sa=3 K/W, T_amb 40 C, 70 % heat",
+   "value": 76.68262434801206,
+   "limit": 125,
+   "status": "PASS",
+   "unit": "C",
+   "note": "board 75 C (Tcase max 105 C)"
+  },
+  {
+   "key": "LED Tj, housing R_sa=4 K/W, T_amb 40 C, 70 % heat",
+   "value": 88.35109302184723,
+   "limit": 125,
+   "status": "PASS",
+   "unit": "C",
+   "note": "board 87 C (Tcase max 105 C)"
+  },
+  {
+   "key": "LED Tj, housing R_sa=6 K/W, T_amb 40 C, 70 % heat",
+   "value": 111.68803036951758,
+   "limit": 125,
+   "status": "WARN",
+   "unit": "C",
+   "note": "board 110 C (Tcase max 105 C)"
+  },
+  {
+   "key": "LED die rise above board per LED (70 % heat)",
+   "value": 1.6772183265065148,
+   "limit": null,
+   "status": "info",
+   "unit": "K",
+   "note": "Rth j-sp 10 K/W + 5 K/W through MCPCB (ASSUMPTION)"
+  },
+  {
+   "key": "Ballast 10R dissipation (nominal / worst MC string 75 mA)",
+   "value": "37 / 56",
+   "limit": 250,
+   "status": "PASS",
+   "unit": "mW",
+   "note": "1206 0.25 W"
+  },
+  {
+   "key": "Sense 0.47R dissipation (typ / max set point)",
+   "value": "85.7 / 91.8",
+   "limit": 206,
+   "status": "PASS",
+   "unit": "mW",
+   "note": "limit = 0.25 W derated to 85 C board (thick film, 70 C knee)"
+  },
+  {
+   "key": "Inductor copper loss (DCR max 0.563R)",
+   "value": 102.66797283054176,
+   "limit": null,
+   "status": "PASS",
+   "unit": "mW",
+   "note": "rise ~15 K (Irms 0.80 A = 40 K at DCR typ)"
+  },
+  {
+   "key": "TPS922053 Tj at board ambient 60 C",
+   "value": 70.02531196369551,
+   "limit": 110,
+   "status": "PASS",
+   "unit": "C",
+   "note": "P=212 mW (Iq 111, cond 31, sw 41, cap 29) x 47.4 K/W; foldback starts 110 C (40.2k)"
+  },
+  {
+   "key": "TPS922053 Tj at board ambient 85 C",
+   "value": 95.02531196369551,
+   "limit": 110,
+   "status": "PASS",
+   "unit": "C",
+   "note": "P=212 mW (Iq 111, cond 31, sw 41, cap 29) x 47.4 K/W; foldback starts 110 C (40.2k)"
+  },
+  {
+   "key": "24 V rail load: both channels full + MCU avg / + Wi-Fi TX peak",
+   "value": "15.6 / 17.0",
+   "limit": 19.2,
+   "status": "PASS",
+   "unit": "W",
+   "note": "flyback rating 24 V x 0.8 A"
+  }
+ ],
+ "9 Other": [
+  {
+   "key": "Flux per channel at 61 mA: WW / CW (typ, Tj 25 C) / WW at Tj 75 C",
+   "value": "1313 / 1376 / 1231",
+   "limit": 1400,
+   "status": "WARN",
+   "unit": "lm",
+   "note": "README claims ~1,400 lm per channel at 25 C; min-flux parts: 1235 lm WW"
+  }
+ ]
+}

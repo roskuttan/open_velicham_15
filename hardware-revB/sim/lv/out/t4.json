@@ -1,0 +1,100 @@
+{
+ "4 Dimming/off": [
+  {
+   "key": "Hybrid PWM (ideal COMP hold, bleed100k), internal duty 0.3 % = 0.037 % of full: LED avg / ideal",
+   "value": 0.0,
+   "limit": 1.0,
+   "status": "WARN",
+   "unit": "",
+   "note": "LED 0.000 mA vs 0.159 mA ideal; inductor delivers 0.107 mA, bleed-divider take 0.115 mA"
+  },
+  {
+   "key": "Hybrid PWM (ideal COMP hold, bleed100k), internal duty 1.0 % = 0.125 % of full: LED avg / ideal",
+   "value": 0.38348317020051154,
+   "limit": 1.0,
+   "status": "WARN",
+   "unit": "",
+   "note": "LED 0.203 mA vs 0.531 mA ideal; inductor delivers 0.321 mA, bleed-divider take 0.118 mA"
+  },
+  {
+   "key": "Hybrid PWM (ideal COMP hold, bleed100k), internal duty 3.0 % = 0.375 % of full: LED avg / ideal",
+   "value": 1.5229405856888063,
+   "limit": 1.0,
+   "status": "WARN",
+   "unit": "",
+   "note": "LED 2.424 mA vs 1.592 mA ideal; inductor delivers 2.549 mA, bleed-divider take 0.124 mA"
+  },
+  {
+   "key": "Hybrid PWM (ideal COMP hold, bleed100k), internal duty 10.0 % = 1.250 % of full: LED avg / ideal",
+   "value": 0.9500431557940803,
+   "limit": 1.0,
+   "status": "PASS",
+   "unit": "",
+   "note": "LED 5.041 mA vs 5.306 mA ideal; inductor delivers 5.168 mA, bleed-divider take 0.127 mA"
+  },
+  {
+   "key": "Hybrid PWM (ideal COMP hold, bleed100k), internal duty 30.0 % = 3.750 % of full: LED avg / ideal",
+   "value": 0.9791138551431064,
+   "limit": 1.0,
+   "status": "PASS",
+   "unit": "",
+   "note": "LED 15.586 mA vs 15.918 mA ideal; inductor delivers 15.716 mA, bleed-divider take 0.130 mA"
+  },
+  {
+   "key": "Hybrid PWM (ideal COMP hold, nobleed), internal duty 0.3 % = 0.037 % of full: LED avg / ideal",
+   "value": 0.636661162291262,
+   "limit": 1.0,
+   "status": "WARN",
+   "unit": "",
+   "note": "LED 0.101 mA vs 0.159 mA ideal; inductor delivers 0.080 mA, bleed-divider take -0.021 mA"
+  },
+  {
+   "key": "Hybrid PWM (ideal COMP hold, nobleed), internal duty 1.0 % = 0.125 % of full: LED avg / ideal",
+   "value": 0.699279229586375,
+   "limit": 1.0,
+   "status": "WARN",
+   "unit": "",
+   "note": "LED 0.371 mA vs 0.531 mA ideal; inductor delivers 0.350 mA, bleed-divider take -0.021 mA"
+  },
+  {
+   "key": "Hybrid PWM (ideal COMP hold, nobleed), internal duty 3.0 % = 0.375 % of full: LED avg / ideal",
+   "value": 1.6147503858960854,
+   "limit": 1.0,
+   "status": "WARN",
+   "unit": "",
+   "note": "LED 2.570 mA vs 1.592 mA ideal; inductor delivers 2.551 mA, bleed-divider take -0.020 mA"
+  },
+  {
+   "key": "Hybrid PWM with RDAMP 1M draining a held COMP (pessimistic emulation), internal duty 1 %",
+   "value": 0.10733668638940841,
+   "limit": 1.0,
+   "status": "WARN",
+   "unit": "",
+   "note": "inductor delivers 0.06 mA vs 0.53 mA ideal: COMP droop tau = 1 nF x 1 MOhm = 1 ms"
+  },
+  {
+   "key": "Hybrid PWM with RDAMP 1M draining a held COMP (pessimistic emulation), internal duty 10 %",
+   "value": 0.1926767317139683,
+   "limit": 1.0,
+   "status": "WARN",
+   "unit": "",
+   "note": "inductor delivers 1.02 mA vs 5.32 mA ideal: COMP droop tau = 1 nF x 1 MOhm = 1 ms"
+  },
+  {
+   "key": "Hybrid PWM with RDAMP 1M draining a held COMP (pessimistic emulation), internal duty 30 %",
+   "value": 0.6997074976697829,
+   "limit": 1.0,
+   "status": "WARN",
+   "unit": "",
+   "note": "inductor delivers 11.17 mA vs 15.96 mA ideal: COMP droop tau = 1 nF x 1 MOhm = 1 ms"
+  },
+  {
+   "key": "Static current error from RDAMP 1M (emulation, COMP offset 0.5 V assumed): 100 % / 12.5 %",
+   "value": "-1.9 / -9.3",
+   "limit": null,
+   "status": "WARN",
+   "unit": "%",
+   "note": "gm 265 uA/V x 1 MOhm = 48 dB DC gain; error = V(COMP)/(gm*RDAMP); without RDAMP the 12.5 % level is 53.1 mA"
+  }
+ ]
+}
